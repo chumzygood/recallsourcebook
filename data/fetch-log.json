@@ -1,0 +1,93 @@
+{
+  "fetched_at": "2026-12-23T19:51:08+00:00",
+  "checked_date": "2026-12-23",
+  "window_start": "2026-09-24",
+  "window_end": "2026-12-23",
+  "days": 90,
+  "sources": [
+    {
+      "name": "CPSC SaferProducts Recall API",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=2026-09-24",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 404392,
+      "ok": true,
+      "records": 128
+    },
+    {
+      "name": "CPSC recall RSS",
+      "url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS",
+      "http_status": 200,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "bytes": 47428,
+      "ok": true,
+      "records": 40
+    },
+    {
+      "name": "openFDA food enforcement API",
+      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20261223]",
+      "http_status": 200,
+      "ok": true,
+      "records": 251,
+      "reported_total": 251,
+      "openfda_last_updated": "2026-12-16",
+      "openfda_disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service."
+    },
+    {
+      "name": "openFDA drug enforcement API",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20261223]",
+      "http_status": 200,
+      "ok": true,
+      "records": 248,
+      "reported_total": 248,
+      "openfda_last_updated": "2026-12-16",
+      "openfda_disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service."
+    }
+  ],
+  "excluded_probes": [
+    {
+      "name": "FDA recall RSS",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml",
+      "http_status": 200,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "bytes": 18124,
+      "used": false,
+      "note": "Left out of the directory for this preview."
+    },
+    {
+      "name": "USDA FSIS recall API",
+      "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
+      "http_status": 403,
+      "content_type": "text/html",
+      "bytes": 410,
+      "used": false,
+      "note": "Left out of the directory for this preview."
+    },
+    {
+      "name": "NHTSA recalls API",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=honda&model=accord&modelYear=2020",
+      "http_status": 200,
+      "content_type": "application/json;charset=UTF-8",
+      "bytes": 7021,
+      "used": false,
+      "note": "Left out of the directory for this preview."
+    }
+  ],
+  "counts": {
+    "total": 627,
+    "consumer_products": 128,
+    "food": 251,
+    "drugs": 248,
+    "cpsc": 128,
+    "fda": 499,
+    "skipped": {
+      "cpsc": 0,
+      "food": 0,
+      "drug": 0,
+      "rss": 0
+    }
+  },
+  "notes": [
+    "CPSC RSS listed 40 items; 0 RSS notice URLs were not in the SaferProducts API window."
+  ]
+}

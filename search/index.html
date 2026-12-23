@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search recalls — RecallSourcebook</title>
+  <meta name="description" content="Search every recent U.S. recall in this directory by product, brand, keyword, lot, or category.">
+  <link rel="canonical" href="https://chumzygood.github.io/recallsourcebook/search/">
+  <meta property="og:title" content="Search recalls — RecallSourcebook">
+  <meta property="og:description" content="Search every recent U.S. recall in this directory by product, brand, keyword, lot, or category.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chumzygood.github.io/recallsourcebook/search/">
+  <link rel="icon" href="/recallsourcebook/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/recallsourcebook/assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chumzygood.github.io/recallsourcebook/"}, {"@type": "ListItem", "position": 2, "name": "Search", "item": "https://chumzygood.github.io/recallsourcebook/search/"}]}</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/recallsourcebook/">RecallSourcebook</a>
+      <nav class="nav" aria-label="Primary"><a href="/recallsourcebook/">Home</a><a href="/recallsourcebook/recalls/">Recalls</a><a href="/recallsourcebook/new/">New</a><a href="/recallsourcebook/search/" aria-current="page">Search</a><a href="/recallsourcebook/saved/">Saved</a><a href="/recallsourcebook/companies/">Companies</a><a href="/recallsourcebook/about/">About</a></nav>
+    </div>
+  </header>
+  <div class="banner">
+    <div class="wrap">
+      <p>Unofficial directory. Confirm every detail on the official agency notice before you act. RecallSourcebook is not a government website.</p>
+    </div>
+  </div>
+  <main id="content">
+    <div class="wrap">
+      
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/recallsourcebook/">Home</a></li><li aria-current="page">Search</li></ol></nav>
+<h1>Search recalls</h1>
+<p class="lede">Search covers all 627 recalls in this preview, including lot and code text copied from the official source. You can save a search in this browser. No account is required.</p>
+<form class="search-panel" data-search-app action="/recallsourcebook/search/" method="get" role="search">
+  <div class="search-grid">
+    <div>
+      <label for="q">Search product, brand, or keyword</label>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="Example: tea, Vuly, pharmacy">
+    </div>
+    <div>
+      <label for="category">Category</label>
+      <select id="category" name="category"><option value="">All categories</option><option value="consumer-products">Consumer products</option><option value="food">Food</option><option value="drugs">Drugs</option></select>
+    </div>
+    <div>
+      <label for="sort">Sort by date</label>
+      <select id="sort" name="sort">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+      </select>
+    </div>
+    <div>
+      <button type="submit">Search</button>
+    </div>
+  </div>
+  <div class="search-actions">
+    <button type="button" class="secondary" data-save-search>Save this search</button>
+  </div>
+  <p class="form-note" data-search-status>Saved searches stay in this browser. They are not sent to RecallSourcebook.</p>
+  <noscript><p class="form-note">Search needs JavaScript. The <a href="/recallsourcebook/recalls/">recall directory</a> still lists every recall by date.</p></noscript>
+</form>
+<div class="results-meta"><p data-result-count>Loading recalls…</p></div>
+<div class="pagination" data-search-pagination hidden></div>
+<div class="recall-list" data-search-results></div>
+<p class="panel hidden" data-empty-state>No recalls match that search.</p>
+<p><a href="/recallsourcebook/saved/">View saved searches</a></p>
+
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>RecallSourcebook copies recall facts from public CPSC and FDA sources and links to each official notice. It does not replace those notices.</p>
+      <p><a href="/recallsourcebook/recalls/">All recalls</a> · <a href="/recallsourcebook/new/">New since yesterday</a> · <a href="/recallsourcebook/search/">Search</a> · <a href="/recallsourcebook/saved/">Saved searches</a> · <a href="/recallsourcebook/category/consumer-products/">Consumer products</a> · <a href="/recallsourcebook/category/food/">Food</a> · <a href="/recallsourcebook/category/drugs/">Drugs</a> · <a href="/recallsourcebook/companies/">Companies</a></p>
+      <p><a href="/recallsourcebook/about/">About the data</a> · <a href="/recallsourcebook/llms.txt">llms.txt</a> · <a href="/recallsourcebook/data/recalls.json">Source data file</a></p>
+    </div>
+  </footer>
+  <script src="/recallsourcebook/assets/app.js" defer></script>
+</body>
+</html>

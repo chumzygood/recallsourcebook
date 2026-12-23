@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About RecallSourcebook and its recall sources</title>
+  <meta name="description" content="RecallSourcebook is an unofficial directory of recent CPSC and FDA recalls. Learn where the data comes from and how to confirm a notice.">
+  <link rel="canonical" href="https://chumzygood.github.io/recallsourcebook/about/">
+  <meta property="og:title" content="About RecallSourcebook and its recall sources">
+  <meta property="og:description" content="RecallSourcebook is an unofficial directory of recent CPSC and FDA recalls. Learn where the data comes from and how to confirm a notice.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chumzygood.github.io/recallsourcebook/about/">
+  <link rel="icon" href="/recallsourcebook/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/recallsourcebook/assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chumzygood.github.io/recallsourcebook/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://chumzygood.github.io/recallsourcebook/about/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is RecallSourcebook?", "acceptedAnswer": {"@type": "Answer", "text": "RecallSourcebook is an unofficial directory of recent U.S. consumer product recalls from the U.S. Consumer Product Safety Commission, and recent food and drug recalls from the U.S. Food and Drug Administration."}}, {"@type": "Question", "name": "Is RecallSourcebook a government website?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is not affiliated with CPSC or FDA. The official notice linked from each entry is the record to confirm."}}, {"@type": "Question", "name": "Where does the recall data come from?", "acceptedAnswer": {"@type": "Answer", "text": "Consumer product records come from the CPSC SaferProducts Recall API, checked against the CPSC recall RSS feed. Food and drug records come from the openFDA food and drug enforcement APIs."}}, {"@type": "Question", "name": "Which date does a listing use?", "acceptedAnswer": {"@type": "Answer", "text": "A CPSC listing uses the CPSC recall date. An FDA listing uses the FDA enforcement report date. Each page also shows the date the record was last checked, and the date RecallSourcebook first added the entry."}}, {"@type": "Question", "name": "What is not included?", "acceptedAnswer": {"@type": "Answer", "text": "This preview does not include USDA FSIS meat and poultry recalls, NHTSA vehicle recalls, FDA medical device recalls, or records from the FDA recall RSS feed."}}]}</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/recallsourcebook/">RecallSourcebook</a>
+      <nav class="nav" aria-label="Primary"><a href="/recallsourcebook/">Home</a><a href="/recallsourcebook/recalls/">Recalls</a><a href="/recallsourcebook/new/">New</a><a href="/recallsourcebook/search/">Search</a><a href="/recallsourcebook/saved/">Saved</a><a href="/recallsourcebook/companies/">Companies</a><a href="/recallsourcebook/about/" aria-current="page">About</a></nav>
+    </div>
+  </header>
+  <div class="banner">
+    <div class="wrap">
+      <p>Unofficial directory. Confirm every detail on the official agency notice before you act. RecallSourcebook is not a government website.</p>
+    </div>
+  </div>
+  <main id="content">
+    <div class="wrap">
+      
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/recallsourcebook/">Home</a></li><li aria-current="page">About</li></ol></nav>
+<h1>About RecallSourcebook</h1>
+<div class="prose">
+  <p>RecallSourcebook is an unofficial directory of recent U.S. product recalls. It is a preview. It is not affiliated with the U.S. Consumer Product Safety Commission or the U.S. Food and Drug Administration.</p>
+  <h2>What the site covers</h2>
+  <p>The directory lists consumer product recalls from CPSC, food recalls from FDA, and drug recalls from FDA. This preview covers September 24, 2026 through December 23, 2026 and contains 627 records: 128 consumer product recalls, 251 food recalls, and 248 drug recalls.</p>
+  <h2>Where the data comes from</h2>
+  <p>Consumer product records come from the CPSC SaferProducts Recall API. The CPSC recall RSS feed is checked as well. Food and drug records come from the openFDA enforcement APIs. Each entry links to the official notice: the CPSC recall page, or the FDA enforcement report for that recall event.</p>
+  <p>Recall facts are copied from those sources. The site does not add hazards, remedies, dates, lot numbers, UPCs, models, or product codes that the source record does not contain. If a field is blank in the source, the page leaves that code out or says the field was not listed.</p>
+  <p>openFDA states that its results are unvalidated and that readers should not rely on openFDA for medical-care decisions. FDA enforcement report dates in this preview reflect openFDA data last updated 2026-12-16.</p>
+  <h2>Sources checked for this build</h2>
+  <table>
+    <thead><tr><th>Source</th><th>Result</th><th>HTTP status</th><th>Records returned</th></tr></thead>
+    <tbody><tr><td>CPSC SaferProducts Recall API</td><td>Worked</td><td>200</td><td>128</td></tr><tr><td>CPSC recall RSS</td><td>Worked</td><td>200</td><td>40</td></tr><tr><td>openFDA food enforcement API</td><td>Worked</td><td>200</td><td>251</td></tr><tr><td>openFDA drug enforcement API</td><td>Worked</td><td>200</td><td>248</td></tr></tbody>
+  </table>
+  <h2>Sources left out of this preview</h2>
+  <p>USDA FSIS meat and poultry recalls, NHTSA vehicle recalls, FDA medical device recalls, and the FDA recall RSS feed are not included in this preview.</p>
+  <table>
+    <thead><tr><th>Source</th><th>HTTP status when checked</th><th>Use</th></tr></thead>
+    <tbody><tr><td>FDA recall RSS</td><td>200</td><td>Left out of this preview</td></tr><tr><td>USDA FSIS recall API</td><td>403</td><td>Left out of this preview</td></tr><tr><td>NHTSA recalls API</td><td>200</td><td>Left out of this preview</td></tr></tbody>
+  </table>
+  <h2>How to read a listing</h2>
+  <p>The date on a CPSC entry is the CPSC recall date. The date on an FDA entry is the FDA enforcement report date. Each page shows the date the record was last checked, which for this build is December 23, 2026. Each entry also stores the date RecallSourcebook first added it. That first-added date is not the agency recall date. The <a href="/recallsourcebook/new/">new-since-yesterday list</a> uses the first-added date.</p>
+  <h2>Saved searches</h2>
+  <p>A visitor can save a search in the browser. Those searches stay in local storage on that device. RecallSourcebook does not require an account and does not store saved searches on a server.</p>
+  <h2>Newsletter</h2>
+  <p>The newsletter form sends the email address to Kit for RecallSourcebook recall updates. The visitor can unsubscribe from those emails. RecallSourcebook does not keep a separate copy of the address.</p>
+  <h2>Disclaimer</h2>
+  <p>This is an unofficial directory. Readers should confirm details on the official agency notice linked from each entry. Do not use this site as the sole source for a safety decision.</p>
+  <p>The machine-readable source file is <a href="/recallsourcebook/data/recalls.json">data/recalls.json</a>. A refresh script can update that file from the same public sources.</p>
+  <h2>Questions</h2>
+  <h3>What is RecallSourcebook?</h3>
+  <p>RecallSourcebook is an unofficial directory of recent U.S. consumer product recalls from the U.S. Consumer Product Safety Commission, and recent food and drug recalls from the U.S. Food and Drug Administration.</p>
+  <h3>Is RecallSourcebook a government website?</h3>
+  <p>No. It is not affiliated with CPSC or FDA. The official notice linked from each entry is the record to confirm.</p>
+  <h3>Where does the recall data come from?</h3>
+  <p>Consumer product records come from the CPSC SaferProducts Recall API, checked against the CPSC recall RSS feed. Food and drug records come from the openFDA food and drug enforcement APIs.</p>
+  <h3>Which date does a listing use?</h3>
+  <p>A CPSC listing uses the CPSC recall date. An FDA listing uses the FDA enforcement report date. Each page also shows the date the record was last checked, and the date RecallSourcebook first added the entry.</p>
+  <h3>What is not included?</h3>
+  <p>This preview does not include USDA FSIS meat and poultry recalls, NHTSA vehicle recalls, FDA medical device recalls, or records from the FDA recall RSS feed.</p>
+</div>
+
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>RecallSourcebook copies recall facts from public CPSC and FDA sources and links to each official notice. It does not replace those notices.</p>
+      <p><a href="/recallsourcebook/recalls/">All recalls</a> · <a href="/recallsourcebook/new/">New since yesterday</a> · <a href="/recallsourcebook/search/">Search</a> · <a href="/recallsourcebook/saved/">Saved searches</a> · <a href="/recallsourcebook/category/consumer-products/">Consumer products</a> · <a href="/recallsourcebook/category/food/">Food</a> · <a href="/recallsourcebook/category/drugs/">Drugs</a> · <a href="/recallsourcebook/companies/">Companies</a></p>
+      <p><a href="/recallsourcebook/about/">About the data</a> · <a href="/recallsourcebook/llms.txt">llms.txt</a> · <a href="/recallsourcebook/data/recalls.json">Source data file</a></p>
+    </div>
+  </footer>
+  <script src="/recallsourcebook/assets/app.js" defer></script>
+</body>
+</html>

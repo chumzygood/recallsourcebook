@@ -1,0 +1,58 @@
+# RecallSourcebook
+
+> Unofficial directory of recent U.S. consumer product recalls from the U.S. Consumer Product Safety Commission (CPSC), and recent food and drug recalls from the U.S. Food and Drug Administration (FDA).
+
+RecallSourcebook is a preview directory. It is not a government website and it is not affiliated with CPSC or FDA. Confirm every detail on the official agency notice linked from each entry.
+
+## Entity names
+
+- Site: RecallSourcebook
+- Consumer product agency: U.S. Consumer Product Safety Commission (CPSC)
+- Food and drug agency: U.S. Food and Drug Administration (FDA)
+- FDA record system cited for notices: FDA Enforcement Report
+
+## Coverage in this build
+
+- Window: 2026-09-24 to 2026-12-23
+- Last checked: 2026-12-23
+- Total recalls: 627
+- Consumer products (CPSC): 128
+- Food (FDA): 251
+- Drugs (FDA): 248
+- First added after 2026-12-22: 627
+- openFDA last updated: 2026-12-16
+
+## Date rules
+
+- CPSC entries use the CPSC recall date.
+- FDA entries use the FDA enforcement report date.
+- Each entry shows the date RecallSourcebook last checked the source.
+- Each entry also stores the date RecallSourcebook first added it. That first-added date is not the agency recall date.
+- The new-since-yesterday list uses the first-added date. If no entry was first added after yesterday, that page says so.
+
+## Sources
+
+- CPSC SaferProducts Recall API: https://www.saferproducts.gov/RestWebServices/Recall?format=json
+- CPSC recall RSS: https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS
+- openFDA food enforcement: https://api.fda.gov/food/enforcement.json
+- openFDA drug enforcement: https://api.fda.gov/drug/enforcement.json
+- FDA enforcement reports: https://www.accessdata.fda.gov/scripts/ires/index.cfm
+
+USDA FSIS, NHTSA, FDA device recalls, and the FDA recall RSS feed are not included in this preview.
+
+## Key pages
+
+- Home: https://chumzygood.github.io/recallsourcebook/
+- Directory: https://chumzygood.github.io/recallsourcebook/recalls/
+- New since yesterday: https://chumzygood.github.io/recallsourcebook/new/
+- Search: https://chumzygood.github.io/recallsourcebook/search/
+- Consumer products: https://chumzygood.github.io/recallsourcebook/category/consumer-products/
+- Food: https://chumzygood.github.io/recallsourcebook/category/food/
+- Drugs: https://chumzygood.github.io/recallsourcebook/category/drugs/
+- Companies: https://chumzygood.github.io/recallsourcebook/companies/
+- About and disclaimer: https://chumzygood.github.io/recallsourcebook/about/
+- Source data: https://chumzygood.github.io/recallsourcebook/data/recalls.json
+
+## How to cite
+
+Cite the official agency notice, not RecallSourcebook, when a safety decision depends on the details. A RecallSourcebook page is a pointer to that notice. Each recall page includes one citation sentence with the agency, the recall or event identifier, the source date, and the official notice URL. Dates, hazards, remedies, firms, product descriptions, and any lot, UPC, model, or product-code values on this site are copied from the cited source record. If a code field is blank in the source, the page does not invent a value.
