@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-23T19:51:08+00:00",
-  "checked_date": "2026-12-23",
+  "fetched_at": "2026-12-24T14:04:13+00:00",
+  "checked_date": "2026-12-24",
   "window_start": "2026-09-24",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "days": 90,
   "sources": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "openFDA food enforcement API",
-      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20261223]",
+      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20261224]",
       "http_status": 200,
       "ok": true,
       "records": 251,
@@ -35,7 +35,7 @@
     },
     {
       "name": "openFDA drug enforcement API",
-      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20261223]",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20261224]",
       "http_status": 200,
       "ok": true,
       "records": 248,
@@ -50,9 +50,9 @@
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml",
       "http_status": 200,
       "content_type": "application/rss+xml; charset=utf-8",
-      "bytes": 18124,
+      "bytes": 18140,
       "used": false,
-      "note": "Left out of the directory for this preview."
+      "note": "Left out of the directory."
     },
     {
       "name": "USDA FSIS recall API",
@@ -61,7 +61,7 @@
       "content_type": "text/html",
       "bytes": 410,
       "used": false,
-      "note": "Left out of the directory for this preview."
+      "note": "Left out of the directory."
     },
     {
       "name": "NHTSA recalls API",
@@ -70,7 +70,7 @@
       "content_type": "application/json;charset=UTF-8",
       "bytes": 7021,
       "used": false,
-      "note": "Left out of the directory for this preview."
+      "note": "Left out of the directory."
     }
   ],
   "counts": {
@@ -89,5 +89,9 @@
   },
   "notes": [
     "CPSC RSS listed 40 items; 0 RSS notice URLs were not in the SaferProducts API window."
-  ]
+  ],
+  "retained_previous": [],
+  "corrected_previous": [],
+  "sources_fetched_successfully": true,
+  "site_last_checked": "2026-12-24"
 }
