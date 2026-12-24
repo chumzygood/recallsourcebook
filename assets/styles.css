@@ -150,6 +150,13 @@ h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 0.6rem; }
   align-items: end;
 }
 
+.search-grid-filters {
+  grid-template-columns: 1fr 1fr;
+  margin-top: 0.75rem;
+}
+
+.related-recalls { margin-top: 1.25rem; }
+
 label { display: block; font-weight: 600; margin-bottom: 0.25rem; }
 
 input, select, button {
@@ -385,7 +392,7 @@ th, td {
 .hidden { display: none !important; }
 
 @media (max-width: 860px) {
-  .stats, .home-grid, .detail-grid, .search-grid {
+  .stats, .home-grid, .detail-grid, .search-grid, .search-grid-filters {
     grid-template-columns: 1fr;
   }
   .company-list { columns: 1; }

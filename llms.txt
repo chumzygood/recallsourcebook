@@ -50,7 +50,10 @@ USDA FSIS, NHTSA, FDA device recalls, and the FDA recall RSS feed are not includ
 - Food: https://chumzygood.github.io/recallsourcebook/category/food/
 - Drugs: https://chumzygood.github.io/recallsourcebook/category/drugs/
 - Companies: https://chumzygood.github.io/recallsourcebook/companies/
+- Recall basics: https://chumzygood.github.io/recallsourcebook/recall-basics/
 - About and disclaimer: https://chumzygood.github.io/recallsourcebook/about/
+- Recent recall feed: https://chumzygood.github.io/recallsourcebook/feed.xml
+- Full high-severity summary: https://chumzygood.github.io/recallsourcebook/llms-full.txt
 - Source data: https://chumzygood.github.io/recallsourcebook/data/recalls.json
 
 ## How to cite

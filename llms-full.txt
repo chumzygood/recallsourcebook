@@ -1,0 +1,2207 @@
+# RecallSourcebook high-severity recall summary
+
+RecallSourcebook is an unofficial directory. Confirm every detail on the official agency notice.
+Last checked: 2026-12-24
+Window: 2026-09-24 to 2026-12-24
+
+This file lists FDA Class I recalls and CPSC consumer product recalls in the current directory.
+FDA Class I means FDA classified the recall as a situation in which there is a reasonable probability that the use of or exposure to a violative product will cause serious adverse health consequences or death.
+Source: https://www.fda.gov/safety/industry-guidance-recalls/recalls-background-and-definitions
+CPSC does not use the FDA Class I, II, and III labels. CPSC recalls are listed because they are consumer product recalls published by CPSC.
+Titles, dates, firms, classifications, reasons, and hazards below are copied from the source records already stored in data/recalls.json.
+
+## FDA Class I recalls (104)
+
+### Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc packages. Product is packed into black cardboard box, UPC 724087947668.
+- ID: fda-food-H-0276-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-16 (FDA enforcement report date)
+- Company or firm: USA LESS Inc.
+- FDA classification: Class I
+- Reason for recall: Presence of undeclared drug ingredient Tadalafil.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98511
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0276-2027/
+
+### Item # 010804, 1/1 CT	Created Fresh, Breakfast Sandwich Homestyle Chicken, Best by Dates 03/20, 03/29, 04/05, 04/08, 04/12, 04/19, and 04/21  Item # 040804	1/6 CT	Created Fresh	Breakfast Sandwich Homestyle Chicken	Best by dates 03/18, 03/18, 03/20, 03/22, 03/27, 03/29, 04/01, 04/02, 04/03, 04/05, 04/08, 04/09, 04/10, 04/15, 04/17, 04/19, 04/21, and 04/22
+- ID: fda-food-H-0275-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-16 (FDA enforcement report date)
+- Company or firm: FRESHPOINT CENTRAL FLORIDA, INC.
+- FDA classification: Class I
+- Reason for recall: Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100424
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0275-2027/
+
+### Item #010854, 1/40 CT, Created Fresh, Bulk 40 CT Breakfast Sandwich Ham Egg	, Best by Date 3/25
+- ID: fda-food-H-0274-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-16 (FDA enforcement report date)
+- Company or firm: FRESHPOINT CENTRAL FLORIDA, INC.
+- FDA classification: Class I
+- Reason for recall: Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100424
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0274-2027/
+
+### Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg	Best by Date 03/25
+- ID: fda-food-H-0273-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-16 (FDA enforcement report date)
+- Company or firm: FRESHPOINT CENTRAL FLORIDA, INC.
+- FDA classification: Class I
+- Reason for recall: Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100424
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0273-2027/
+
+### Item # 010852, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Bacon Egg, Best by Date 3/25
+- ID: fda-food-H-0272-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-16 (FDA enforcement report date)
+- Company or firm: FRESHPOINT CENTRAL FLORIDA, INC.
+- FDA classification: Class I
+- Reason for recall: Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100424
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0272-2027/
+
+### 120/2.5 OZ SYS RDY SPLT BTRMLK BISC	Baker's Source (Sysco)			SYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS	Conestoga (CHG)			CONESTOGA REDUCED SODIUM CLASSIC SIMPLE SPLIT BISCUIT 144/2.25 OZ EL FRMS S SPLT BKD BISC	Ellington Farms (BEK)			ELLINGTON FARMS SIMPLE SPLIT BISCUIT 144/2.4 OZ SYS BKRSC RDY SPLT WFL BISC	Baker's Source (Sysco)			SYSCO BAKER'S SOURCE READY SPLIT WAFFLE BISCUIT 90/3.0 OZ GH SIMP SPLIT BM BISC	Golden Harvest			GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GH SS BM BKD BISC	Golden Harvest			GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK PREPAKED BISCUIT 90/2.75 OZ GH GLD FLK SS BISC	Golden Harvest			GOLDEN HARVEST GOLDEN FLAKE SIMPLE SPLIT BISCUIT 75/3 OZ. CL BTR S-SPT BM BISC	Chef's Line (US Foods)			CHEF'S LINE BUTTER SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE	Wendy's W			WENDY'S PREBAKED BISCUIT BUNDLE 120/2.5 OZ SYS IMP BTRMLK BISC	Sysco			SYSCO IMPERIAL BUTTERMILK BISCUIT 75/3 OZ. SYS BKRSC BTRMLK RDY SPLT BISC	Baker's Source (Sysco)			SYSCO BAKER'S SOURCE BUTTERMILK READY SPLIT BISCUIT 90/3.17 OZ BISCUIT PARBAKED FROZEN	Baker's Source (Sysco)			BISCUIT PARBAKED FROZEN 90/3 OZ. CONESTOGA SIM SPLT BTRMLK BISC	Conestoga (CHG)			CONESTOGA SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ. TH PB BISC	Tim Horton's			TIM HORTON'S PREBAKED BISCUIT 144/2.25 OZ 3"  GH PRBK BISC	Golden Harvest			GOLDEN HARVEST PREBAKED BISCUIT 144/2.18 OZ 3" DQ  BKD BIS	DQ			DAIRY QUEEN BAKED BISCUIT 144/2.1 OZ CON BTRMLK BISC	Conestoga (CHG)			CONESTOGA BUTTERMILK BISCUIT 90/4''GOLDEN HARVEST SS BTMLK BISCUIT	Golden Harvest			GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GFS STH STL BAKED BISCUIT	Gordon Choice (GFS)			GORDON FOOD SERVICE SOUTHERN STYLE BAKED BISCUIT 120/2.5 OZ GFS BUTTERMILK BAKED BISCUIT	Gordon Choice (GFS)			GORDON FOOD SERVICE BUTTERMILK BAKED BISCUIT 120/2.0 OZ GFS BUTTERMILK BAKED BISCUIT	Gordon Choice (GFS)			GORDON FOOD SERVICE BUTTERMILK BAKED BISCUIT 90/3.0 OZ PIONEER SS WFL BISC CS	Pioneer (CHG)			PIONEER SIMPLE SPLIT WAFLE BISCUIT CASE 120/2.25 OZ SS YELLOW BONNET BKD BIS	Yellow Bonnet (SGC)			SOUTHERN STYLE YELLOW BONNET BAKED BISCUIT 90/4.0 OZ PIO SS BAKED BISCUIT	Pioneer (CHG)			PIONEER SIMPLE SPLIT BAKED BISCUIT 90/4.5 OZ PIONEER SS PREBAKE BISCUIT	Pioneer (CHG)			PIONEER SIMPLE SPLIT PREBAKED BISCUIT 120/2.85 OZ PIONEER SS 1851 BM BISCUIT	Pioneer (CHG)			PIONEER SIMPLE SPLIT 1851 BUTTERMILK BISCUIT 144/2.5 OZ PIONEER SS WFL BISC NEW	Pioneer (CHG)			PIONEER SIMPLE SPLIT WAFFLE BISCUIT NEW 120/2.1 OZ CON BKD BISC	Conestoga (CHG)			CONESTOGA BAKED BISCUIT 144/2.25 OZ CON SIMPLE SPLT BKD BISC	Conestoga (CHG)			CONESTOGA SIMPLE SPLIT BAKED BISCUIT 90/3.0 OZ CON SIMP SPLIT BKD BISC	Conestoga (CHG)			CONESTOGA SIMPLE SPLIT BAKED BISCUIT 210/1.8 OZ CON BKD BISC	Conestoga (CHG)			CONESTOGA BAKED BISCUIT 144/2.25 OZ CHAMPS SS BISC	Champs (PFS Brands)			CHAMPS SIMPLE SPLIT BISCUIT 90/3.0 OZ GH PRBKD BISC	Golden Harvest			GOLDEN HARVEST PREBAKED BISCUIT 90/3.0 OZ WH SS BKD BISC	Waffle House			WAFFLE HOUSE SIMPLE SPLIT BAKED BISCUIT 120/2.1 OZ SYS BKR SRC BTRMLK BKD BISC	Baker's Source (Sysco)			SYSCO BAKER'S SOURCE BUTTERMILK BAKED BISCUIT 144/2.25 OZ SYS BKR SRC RDY SPL BKD BISC	Baker's Source (Sysco)			SYSCO BAKER'S SOURCE READY SPLIT BAKED BISCUIT  90/3.0 OZ GH SIMP SPLIT BM BISC 144/2.25 OZ GH SS BM BKD BISC 90/2.75 OZ GH GLD FLK SS BISC 75/3 OZ. CL BTR S-SPT BM BISC 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE 120/2.5 OZ SYS IMP BTRMLK BISC 75/3 OZ. SYS BKRSC BTRMLK RDY SPLT BISC 90/3.17 OZ BISCUIT PARBAKED FROZEN 90/3 OZ. CONESTOGA SIM SPLT BTRMLK BISC 144/2.25 OZ. TH PB BISC 144/2.25 OZ 3"  GH PRBK BISC 144/2.18 OZ 3" DQ  BKD BIS 144/2.1 OZ CON BTRMLK BISC 90/4''GOLDEN HARVEST SS BTMLK BISCUIT 144/2.25 OZ GFS STH STL BAKED BISCUIT 120/2.5 OZ GFS BUTTERMILK BAKED BISCUIT 120/2.0 OZ GFS BUTTERMILK BAKED BISCUIT 90/3.0 OZ PIONEER SS WFL BISC CS 120/2.25 OZ SS YELLOW BONNET BKD BIS 90/4.0 OZ PIO SS BAKED BISCUIT 90/4.5 OZ PIONEER SS PREBAKE BIS
+- ID: fda-food-H-0259-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-09 (FDA enforcement report date)
+- Company or firm: Pioneer Frozen Foods, LLC
+- FDA classification: Class I
+- Reason for recall: Potential to be contaminated with Listeria monocytogenes
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100288
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0259-2027/
+
+### Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim cows' milk, cheese culture, salt, enzymes), Garlic, Water, Parsley, Salt, Sugar, Spices, Xanthan Gum, Nisin. Allergen Alert: Contains Milk NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018073  Basil Pesto with Nuts ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Basil, Water, Olive Oil, Canola Oil, Parmesan Cheese (pasteurized part-skim cows, milk, cheese cultures, salt, enzymes), Garlic, Pine Nuts, Saltt, Citric Acid, Xanthan Gum.  Allergen Alert: Contains Milk and Tree Nuts. NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018561  ---Cartons/cases (secondary packaging)--- Stick on Label: BASIL PESTO WITH NUTS UPC: 10041622018568 Cartons/cases: 3/30 oz. CONTAINERS Armanino Brand MFG. BY: ARMANINO FOODS OF DISTINCTION, INC., HAYWARD, CA 94544
+- ID: fda-food-H-0248-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-09 (FDA enforcement report date)
+- Company or firm: Armanino Foods of Distinction, Inc.
+- FDA classification: Class I
+- Reason for recall: Undeclared tree nuts (pine nuts).
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100317
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0248-2027/
+
+### Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Keep Frozen / Perishable, MFG By: SK Food Group Groveport, OH 43125, distributed for institutional/foodservice use only
+- ID: fda-food-H-0247-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-09 (FDA enforcement report date)
+- Company or firm: SK Food Group
+- FDA classification: Class I
+- Reason for recall: Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100349
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0247-2027/
+
+### Sausage, Egg and Cheese Biscuit,  Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs.  Keep Frozen.  For Institutional Use Only.  UPC 10722652970070.  Packed by:  Buddy's Kitchen, Inc. Burnsville, MN  55337.
+- ID: fda-food-H-0246-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-09 (FDA enforcement report date)
+- Company or firm: Buddy's Kitchen Inc
+- FDA classification: Class I
+- Reason for recall: Potential Listeria monocytogenes contamination.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100342
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0246-2027/
+
+### 10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations,  UPC 1 91645 85271 7
+- ID: fda-drug-D-0196-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-09 (FDA enforcement report date)
+- Company or firm: Game Changer Products, LLC
+- FDA classification: Class I
+- Reason for recall: Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100323
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0196-2027/
+
+### Once Upon A Farm Organic Baby & Toddler Ultimate Snack Sampler 15-Piece  3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sweet Potato & Spinach (5 count) Banana, Pumpkin & Cauliflower (5 count)  1 Smart Wheels: Rasp-Berry, Beet &Kale  3 Organic Fruit & Veggie Puffs: Strawberry, Sweet Potato & Coconut Mango, Carrot & Coconut Apple, Sweet Potato & Coconut  3 Organic & Dairy-Free Coconut Melts: Mango Ba-nilla Mixed Berry Strawberry Banana  2 Organic Smoothie Melts: Tropical Greens Blueberry Burst  3 Organic Soft-Baked Bar: Apple & Oat Banana Chocolate Chip Mixed Berry  UPC: 10810003513687
+- ID: fda-food-H-0257-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: ONCE UPON A FARM PBC
+- FDA classification: Class I
+- Reason for recall: Potential choking hazard due to product formulation.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100264
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0257-2027/
+
+### Once Upon A Farm Organic Baby & Toddler Snack Sampler 12-Piece  3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sweet Potato & Spinach (5 count) Banana, Pumpkin & Cauliflower (5 count)  1 Smart Wheels: Rasp-Berry, Beet &Kale  3 Organic Fruit & Veggie Puffs: Strawberry, Sweet Potato & Coconut Mango, Carrot & Coconut Apple, Sweet Potato & Coconut  3 Organic & Dairy-Free Coconut Melts: Mango Ba-nilla Mixed Berry Strawberry Banana  2 Organic Smoothie Melts:  Tropical Greens Blueberry Burst  UPC: 10810003513694
+- ID: fda-food-H-0256-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: ONCE UPON A FARM PBC
+- FDA classification: Class I
+- Reason for recall: Potential choking hazard due to product formulation.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100264
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0256-2027/
+
+### Once Upon A Farm Organic Baby & Toddler Snack Sampler 9-Piece  3 Tractor Wheels: Strawberry, Pumpkin & Beet (5 count) Apple, Sweet Potato & Spinach (5 count) Banana, Pumpkin & Cauliflower (5 count)  3 Organic Fruit & Veggie Puffs: Strawberry, Sweet Potato & Coconut Mango, Carrot & Coconut Apple, Sweet Potato & Coconut  3 Organic & Dairy-Free Coconut Melts: Mango Ba-nilla Mixed Berry Strawberry Banana  UPC: 10810003513670
+- ID: fda-food-H-0255-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: ONCE UPON A FARM PBC
+- FDA classification: Class I
+- Reason for recall: Potential choking hazard due to product formulation.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100264
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0255-2027/
+
+### Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (10 bars) and Apple, Sweet Potato & Spinach (10 bars) and Banana, Pumpkin & Cauliflower (10 bars)  Strawberry, Pumpkin & Beet (16-5 bars) and Apple, Sweet Potato & Spinach (16-5 bars) and Banana, Pumpkin & Cauliflower (16-5 bars)   UPC 30 bars/case: 810003512925 UPC 48 bars/case: 810003512949
+- ID: fda-food-H-0254-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: ONCE UPON A FARM PBC
+- FDA classification: Class I
+- Reason for recall: Potential choking hazard due to product formulation.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100264
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0254-2027/
+
+### Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (10 bars) and Apple, Sweet Potato & Spinach (10 bars)  UPC 20 bars/carton: 810003512918
+- ID: fda-food-H-0253-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: ONCE UPON A FARM PBC
+- FDA classification: Class I
+- Reason for recall: Potential choking hazard due to product formulation.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100264
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0253-2027/
+
+### Once Upon A Farm Tractor Wheels Banana, Pumpkin & Cauliflower (5 bars)  UPC 5 bars/carton: 810003512628
+- ID: fda-food-H-0252-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: ONCE UPON A FARM PBC
+- FDA classification: Class I
+- Reason for recall: Potential choking hazard due to product formulation.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100264
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0252-2027/
+
+### Once Upon A Farm Tractor Wheels Apple, Sweet Potato & Spinach (5 bars; 10 bars)  UPC 5 bars/carton: 810003512604 UPC 10 bars/carton: 810003512840
+- ID: fda-food-H-0251-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: ONCE UPON A FARM PBC
+- FDA classification: Class I
+- Reason for recall: Potential choking hazard due to product formulation.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100264
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0251-2027/
+
+### Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (5 bars; 10 bars)  UPC 5 bars/carton: 810003512611 UPC 10 bars/carton: 810003512932
+- ID: fda-food-H-0250-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: ONCE UPON A FARM PBC
+- FDA classification: Class I
+- Reason for recall: Potential choking hazard due to product formulation.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100264
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0250-2027/
+
+### Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label; Natural Food Ingredients Inc., Corona, CA 92878; NO UPC
+- ID: fda-food-H-0232-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: NATURAL FOOD INGREDIENTS INC
+- FDA classification: Class I
+- Reason for recall: Organic Date Powder positive for Salmonella
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100272
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0232-2027/
+
+### Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tablet in the morning with 8 oz. of water and 1 PM tablet at night before bedtime with 8 oz. of water; never exceed the recommended dose.
+- ID: fda-food-H-0228-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: Ana Salazar Modela Tu Cuerpo
+- FDA classification: Class I
+- Reason for recall: Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets and 2,4-dinitrophenol in the nighttime (pm) tablets not listed on the product label.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99809
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0228-2027/
+
+### ilum Sex Chocolate, UPC 1002448578911
+- ID: fda-food-H-0226-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-12-02 (FDA enforcement report date)
+- Company or firm: Gear Isle
+- FDA classification: Class I
+- Reason for recall: FDA analysis has found the product to be tainted with tadalafil.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99494
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0226-2027/
+
+### Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713
+- ID: fda-food-H-0241-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Shanghai Sanniu Food Co., Ltd
+- FDA classification: Class I
+- Reason for recall: Undeclared allergen ingredients (milk, shellfish)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100345
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0241-2027/
+
+### Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)
+- ID: fda-food-H-0240-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Shanghai Sanniu Food Co., Ltd
+- FDA classification: Class I
+- Reason for recall: Undeclared allergen ingredients (milk, shellfish)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100345
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0240-2027/
+
+### OsteoDenx dietary supplement capsules; "Bio-replenishment for healthy bone formation & improved joint mobility. Sold in 30 capsule and 60 capsule blister packs.  30 count UPC: 8 57294 00722 8 60 count UPC: 8 57294 00734 1 30 count UPC (Amazon): 8 57294 00725 9  60 count UPC (Amazon): 8 57294 00724 2
+- ID: fda-food-H-0230-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: BioQuad LLC
+- FDA classification: Class I
+- Reason for recall: Dietary supplement contains undeclared Milk
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100351
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0230-2027/
+
+### Tader Joe's Organic Mixed Berry Blend.  Strawberries, Blackberries, Blueberries & Raspberries.  Net Wt 12 OZ (340 g), Keep Frozen.  SKU # 97765-19547  UPC 00977654.  Resealable Bag.  Dist. & Sold Exclusively by:  Trader Joe's, Monrovia, CA  91016.  24 bags per shipping case.
+- ID: fda-food-H-0225-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Frutas y Hortalizas del Sur S.A.
+- FDA classification: Class I
+- Reason for recall: Potential E. coli O145:H28 Contamination
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100037
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0225-2027/
+
+### Great Value Organic Triple Berry Blend.  Strawberries, Blackberries, Blueberries.  Net Wt 10 OZ (283 g), Keep Frozen.  UPC  78742-11226.  Resealable Bag.  Distributed by:  Walmart Inc, Bentonville, AR  72716.  5 bags per shipping case.
+- ID: fda-food-H-0224-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Frutas y Hortalizas del Sur S.A.
+- FDA classification: Class I
+- Reason for recall: Potential E. coli O145:H28 Contamination
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100037
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0224-2027/
+
+### Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen.  UPC  78742-11213.  Resealable Bag.  Distributed by:  Walmart Inc, Bentonville, AR  72716.  5 bags per shipping case.
+- ID: fda-food-H-0223-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Frutas y Hortalizas del Sur S.A.
+- FDA classification: Class I
+- Reason for recall: Potential E. coli O145:H28 Contamination
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100037
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0223-2027/
+
+### Candy Power for Man, organic honey, 60 pieces.  Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. UPC/Barcode: 5285002251390
+- ID: fda-food-H-0222-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Eros Apothecary
+- FDA classification: Class I
+- Reason for recall: Undeclared tadalafil
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100313
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0222-2027/
+
+### Pineapple Caffeine / 2606161
+- ID: fda-food-H-0221-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Rocky Mountain Nutrition, LLC
+- FDA classification: Class I
+- Reason for recall: Undeclared milk allergen
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100266
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0221-2027/
+
+### Island Punch Caffeine / 2512293 Island Punch Caffeine / 2607291 and 2607302
+- ID: fda-food-H-0220-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Rocky Mountain Nutrition, LLC
+- FDA classification: Class I
+- Reason for recall: Undeclared milk allergen
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100266
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0220-2027/
+
+### a.) niwali Tejocote Capsules   90 Count, Herbal Supplement; White plastic bottle with white screw cap, blue and green label bearing the "niwali" logo, marked "Tejocote Capsules", "90 CAPSULES", "HERBAL SUPPLEMENT"  b.) niwali Tejocote Pieces - 90 Day Supply, Herbal Supplement; Bottle with a blue and white wrap-around label bearing the "niwali" logo, marked Tejocote Pieces", "90 DAY SUPPLY", "HERBAL SUPPLEMENT". The Supplement Facts panel states serving size 1 piece, 90 servings per container, TejoMax Fromula (Tejocote root) 78 mg. The label carries the statement "Distributed by Niwali, 20533 Biscayne Bay Drive, Suite 4, Aventura, Florida 33180"
+- ID: fda-food-H-0214-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: GLOBAL MIX INC.
+- FDA classification: Class I
+- Reason for recall: Products appear to contain toxic yellow oleander
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99938
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0214-2027/
+
+### Healthy Land; Salmon Milt; Prostar; Human Energy; Controls Prostate Enlargement, Help Easy Urinate, Improve Bladder & Urine Health, Improve Stamina, No Fatigue; 120 capsules/ 750mg UPC: 210591508049
+- ID: fda-food-H-0213-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: TCM Product, Inc.
+- FDA classification: Class I
+- Reason for recall: Undeclared allergen ingredient (Milk)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100282
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0213-2027/
+
+### Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.0 LB.  UPC 023077-007017. Sold as 24 (1-lb bags) per case.
+- ID: fda-food-H-0212-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: BWI Companies, Inc
+- FDA classification: Class I
+- Reason for recall: Potential Salmonella contamination.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100147
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0212-2027/
+
+### Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic pail, NET WT 50 LBS. No UPC.  Ingredients: Water, Sugar, Brown Sugar, Natural and Artificial Flavor, Modified Food Starch, Salt, Citric Acid, Potassium Sorbate (preservative), Sodium Benzoate (preservative). Allergens: Milk. 35855 SE Kelso Road, Boring, Oregon 97009
+- ID: fda-food-H-0211-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Ever Fresh Fruit Company LLC
+- FDA classification: Class I
+- Reason for recall: undeclared sesame.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100180
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0211-2027/
+
+### Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India for Eugia US LLC, E Windsor, NJ, 08520 Carton: NDC 55150-471-10, Vial: NDC 55150-471-01
+- ID: fda-drug-D-0200-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-25 (FDA enforcement report date)
+- Company or firm: Eugia US LLC
+- FDA classification: Class I
+- Reason for recall: Presence of Particulate Matter: identified as glass
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100263
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0200-2027/
+
+### Fresh To You Sausage, Egg & Cheese Biscuit Sandwich, net weight. 4.6 oz (131g). Refrigerated breakfast sandwich sold to the general population, packaging is flexible clear film package. UPC 8 40549 30168 4. Manufactured By: RFR Renton, WA 98057.
+- ID: fda-food-H-0229-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-18 (FDA enforcement report date)
+- Company or firm: Fresh & Ready Foods LLC
+- FDA classification: Class I
+- Reason for recall: Possible Listeria monocytogenes contamination.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100316
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0229-2027/
+
+### Country Creek Acres Alfalfa Sprout Seeds packed in a clear and silver poly bag, 16 oz, with a white adhesive label and green, yellow and blue lettering, packed in 2 oz, 4 oz, 8 oz, and/or 16 oz packages
+- ID: fda-food-H-0200-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-18 (FDA enforcement report date)
+- Company or firm: Country Creek LLC
+- FDA classification: Class I
+- Reason for recall: Products contain seed recalled from the supplier and may be contaminated with E. coli and/or Salmonella
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100206
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0200-2027/
+
+### Alfalfa Sprouts hydroponically grown. 4oz Alfalfa Sprouts were packaged in zip lock style bag and 1lb Alfalfa Sprouts were packaged in gusseted plastic bag. Produce of USA.  Francisco Family Foods, PO Box 848 Columbia falls, MT 59912
+- ID: fda-food-H-0199-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-18 (FDA enforcement report date)
+- Company or firm: Francisco Family Foods
+- FDA classification: Class I
+- Reason for recall: Potential E. coli and Salmonella contamination
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100236
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0199-2027/
+
+### Cold Smoked Sprats, 5 lbs.
+- ID: fda-food-H-0198-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-18 (FDA enforcement report date)
+- Company or firm: D & M Smoked Fish, Inc.
+- FDA classification: Class I
+- Reason for recall: May be contaminated with Clostridium botulinum
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100220
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0198-2027/
+
+### UMARY Acido Hialuronico, also known as: "New Hyaluronic Acid 850mg Sealed 30 Caps", Suplemento Alimenticio, Contenido Neto: 30 capletas de 850 mg.
+- ID: fda-drug-D-0189-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-18 (FDA enforcement report date)
+- Company or firm: IBeautiStore.com
+- FDA classification: Class I
+- Reason for recall: Marketed without approved NDA/ANDA- FDA laboratory analysis found product to be tainted with undeclared ingredients: Dexamethasone, Diclofenac and Omeprazole.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99622
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0189-2027/
+
+### 365 Whole Foods Market Standardized + Full Spectrum Blend Ashwagandha Capsules 120 count. Product Item Number: 3006661. 120 ct powder capsules in a 200cc bottle Take 1 capsule 2 times daily. Packaged in a 200cc white HDPE bottle with white cap. Whole Foods UPC: 099482520991. Label Address: Whole Foods Market, 550 Bowie Street, Austin, Texas 78703.
+- ID: fda-food-H-0204-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: Vitality Works, Inc
+- FDA classification: Class I
+- Reason for recall: Possible Salmonella contamination.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100248
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0204-2027/
+
+### Raw milk cheddar cheese packed in vacuum sealed clear plastic with a white, red and green label which reads in part as, "FAMILY FARMSTEAD MILD RAW CHEDDAR - AGED 3+ MONTHS - 100% GRASS FED, 8oz. (226g). INGREDIENTS: ORGANIC UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. UPC: 860007132216; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197".   Product is distributed as 12-8oz blocks (units)/case.
+- ID: fda-food-H-0197-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: Family Farmstead Dairy, LLC
+- FDA classification: Class I
+- Reason for recall: Potential contamination with E. coli (pathogenic non-O157 STEC).
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100137
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0197-2027/
+
+### WinCo Foods Hoagie Rolls, 6 rolls/bag. Product is packaged in clear plastic bag with red banner.  Net Wt. 16oz (1LB) 454g. UPC 0 70552 00649 2. Distributed By: WinCo Foods, LLC, Boise, ID 83704.
+- ID: fda-food-H-0196-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: WinCo Foods LLC
+- FDA classification: Class I
+- Reason for recall: Undeclared Sesame
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100193
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0196-2027/
+
+### DTF SEXUAL CHOCOLATES, UPC CODE: 757817783069, Supplier Part Number: DTF-BAR-20CT, Manufactured by or for Megladon, LLC. 2 bars per package, 22 packages per box; Serving size: 1/2 bar. Each package is a small mylar package sealed at the top. The front of the package features what appears as a chocolate bar with the letters, "DTF" that appear on the package and on the bar. The package is gold and purple. The text, "DTF" on the front of the package is pink/orange. The text on the back of the package is black and white.
+- ID: fda-food-H-0194-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: NALPAC LTD.
+- FDA classification: Class I
+- Reason for recall: Product contains undeclared sildenafil and tadalafil.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98760
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0194-2027/
+
+### Gelatelli NATURALLY FLAVORED COFFEE & VANILLA GELATO WITH COFFEE SAUCE & COOKIE PIECES 16FL OZ (1PT) 475 mL UPC 4 056489 722458 DISTRIBUTED BY: LIDL US, LLC, ARLINGTON, VA 22202 PRODUCT OF ITALY
+- ID: fda-food-H-0193-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: Lidl US TRADING
+- FDA classification: Class I
+- Reason for recall: Listeria monocytogenes. The firm received positive test result of Listeria monocytogenes in the product.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100138
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0193-2027/
+
+### Starfish Seafood Cold Smoked Norwegian Salmon
+- ID: fda-food-H-0192-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: Krasnyi Oktyabr Inc
+- FDA classification: Class I
+- Reason for recall: Contaminated with Listeria monocytogenes
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100089
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0192-2027/
+
+### Starfish Seafood Cold Smoked Trio Salmon Halibut Trout
+- ID: fda-food-H-0191-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: Krasnyi Oktyabr Inc
+- FDA classification: Class I
+- Reason for recall: Contaminated with Listeria monocytogenes
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100089
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0191-2027/
+
+### Boner Bears Chocolate Syrup, Serving size 15g, Dosage: Consume 1 Piece At Least 1 Hour Prior To Activity. Do Not Exceed 1 Piece In Any 48 Hour Period, MANUFACTURED IN: FLORIDA
+- ID: fda-food-H-0190-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: Lockout Industries, LLC
+- FDA classification: Class I
+- Reason for recall: FDA analysis revealed the presence of undeclared sildenafil.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98489
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0190-2027/
+
+### Bulk packaged Seitan Cubes; 2/ 5-pound vacuumed seal packages per case. Case is generic brown cardboard with product and company information label on the outside. (Keep Refrigerated) No SKU
+- ID: fda-food-H-0188-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: House Foods America Corporation
+- FDA classification: Class I
+- Reason for recall: Product label missing ingredient statement and allergen ingredient (wheat)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100127
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0188-2027/
+
+### ParaBien Al Grano with UPC: 0 21425 01513 4
+- ID: fda-food-H-0187-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-11 (FDA enforcement report date)
+- Company or firm: Pan Pepin, Inc.
+- FDA classification: Class I
+- Reason for recall: Contains undeclared sesame
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100122
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0187-2027/
+
+### Boner Bears CHOCOLATE, 3 DOSES PER BAR, NET WT. 22g, MALE ENHANCEMENT, DOSAGE: Consume 1 piece at least 1 hour prior to activity. Do not exceed 1 piece in any 48 hour period.  Serving size about 7 g
+- ID: fda-food-H-0186-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: JXK Enterprises, Inc.
+- FDA classification: Class I
+- Reason for recall: JXK Enterprises, Inc is voluntarily recalling Boner Bears Chocolate, Lot #BB21125, after being notified that FDA laboratory analysis confirmed the presence of sildenafil, an active ingredient in the FDA-approved prescription drug Viagra, which is not declared on the product label.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99495
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0186-2027/
+
+### Gluten Free  EAT G.A.N.G.S.T.E.R Pizza Crust and Flat Bread Mix, 5.8oz (165g) & 3.98 lbs.
+- ID: fda-food-H-0185-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: GF Blends Inc
+- FDA classification: Class I
+- Reason for recall: Products are recalled due to potential undeclared wheat gluten
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99914
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0185-2027/
+
+### Gluten Free Truly AIP Rustic Bread Mix, 14 oz
+- ID: fda-food-H-0184-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: GF Blends Inc
+- FDA classification: Class I
+- Reason for recall: Products are recalled due to potential undeclared wheat gluten
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99914
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0184-2027/
+
+### Gluten Free Truly AIP All Purpose Baking Mix Flour 15.3 oz
+- ID: fda-food-H-0183-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: GF Blends Inc
+- FDA classification: Class I
+- Reason for recall: Products are recalled due to potential undeclared wheat gluten
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99914
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0183-2027/
+
+### Riad's Oliva to Go Hummus
+- ID: fda-food-H-0181-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: Oliva on Main
+- FDA classification: Class I
+- Reason for recall: contains undeclared sesame
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100088
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0181-2027/
+
+### Riad's Oliva to Go Spicy Baba Ghanouj
+- ID: fda-food-H-0180-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: Oliva on Main
+- FDA classification: Class I
+- Reason for recall: contains undeclared sesame
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100088
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0180-2027/
+
+### Riad's Oliva to Go Baba Ghanouj
+- ID: fda-food-H-0179-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: Oliva on Main
+- FDA classification: Class I
+- Reason for recall: contains undeclared sesame
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100088
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0179-2027/
+
+### EDEN BROTHERS Broccoli Seeds - Calabrese. Sold in packets, Net Wt. 1oz pouches, UPC SVBRO111 -qb2 & 1 Pound pouches UPC SVBRO111 -qb4.
+- ID: fda-food-H-0177-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: EDEN BROTHERS
+- FDA classification: Class I
+- Reason for recall: Salmonella
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99993
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0177-2027/
+
+### ZestiGreens Broccoli Seeds for Sprouting & Microgreens; 8 OZ; Heirloom Broccoli Seeds.  SKU: X004IOM4AJ ZestiGreens Broccoli Seeds for Sprouting & Microgreens; 16 OZ; Heirloom Broccoli Seeds.  SKU: B0D5289F94
+- ID: fda-food-H-0176-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-11-04 (FDA enforcement report date)
+- Company or firm: FORTUNA MARKETING, INC
+- FDA classification: Class I
+- Reason for recall: Broccoli seeds potentially contaminated with Salmonella
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100118
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0176-2027/
+
+### Heirloom Homegrown Green Sprouting Calabrese Broccoli Sprouts Seed. Net wt. 8oz ASIN #B09P49WHHP, UPC 8 50056 62744 3. EAK Distribution LLC 5830 E. 2nd St. PMB 91446 Casper, WY 82609  Label with Growing Instructions ***Easy to Grow ***Up to 24 Servings***90%+ Germination Rates***Shelf Stable for 2+ Years
+- ID: fda-food-H-0174-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: EAK Distribution LLC
+- FDA classification: Class I
+- Reason for recall: Salmonella.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100040
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0174-2027/
+
+### Gardners Basics brand Waltham 29 Broccoli Sprouting Seeds packaged in a white and green resealable pouch, net weight 1 pound (454 g), with UPC: 848137042889. The bag is marked with Packed for 2027.
+- ID: fda-food-H-0173-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: Gardeners Basics
+- FDA classification: Class I
+- Reason for recall: Salmonella
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100077
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0173-2027/
+
+### PRIMAL HERBS, VOLUME, HERBAL SUPPLEMENT, Net Wt. 8.5 oz, 30 servings
+- ID: fda-food-H-0172-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: PRIMAL SUPPLEMENTS GROUP LLC
+- FDA classification: Class I
+- Reason for recall: FDA laboratory analysis confirmed that Primal Herbs Volume contains sildenafil not listed on the product label.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98583
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0172-2027/
+
+### Wild West Seeds Broccoli Seeds Green Sprouting Calabrese lot #4105. Net Wt. 50lb. Wild West Seeds Broccoli Waltham29 Seeds lot #4475 (this lot was sent to only one consignee). Net Wt. 50lb.
+- ID: fda-food-H-0171-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: Wild West Seed Inc
+- FDA classification: Class I
+- Reason for recall: Salmonella
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99985
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0171-2027/
+
+### Bread Crumbs; packaged in 1lb, 5lb, 50lb clear plastic units. No UPC
+- ID: fda-food-H-0146-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: El Ruisenor De Mexico, Inc.
+- FDA classification: Class I
+- Reason for recall: undeclared allergen ingredient (Milk, Wheat, Sesame, Soy)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99727
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0146-2027/
+
+### Homestyle Poblano Mole; packaged in 1lb, 5lb, 22lb clear plastic units. No UPC
+- ID: fda-food-H-0142-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: El Ruisenor De Mexico, Inc.
+- FDA classification: Class I
+- Reason for recall: undeclared allergen ingredient (Sesame, Peanuts, Wheat, Soy, Sulfites)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99727
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0142-2027/
+
+### Special Red Almond Mole Powder; packaged in 1lb, 5lb, 11lb clear plastic units. No UPC
+- ID: fda-food-H-0141-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: El Ruisenor De Mexico, Inc.
+- FDA classification: Class I
+- Reason for recall: undeclared allergen ingredient (Sesame, Peanuts, Wheat, Soy, Almonds, Walnuts, Yellow#5, Yellow#6, Red#40, Blue#2)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99727
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0141-2027/
+
+### Horchata Drink Mix; packaged in 1lb, 5lb, 50lb clear plastic units. No UPC
+- ID: fda-food-H-0136-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: El Ruisenor De Mexico, Inc.
+- FDA classification: Class I
+- Reason for recall: undeclared allergen ingredient (Milk)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99727
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0136-2027/
+
+### Fritura Rueda Papa / Potato Wheel Snack; packed in a clear plastic 1lb, 5lb, 33lb unit sizes. No UPC
+- ID: fda-food-H-0123-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: El Ruisenor De Mexico, Inc.
+- FDA classification: Class I
+- Reason for recall: undeclared allergen ingredient (Wheat)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99727
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0123-2027/
+
+### Brevital Sodium (Methohexital Sodium), For Injection, USP, 500 mg/vial, 500 mg Multiple Dose Vial,, Rx only, Distributed by: Par Pharmaceutical, Chestnut Ridge, NY 10977, NDC: 42023-105-01.
+- ID: fda-drug-D-0156-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: Par Health USA, LLC
+- FDA classification: Class I
+- Reason for recall: Presence of Particulate Matter; Particulates identified as cellulose
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100051
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0156-2027/
+
+### Glutathione Injection (Glutathione-L, Ascorbic Acid, Sodium Hydroxide, Bacteriostatic Water), 200 mg/mL, 10 mL multi-dose vial, Rx only, Subcutaneous Only, Greenwich Rx.
+- ID: fda-drug-D-0084-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: Greenwich Rx
+- FDA classification: Class I
+- Reason for recall: Microbial Contamination of Sterile Products
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100004
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0084-2027/
+
+### Argatroban Injection, USP, 250 mg/2.5mL (100 mg/mL), 2.5 mL x 1 Single Dose Vial, Rx only, Manufactured for: Endo USA, Malvern,PA 19355/ Argatroban Injection, 250 mg/2.5mL (100 mg/mL), 2.5 mL x 1 Single Dose Vial, Rx only, Distributed by: Par Pharmaceutical, Cranbury, NJ 08512, NDC 42023-182-89.
+- ID: fda-drug-D-0083-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: Par Health USA, LLC
+- FDA classification: Class I
+- Reason for recall: Particulate matter: particulate matter identified as cellulose, polystyrene, polyethylene teraphalate, stainless steel, or stopper material in the product solution.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100072
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0083-2027/
+
+### Argatroban Injection, USP, 250 mg/2.5mL (100 mg/mL), 2.5 mL x 1 Single Dose Vial, Rx only, Manufactured for: Endo USA, Malvern,PA 19355/Argatroban Injection, 250 mg/2.5mL (100 mg/mL), 2.5 mL x 1 Single Dose Vial, Rx only,  Distributed by: Par Pharmaceutical, Chestnut Ridge, NY 10977, NDC 42023-182-01.
+- ID: fda-drug-D-0082-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-28 (FDA enforcement report date)
+- Company or firm: Par Health USA, LLC
+- FDA classification: Class I
+- Reason for recall: Particulate matter: particulate matter identified as cellulose, polystyrene, polyethylene teraphalate, stainless steel, or stopper material in the product solution.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100072
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0082-2027/
+
+### Deano's Pasta; Pear and Pecorino Triangoli Ravioli, 1lb.; Ingredients: Dough: Semolina (Wheat, Niacin, Thiamine, Mononitrate, Riboflavin, Folic Acid), Water, Fresh Eggs, Salt. Filling: Pears, Ricotta (Whey, Cream, Milk), Pecorino Cheese (Milk, Cultures, Salt, Enzymes), Breadcrumbs (Wheat Flour, Cane Sugar, Yeast, Salt), Brandy, Dark Brown Sugar, Salt, Black Pepper.; CONTAINS: WHEAT, MILK, EGG ingredients; MAY CONTAIN OTHER ALLERGENS; KEEP FROZEN
+- ID: fda-food-H-0092-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-21 (FDA enforcement report date)
+- Company or firm: DEANO'S PASTA
+- FDA classification: Class I
+- Reason for recall: Undeclared Lobster
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99966
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0092-2027/
+
+### GRAZIERS RAW SMOKED CHEDDAR NET WT. 5 LBS Item 6513  Sierra Nevada Cheese Company Willows, California 95988 Plant No. 06-325
+- ID: fda-food-H-0101-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Sierra Nevada Cheese Company, Inc
+- FDA classification: Class I
+- Reason for recall: Potential contamination due to E. coli O26:H11.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99986
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0101-2027/
+
+### SIERRA NEVADA GRAZIERS RAW SHARP CHEDDAR NET WT. 8oz. (225g) ITEM 6507  Plant No. 06-325 Willows, California 95988  Product of California  UPC: 687652165075  -----  SIERRA NEVADA GRAZIERS RAW SHARP CHEDDAR NET WT. 5 LBS Item 6511  Sierra Nevada Cheese Company Willows, California 95988 Plant No. 06-325  -----  SIERRA NEVADA CHEESE GRAZIERS RAW MILK SHARP CHEDDAR NET WT. 40 LBS Item 6516
+- ID: fda-food-H-0100-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Sierra Nevada Cheese Company, Inc
+- FDA classification: Class I
+- Reason for recall: Potential contamination due to E. coli O26:H11.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99986
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0100-2027/
+
+### SIERRA NEVADA GRAZIERS RAW MEDIUM CHEDDAR NET WT. 16oz. (454g) ITEM 6501  Plant No. 06-325 Willows, California 95988  Product of California  UPC: 687652165013  -----  SIERRA NEVADA GRAZIERS RAW MEDIUM CHEDDAR NET WT. 8oz. (225g) ITEM 6506  Plant No. 06-325 Willows, California 95988  Product of California  UPC: 687652165068  -----  SIERRA NEVADA GRAZIERS RAW MEDIUM CHEDDAR NET WT. 5 LBS Item 6510  Sierra Nevada Cheese Company Willows, California 95988 Plant No. 06-325  -----  SIERRA NEVADA CHEESE GRAZIERS RAW MILK MEDIUM CHEDDAR NET WT. 40 LBS Item 6515
+- ID: fda-food-H-0099-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Sierra Nevada Cheese Company, Inc
+- FDA classification: Class I
+- Reason for recall: Potential contamination due to E. coli O26:H11.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99986
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0099-2027/
+
+### SIERRA NEVADA GRAZIERS RAW JALAPENO JACK NET WT. 8oz. (225g) ITEM 6403  Plant No. 06-325 Willows, California 95988  Product of California  UPC: 687652164030  -----  SIERRA NEVADA GRAZIERS RAW JALAPENO JACK NET WT. 5 LBS Item 6426  Sierra Nevada Cheese Company Willows, California 95988 Plant No. 06-325
+- ID: fda-food-H-0098-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Sierra Nevada Cheese Company, Inc
+- FDA classification: Class I
+- Reason for recall: Potential contamination due to E. coli O26:H11.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99986
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0098-2027/
+
+### SIERRA NEVADA GRAZIERS RAW MONTEREY JACK NET WT. 8oz. (225g) ITEM 6400  Plant No. 06-325 Willows, California 95988  UPC: 687652164009  -----  SIERRA NEVADA GRAZIERS RAW MONTEREY JACK NET WT. 5 LBS Item 6425  Sierra Nevada Cheese Company Willows, California 95988 Plant No. 06-325
+- ID: fda-food-H-0097-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Sierra Nevada Cheese Company, Inc
+- FDA classification: Class I
+- Reason for recall: Potential contamination due to E. coli O26:H11.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99986
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0097-2027/
+
+### biQ-FEL, 16.9 fl oz (500 mL), 17 servings per bottle, Manufactured by ALMENAT SAS AV 39 OESTE No 10 OESTE-18 CALI VALLE INDUSTRIA COLOMBIANA; Distributed by: Biofel
+- ID: fda-food-H-0017-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: A&P CREATIONS
+- FDA classification: Class I
+- Reason for recall: Product contains undeclared Sildenafil and Tadalafil.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99872
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0017-2027/
+
+### X10 Natural Enhancement Supplement, 0.5 fl oz/sachet (15 mL), 7 sachets/box, UPC: 7708075247094, Manufactured by FutuPro S.A.S., Colombian Industry; Distributed by Natur Fuel, 2725 Armstrong Avenue, Clermont, FL 34714.
+- ID: fda-food-H-0016-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: A&P CREATIONS
+- FDA classification: Class I
+- Reason for recall: Product contains undeclared Sildenafil and Tadalafil.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99872
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0016-2027/
+
+### Lemon Alfredo Fettuccine packed in a yellow plastic sealed bag with pink and black lettering; label reads in part as "bettergoods Lemon Alfredo Fettuccine, MADE IN ITALY, NET WT 22 OZ, BEST if Used By: SEP 21 2027 L6081A, UPC 194346442706, DISTRIBUTED BY: Walmart Inc., Bentonville, AR 72716 PRODUCT OF ITALY
+- ID: fda-food-H-0014-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: GIAS FOOD INC.
+- FDA classification: Class I
+- Reason for recall: Contamination with Listeria monocytogenes
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100010
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0014-2027/
+
+### Berlin Seeds Alfalfa Sprouting Seeds, packaged in 1/4 lb., 1/2 lb., 1 lb., and 5 lb. resealable bags and 50 lb. woven poly bags
+- ID: fda-food-H-0013-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Berlin Seeds
+- FDA classification: Class I
+- Reason for recall: Product contains alfalfa seed recalled by the supplier due to potential E. coli and/or Salmonella contamination.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99894
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0013-2027/
+
+### Donutful Chocolate Dipped Vanilla Cake Donuts - 7.05oz/10ct.Case Configuration  5 count carton, 6 cartons per case. UPC 850041392103. Paperboard carton containing 5 individually wrapped packages of two donuts each. UPC: 850041392103. The Better Bakehouse Snack Co.  3651 Lindell Rd, Suite D700  Las Vegas, NV 89103
+- ID: fda-food-H-0011-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: The Better Bakehouse Snack Company
+- FDA classification: Class I
+- Reason for recall: Undeclared Milk.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99686
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0011-2027/
+
+### LEASA Alfalfa Sprouts; packaged in plastic clamshell containers; KEEP REFRIGERATED; NET WT. 6 OZ. (170g); Grown & Packaged by: LEASA Industries Co., Inc., Mami FL 33147; Product of USA; UPC: 0 75465 11111 0
+- ID: fda-food-H-0003-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: LEASA  Industries Co., Inc.
+- FDA classification: Class I
+- Reason for recall: Seeds may have been contaminated with E.coli
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99951
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0003-2027/
+
+### LEASA Living Alfalfa Sprouts; packaged in plastic clamshell containers; KEEP REFRIGERATED; NET WT. 4 OZ. (113g); Grown & Packaged by: LEASA Industries Co., Inc., Mami FL 33147; Product of USA; UPC: 0 75465 55912 7
+- ID: fda-food-H-0002-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: LEASA  Industries Co., Inc.
+- FDA classification: Class I
+- Reason for recall: Seeds may have been contaminated with E. coli
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99951
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-0002-2027/
+
+### WAP Sensual Enhancement Capsules, 1 capsule per blister pack, UPC 6 80174 00463 1
+- ID: fda-drug-D-0071-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Erotic Enhancers
+- FDA classification: Class I
+- Reason for recall: Marketed Without an Approved NDA/ANDA: Found to contain undeclared sildenafil, tadalafil and flibanserin
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99029
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0071-2027/
+
+### Tri-Immune Boost (Glutathione: 200 mg, Ascorbic Acid: 200 mg, Zinc: 2.5 mg), 30 mL vial, Rx only, Centric Compounding, 7447 Harwin Dr. Suite 111, Houston, TX 77036
+- ID: fda-drug-D-0048-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Centric Compounding LLC
+- FDA classification: Class I
+- Reason for recall: Microbial Contamination of Sterile Products - out of specifications results were obtained for bacterial endotoxin.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99860
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0048-2027/
+
+### Multidose Myers Cocktail (Ascorbic Acid 500 mg/10 mL, Calcium Gluconate 10 mg/mL. Calcium Panthothenate 2 mg/10 mL, Glutathione-L 200 mg/10mL, Magnesium Chloride 800 mg/10 mL, Methylcobalamin 1 mg/10 mL, B-Complex 1 ml/10 mL, Zinc Sulfate 2.5 mg/10 mL) IV injection, 3 Myers Cocktails (1 Myers/10 mL), 30 mL vial, Rx only, Centric Compounding, 7447 Harwin Dr. Suite 111, Houston, TX 77036
+- ID: fda-drug-D-0047-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Centric Compounding LLC
+- FDA classification: Class I
+- Reason for recall: Microbial Contamination of Sterile Products - out of specifications results were obtained for bacterial endotoxin.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99860
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0047-2027/
+
+### Glutathione 200 mg/mL, 30 mL multi-dose vial, Rx only, Centric Compounding, 7447 Harwin Dr. Suite 111, Houston, TX 77036
+- ID: fda-drug-D-0046-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-14 (FDA enforcement report date)
+- Company or firm: Centric Compounding LLC
+- FDA classification: Class I
+- Reason for recall: Microbial Contamination of Sterile Products - out of specifications results were obtained for bacterial endotoxin.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99860
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0046-2027/
+
+### Todd's Seeds Variety Pack of Sprouting Seeds - Broccoli, Alfalfa, Radish Mung & Clover, packaged as a multi-pack consisting of 2 oz. heat-sealed resealable bags each
+- ID: fda-food-H-1409-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: TODD'S SEEDS LLC
+- FDA classification: Class I
+- Reason for recall: Products contain alfalfa seed recalled by the supplier and may be contaminated with E. coli and/or Salmonella (downstream recall)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99887
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1409-2026/
+
+### Todd's Seeds Alfalfa & Mung Bundle (1lb each), packaged separately in heat-sealed resealable bags
+- ID: fda-food-H-1408-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: TODD'S SEEDS LLC
+- FDA classification: Class I
+- Reason for recall: Products contain alfalfa seed recalled by the supplier and may be contaminated with E. coli and/or Salmonella (downstream recall)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99887
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1408-2026/
+
+### Todd's Seeds Salad Sprouting Mixture - Broccoli, Mustard, Alfalfa and Cabbage, packaged in heat-sealed resealable bags in the following sizes: 1/4 lb., 1/2 lb., and 1 lb.
+- ID: fda-food-H-1407-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: TODD'S SEEDS LLC
+- FDA classification: Class I
+- Reason for recall: Products contain alfalfa seed recalled by the supplier and may be contaminated with E. coli and/or Salmonella (downstream recall)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99887
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1407-2026/
+
+### Todd's Seeds Sprouting Seed Mix - Broccoli, Radish, Alfalfa, packaged in heat-sealed resealable bags in the following sizes: 1/4 lb., 1/2 lb., 1 lb., and 5 lb.
+- ID: fda-food-H-1406-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: TODD'S SEEDS LLC
+- FDA classification: Class I
+- Reason for recall: Products contain alfalfa seed recalled by the supplier and may be contaminated with E. coli and/or Salmonella (downstream recall)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99887
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1406-2026/
+
+### Todd's Seeds Broccoli & Friends Sprouting Seed Mix - Broccoli, Alfalfa, Radish, Clover, packaged in 1 oz. sample packets and heat-sealed resealable bags in the following sizes: 1/4 lb., 1/2 lb., 1 lb., 2.5 lb., and 5 lb.
+- ID: fda-food-H-1405-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: TODD'S SEEDS LLC
+- FDA classification: Class I
+- Reason for recall: Products contain alfalfa seed recalled by the supplier and may be contaminated with E. coli and/or Salmonella (downstream recall)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99887
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1405-2026/
+
+### Todd's Seeds Alfalfa Sprouting Seeds, packaged in heat-sealed resealable bags in the following sizes: 1/4 lb., 1/2 lb., 1 lb., 2.5 lb., and 5 lb.
+- ID: fda-food-H-1404-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: TODD'S SEEDS LLC
+- FDA classification: Class I
+- Reason for recall: Products contain alfalfa seed recalled by the supplier and may be contaminated with E. coli and/or Salmonella (downstream recall)
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99887
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1404-2026/
+
+### Coco G's Courmet Flaming Cheddar Hots, Spicy Cheddar Cheese Popcorn.  Packaged in the following sized plastic bags:   1.  2.5 oz (81g), UPC 6 94161-25911 9.   2.  4.15 oz (118g), UPC 6 94161-38911 3.   3.  5 oz (142g), UPC 6 94161-60005 8.    761 Commerce Dr. Unit F, Union Grove, WI  53182
+- ID: fda-food-H-1403-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: Coco G's Snack Foods, Inc.
+- FDA classification: Class I
+- Reason for recall: Potential Salmonella contamination.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98954
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1403-2026/
+
+### Salata Salad Kitchen JalapenÂ¿o Avocado Dressing.  Keep Refrigerated.   Packaged in the following sizes:  1.  12.5 fl. oz. (369 mL), UPC 8 50043-70646 5.   2.  1 gallon jugs, 4 per shipping case. Made by Salata Dressings, 16720 Park Row Dr., Houston, TX  77084.
+- ID: fda-food-H-1398-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: Salata Dressings, LLC
+- FDA classification: Class I
+- Reason for recall: This recall was initiated due to potential Salmonella contamination in diced jalapeÂ¿no received from the supplier
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99602
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1398-2026/
+
+### Dexmedetomidine HCl in 0.9% Sodium Chloride Injection, 400 mcg/100 mL (4mcg/mL), Rx Only, 10x100 mL Single-Dose Vials per carton, Manufactured for: Endo USA, Malvern, PA 19355, Carton: NDC 42023-187-10. Vial NDC:  42023-187-01
+- ID: fda-drug-D-0072-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: Par Health USA, LLC
+- FDA classification: Class I
+- Reason for recall: Presence of Particulate Matter: the particulate was identified as cellulose or stopper material
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99890
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0072-2027/
+
+### Omni Gold Anti-Marks Cream Extra Brightening, packaged in a plastic container, further packaged in a box, White Gold International, Lahore, Pakistan
+- ID: fda-drug-D-0044-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: DANALVIG LLC
+- FDA classification: Class I
+- Reason for recall: Presence of Foreign Substance; FDA analysis found the products to be tainted with mercury.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99857
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0044-2027/
+
+### Orbi 20, Whitening Cream formulated to Brighten Fresh, Glowing and Even tone skin packaged in a plastic container, further packaged in a box, White Gold International, Lahore, Pakistan
+- ID: fda-drug-D-0043-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-10-07 (FDA enforcement report date)
+- Company or firm: DANALVIG LLC
+- FDA classification: Class I
+- Reason for recall: Presence of Foreign Substance; FDA analysis found the products to be tainted with mercury.
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99857
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0043-2027/
+
+### Lemon Alfredo Fettuccine packed in a yellow plastic sealed bag with pink and black lettering; label reads in part as "bettergoods Lemon Alfredo Fettuccine, MADE IN ITALY, NET WT 22 OZ, BEST if Used By: SEP 20 2027 L6080C, UPC 194346442706, DISTRIBUTED BY: Walmart Inc., Bentonville, AR 72716 PRODUCT OF ITALY
+- ID: fda-food-H-1396-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-09-30 (FDA enforcement report date)
+- Company or firm: GIAS FOOD INC.
+- FDA classification: Class I
+- Reason for recall: Contamination with Listeria monocytogenes
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99853
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1396-2026/
+
+### Fromagerie Coop de Mean Cabricharme and Belgium Cabricharme Shelf life: 30 days, all dates through and including 10/7/2026 Packaging: Plastic wrapped by slice Net Wt.: Various, cut from whole wheel and priced by weight with Whole Foods Market scale label PLUs: 54670, 57953
+- ID: fda-food-H-1395-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-09-30 (FDA enforcement report date)
+- Company or firm: WFM Purchasing, LP
+- FDA classification: Class I
+- Reason for recall: Undeclared Egg Allergen
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99874
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1395-2026/
+
+### Evergreen Fresh Sprouts LLC, Broccoli Sprouts, packaged in clear plastic zip lock bag, net wt. 4oz, UPC 8 38796 00105 1.  Firm distributed cases (6/4oz. bags per case) to distributor.
+- ID: fda-food-H-1390-2026
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-09-30 (FDA enforcement report date)
+- Company or firm: Evergreen Fresh Sprouts LLC
+- FDA classification: Class I
+- Reason for recall: Salmonella
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99842
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-food-h-1390-2026/
+
+### 0.9% Sodium Chloride Injection, USP, 100 mL single-dose container, ICU Medical, Inc., Lake Forest, Illinois 60045, USA, NDC 0990-7984-23.
+- ID: fda-drug-D-0001-2027
+- Agency: U.S. Food and Drug Administration
+- Date: 2026-09-30 (FDA enforcement report date)
+- Company or firm: Otsuka ICU Medical LLC
+- FDA classification: Class I
+- Reason for recall: Product Mix-up: Product overwrap labeled as 0.9% SODIUM CHLORIDE Injection, USP may contain a bag of POTASSIUM CHLORIDE Inj.10 mEq
+- Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99892
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0001-2027/
+
+## CPSC consumer product recalls (128)
+
+### Propain Recalls Spindrift 5 AL Mountain Bicycles Due to Risk of Serious Injury or Death from Fall Hazard
+- ID: cpsc-27154
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Propain Bicycles North America, of Vancouver, Washington
+- Hazard: The recalled bicycles’ frame can develop a hairline fracture near a weld, causing the head tube to separate, posing a risk of serious injury or death from a fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27154/
+
+### CLAM Outdoors Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards
+- ID: cpsc-27153
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: CLAM Outdoors, of Rogers, Minnesota
+- Hazard: The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27153/
+
+### iGarden Recalls Swim Jets Due to Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act
+- ID: cpsc-27152
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: iGarden International Inc., of Casper, Wyoming
+- Hazard: The swim jets violate the entrapment protection standards of the Virginia Graeme Baker Pool and Spa Safety Act (VGBA), posing an entrapment hazard to swimmers and bathers. The swim jets also do not bear the required product markings, statements regarding the service life of the swim jets, and do not include installation and maintenance instructions.
+- Official notice: https://www.cpsc.gov/Recalls/2027/iGarden-Recalls-Swim-Jets-Due-to-Entrapment-and-Drowning-Hazards-Violate-Virginia-Graeme-Baker-Pool-Spa-Safety-Act
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27152/
+
+### ZZZTLI Recalls IMSGVIFO Roll-Up Bamboo Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings
+- ID: cpsc-27151
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Shaanxi Kakatengfan Trading Co., Ltd., dba ZZZTLI, of China
+- Hazard: The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings
+- Official notice: https://www.cpsc.gov/Recalls/2027/ZZZTLI-Recalls-IMSGVIFO-Roll-Up-Bamboo-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27151/
+
+### Vanderhall Expands Recall of Brawley GTS Electric Recreational Off-road Vehicles (ROVs) Due to Risk of Serious Injury or Death from Injury and Crash Hazard
+- ID: cpsc-27150
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Vanderhall North America, LLC, of Provo, Utah
+- Hazard: The recalled vehicles’ steering shaft can loosen or disconnect, causing loss of steering control, posing a risk of serious injury or death from injury or crash hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27150/
+
+### There For You Recalls Light-Up Party Banners Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries
+- ID: cpsc-27149
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Hangzhou Shuairun Technology Co., Ltd. dba There For You, of China
+- Hazard: The banners violate the mandatory safety standard for consumer products with button cell and coin batteries because the lithium coin batteries for the LED light strips can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27149/
+
+### Right Way Light Recalls Funride Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs
+- ID: cpsc-27148
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Right Way Light, LLC, of Denver, Colorado
+- Hazard: The recalled youth ATVs violate the federal mandatory ATV safety standard, posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard. Additionally, the youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety and include free rider training, dissemination of safety information, age recommendations and other safety measures.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Right-Way-Light-Recalls-Funride-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27148/
+
+### Preppy Goose Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standard for Children’s Sleepwear
+- ID: cpsc-27147
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Girl & Company Inc, dba Preppy Goose, of Canada
+- Hazard: The recalled children’s pajamas violate the mandatory flammability safety standard for children’s sleepwear, posing a risk of serious burn injuries or death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Preppy-Goose-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standard-for-Childrens-Sleepwear
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27147/
+
+### NIOIIKIT Recalls Rocking Chairs Due to Risk of Serious Injury or Death from Fall Hazard
+- ID: cpsc-27146
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Shenzhenyixingchendianzishangwuyouxiangongsi dba NIOIIKIT of China
+- Hazard: The chairs can collapse during use, posing a risk of serious injury or death from a fall.
+- Official notice: https://www.cpsc.gov/Recalls/2027/NIOIIKIT-Recalls-Rocking-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27146/
+
+### LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries
+- ID: cpsc-27145
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Guangzhou Lichengbei Battery Technology Co., Ltd., dba LiCB, of China
+- Hazard: The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27145/
+
+### Guangdong Global Lihua Technology Group Recalls Anrli Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs
+- ID: cpsc-27144
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Guangdonghuanqiulihuakejijingsi (Guangdong Global Lihua Technology Group Co., Ltd.), of China
+- Hazard: The recalled youth ATVs violate the federal mandatory ATV safety standard posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard. Additionally, the youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety, and include free rider training, dissemination of safety information, age recommendations and other safety measures.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Guangdong-Global-Lihua-Technology-Group-Recalls-Anrli-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27144/
+
+### Forney Recalls Pressure Washer Hoses Due to Risk of Serious Injury from Impact and Burn Hazards
+- ID: cpsc-27143
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Forney Industries, of Fort Collins, Colorado
+- Hazard: The recalled pressure washer hose’s fittings can leak cold or hot water or forcibly separate from the hose when pressurized, posing risk of serious injury from impact and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Forney-Recalls-Pressure-Washer-Hoses-Due-to-Risk-of-Serious-Injury-from-Impact-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27143/
+
+### CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard
+- ID: cpsc-27142
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: CompoCloset Ltd., of the United Kingdom
+- Hazard: The lithium-ion batteries in the recalled S1 Dry Flush Sealing Toilets and S1 Adapter Kits do not prevent charging below zero degrees Celsius (32 degrees Fahrenheit), which can cause battery damage, an internal short circuit and a thermal event, posing a risk of serious injury or death from a fire hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27142/
+
+### Black & Decker Recalls Over One Million of Certain DEWALT 10” Circular Saw Blades Due to Risk of Serious Injury from Puncture and Laceration Hazards
+- ID: cpsc-27141
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Black & Decker (U.S.) Inc., of Towson, Maryland
+- Hazard: The saw blade teeth can detach during use, posing a risk of puncture and laceration hazards from impacts by detached pieces.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27141/
+
+### Bashert Recalls Greaton, Treaton and Nutan Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability
+- ID: cpsc-27140
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Bashert of the USA Inc., dba Bashert, of Brooklyn, New York
+- Hazard: The mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Bashert-Recalls-Greaton-Treaton-and-Nutan-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27140/
+
+### BAYUE-AC Recalls Roll-up Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings
+- ID: cpsc-27139
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Shanxi Yugao E-Commerce Co., Ltd., dba BAYUE-AC, of China
+- Hazard: The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings
+- Official notice: https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27139/
+
+### Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries
+- ID: cpsc-27138
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: ASI Associate, Inc., dba Arbor Scientific, of Saline, Michigan
+- Hazard: The recalled products violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27138/
+
+### American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard
+- ID: cpsc-27137
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-17 (CPSC recall date)
+- Company or firm: Vuly Play Group, dba American Play LLC, of Los Angeles, California
+- Hazard: The swing’s seats in the playground equipment can detach, posing a risk of serious injury from fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/American-Play-Recalls-Vuly-Play-Childrens-Playground-Equipment-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27137/
+
+### BRIGHTZ Recalls StreamerBrightz Lighted Tassels Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries
+- ID: cpsc-27135
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: BRIGHTZ, of Ottawa Lake, Michigan
+- Hazard: The lighted tassels violate the mandatory safety standard for consumer products with button cell and coin batteries because the coin batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27135/
+
+### Magnicore Laboratories Recalls Magnecron Fidget Magnetic Jewelry Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Magnets
+- ID: cpsc-27134
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Magnicore Laboratories LLC, of Madison, Wisconsin
+- Hazard: The recalled jewelry violates the mandatory standard for magnets because the high-powered magnets can break apart or loosen and detach, posing an ingestion hazard. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27134/
+
+### Make Believe Ideas Recalls ‘I Spy a Fly!’ Board Books Due to Choking Hazard
+- ID: cpsc-27133
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Make Believe Ideas Ltd., of United Kingdom
+- Hazard: The fly’s wings on the last page of the recalled books can detach when pulled, posing a choking hazard to small children.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27133/
+
+### SRAM Recalls RockShox ZEB Bicycle Forks Due to Risk of Serious Injury or Death from Crash and Fall Hazards
+- ID: cpsc-27132
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: SRAM, LLC of Chicago, Illinois
+- Hazard: The recalled bicycle forks can lose air pressure, causing a rider to lose control, posing a risk of serious injury or death from crash and fall hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/SRAM-Recalls-RockShox-ZEB-Bicycle-Forks-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-and-Fall-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27132/
+
+### Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards
+- ID: cpsc-27131
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Alliance Sports Group, LP, of Roanoke, Texas
+- Hazard: The power banks’ lithium-ion battery can overheat and ignite, posing a risk of serious injury or death from fire or burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27131/
+
+### Oitnlaughter Recalls Video Game LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27130
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Shenzhen Dami Trading Co., Ltd., dba Oitnlaughter, of China
+- Hazard: The recalled finger light toys violate the mandatory safety standard for children’s toys because the toys contain button cell batteries that can be easily accessed by children. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27130/
+
+### OLLIEGE Recalls Halloween LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27129
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Shenzhen Jinzhou E-Commerce Co., Ltd. dba Olliege, of China
+- Hazard: The recalled finger light toys violate the mandatory safety standard for children’s toys because the toys contain button cell batteries that can be easily accessed by children. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27129/
+
+### The T-Shirt Guys Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27128
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: The T-Shirt Guys, of Los Angeles, California
+- Hazard: The mystery squishy bun toys violate the mandatory safety standard for toys because the water beads inside the buns expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child’s body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child.
+- Official notice: https://www.cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27128/
+
+### Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets
+- ID: cpsc-27127
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Wuhan Minfan E-commerce Co., Ltd., dba Min Deal, of China
+- Hazard: The bicycle helmets in the recalled sets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with impact attenuation, positional stability, labeling and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27127/
+
+### Trek Bicycle Recalls Marlin Bicycles Due to Risk of Serious Injury from Fall Hazard
+- ID: cpsc-27126
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Trek Bicycle Corporation, of Waterloo, Wisconsin
+- Hazard: A crack can form in the head tube of the recalled bicycles, which can allow the fork to separate from the bicycle frame, posing a risk of serious injury from a fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27126/
+
+### Coleman Recalls Camping Stoves Due to Risk of Serious Injury or Death from Fire and Burn Hazards
+- ID: cpsc-27125
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: The Coleman Company, Inc., of Wichita, Kansas
+- Hazard: The valve assembly within the fuel tank on the recalled stoves can fail to operate properly and enable excess fuel around the stove burners, posing a risk of serious injury or death from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27125/
+
+### SHEIN Distribution Corporation Recalls Magnetic Balls Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27124
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: SHEIN Distribution Corporation, of Los Angeles, California
+- Hazard: The sensory ball sets violate the mandatory standard for toys because they are high-powered magnets, posing a deadly ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27124/
+
+### Bestway Recalls Certain Bestway and Coleman Above-Ground Pools with Compression Straps Due to Drowning Hazard
+- ID: cpsc-27123
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Bestway (Hong Kong) International Ltd., of China
+- Hazard: The compression strap that runs on the inside of the vertical support legs may create a foothold in some circumstances, including if set up on inclined or uneven ground or at inadequate water levels, and may allow a child access to the pool, posing a drowning hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Bestway-Recalls-Certain-Bestway-and-Coleman-Above-Ground-Pools-with-Compression-Straps-Due-to-Drowning-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27123/
+
+### Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards
+- ID: cpsc-27122
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Capital Brands Distribution, LLC, of Los Angeles, California
+- Hazard: The recalled blenders can over-pressurize and forcibly separate, posing burn and laceration hazards when the rim of the cup is damaged.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27122/
+
+### Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards
+- ID: cpsc-27121
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-10 (CPSC recall date)
+- Company or firm: Quince, of San Francisco, California
+- Hazard: The recalled electric salt and pepper mills can overheat while in use, posing risk of serious injury from burn and fire hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27121/
+
+### Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard
+- ID: cpsc-27117
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-03 (CPSC recall date)
+- Company or firm: Hunt Arsenal, LLC, of Frankenmuth, Michigan
+- Hazard: The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27117/
+
+### Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards
+- ID: cpsc-27116
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-03 (CPSC recall date)
+- Company or firm: Fantasia Trading LLC, of Ontario, Canada
+- Hazard: The recalled speakers’ lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27116/
+
+### LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard
+- ID: cpsc-27115
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-03 (CPSC recall date)
+- Company or firm: LeMieux, of the United Kingdom
+- Hazard: The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the foot from coming free, even after the release arm opens, posing a risk of serious injury from fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27115/
+
+### Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers
+- ID: cpsc-27113
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-03 (CPSC recall date)
+- Company or firm: Wuhan Youchen'an Network Technology Co., Ltd. dba Yucenan, of China
+- Hazard: The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of death or serious injury from electrocution or shock if the hair dryers fall into water while plugged in.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27113/
+
+### Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs
+- ID: cpsc-27112
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-03 (CPSC recall date)
+- Company or firm: Shanghaiyizhenwenhuayishuyouxiangongsi dba Harppa, of China
+- Hazard: The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs. Specifically, the high chairs were sold without the required attached restraint system, posing a serious risk of falls to children. In addition, a child’s head can become trapped in the opening created between the seat and the tray, posing a deadly entrapment hazard
+- Official notice: https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27112/
+
+### Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban
+- ID: cpsc-27102
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-03 (CPSC recall date)
+- Company or firm: Teton Outfitters LLC, dba 509, a Polaris subsidiary, of Rigby, Idaho
+- Hazard: The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban. Lead is toxic if ingested by young children and can cause adverse health issues.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27102/
+
+### Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to Risk of Serious Injury or Death from Failure to Alert Consumers to Hazardous Levels of Gas and CO
+- ID: cpsc-27109
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-25 (CPSC recall date)
+- Company or firm: Zenara Commerce LLC, of Sheridan, Wyoming
+- Hazard: The detectors can fail to alert consumers to the presence of hazardous levels of CO posing a risk of serious injury or death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27109/
+
+### Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard
+- ID: cpsc-27107
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-25 (CPSC recall date)
+- Company or firm: Zero Motorcycles, Inc., of Scotts Valley, California
+- Hazard: The recalled motorcycles’ cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27107/
+
+### YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails
+- ID: cpsc-27106
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-25 (CPSC recall date)
+- Company or firm: Yihebaozhuangsheji(shenzhen)youxiangongsi (Shenzhen Yi He Packaging Design Co., Ltd.) dba YiHe-US, of China
+- Hazard: The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels.
+- Official notice: https://www.cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27106/
+
+### YY Vertical Recalls VerticalBase Hangboard Doorway Mount Holders Due to Risk of Serious Injury or Death from Fall Hazard
+- ID: cpsc-27105
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-25 (CPSC recall date)
+- Company or firm: YY Vertical, of Saint Vincent de Mercuze, France
+- Hazard: The expansion system can lose pressure over time, causing the recalled doorframe mount to detach during use, posing a risk of serious injury or death from a fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/YY-Vertical-Recalls-VerticalBase-Hangboard-Doorway-Mount-Holders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27105/
+
+### HOMEAL US Recalls Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails
+- ID: cpsc-27104
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-25 (CPSC recall date)
+- Company or firm: Foshan Yuekangkanghu Equipment Co., Ltd., of China
+- Hazard: The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation.
+- Official notice: https://www.cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27104/
+
+### Justforjoyful Recalls Farm Animals Refrigerator Magnets Due to Risk of Serious Injury from Lead and Phthalate Exposure; Violate Federal Lead Content and Phthalates Bans
+- ID: cpsc-27103
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-25 (CPSC recall date)
+- Company or firm: Shenzhen Jijia Trading Co., Ltd., dba Justforjoyful, of China
+- Hazard: The refrigerator magnets contain levels of lead that exceed the federal lead content ban and levels of phthalates that exceed the federal phthalates ban. Lead and phthalates are toxic if ingested by young children and can cause adverse health issues.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27103/
+
+### YALE-Direct Recalls YATORP Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs
+- ID: cpsc-27101
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-25 (CPSC recall date)
+- Company or firm: Shenzhen Yale Innovation Technology Co., Ltd., doing business as YALE-Direct, of China
+- Hazard: The recalled youth ATVs violate the federal mandatory ATV safety standard posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension and maximum speed requirements for ATVs intended for children ages six and older, posing a high-speed crash hazard. Additionally, the youth ATVs are missing safety reflectors, reducing visibility of the youth ATVs to other vehicles, posing a deadly crash hazard. The youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety, including free rider training, dissemination of safety information, age recommendations and other safety measures.
+- Official notice: https://www.cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27101/
+
+### Xentrawave Recalls Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; One Death Reported
+- ID: cpsc-27099
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Guangzhou Nanyu Medical Technology Co., Ltd, of China.
+- Hazard: The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the XT016 model adult bed rail does not meet structural stability or retention strap requirements, posing entrapment hazards, and its push pins and push pin holes are incorrectly sized, posing a laceration hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Xentrawave-Recalls-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-One-Death-Reported
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27099/
+
+### Cipton Recalls Bicycle Helmets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets
+- ID: cpsc-27098
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Hardline Group, dba Cipton, of Brooklyn, New York
+- Hazard: The recalled helmets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with the impact attenuation, positional stability and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Cipton-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27098/
+
+### Ororo Recalls Rechargeable Lithium-Ion Battery Packs Due to Risk of Serious Injury from Fire and Burn Hazards
+- ID: cpsc-27097
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Langis LLC, dba ororo, of Las Vegas, Nevada
+- Hazard: The recalled lithium-ion battery packs can overheat, posing a risk of serious injury from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27097/
+
+### CHE-US Recalls Magnetic Robot Toys Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27096
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Guangzhou Shian Trading Co., Ltd., dba CHE-US/CHESLICR, of China.
+- Hazard: The recalled magnetic stick figures violate the mandatory standard for toys because when pulled apart, the figures’ arms and legs liberate high-powered magnets posing an ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27096/
+
+### Qpancy Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear
+- ID: cpsc-27094
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Shanghai Shengkailong Trading Co., Ltd., dba Qpancy, of China
+- Hazard: The recalled children’s pajama sets violate the mandatory safety standards for children’s sleepwear posing a risk of serious burn injuries.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Qpancy-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27094/
+
+### Fidlock GmbH Recalls Hermetic Dry Bags Due to Risk of Serious Injury or Death from Magnet Ingestion Hazard
+- ID: cpsc-27093
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Fidlock GmbH, of Hannover, Germany
+- Hazard: The recalled bags’ adhesive closure strips can detach, causing the magnets to fall out, posing a risk of serious injury or death from a magnet ingestion hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Fidlock-GmbH-Recalls-Hermetic-Dry-Bags-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27093/
+
+### Kidsview Recalls Infant Bouncers Due to Risk of Collapse and Impact Injury to Infants
+- ID: cpsc-27092
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Zhongshan Haimao Cross-border Information Technology Co., Ltd., dba Kidsview, of China
+- Hazard: The bouncers can collapse while in use, posing a risk of impact injury to infants in the bouncer.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Kidsview-Recalls-Infant-Bouncers-Due-to-Risk-of-Collapse-and-Impact-Injury-to-Infants
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27092/
+
+### Vanderhall Recalls Brawley GTS Electric Recreational Off Highway Vehicles (ROVs) Due to Risk of Serious Injury or Death from Crash Hazard
+- ID: cpsc-27091
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Vanderhall North America, LLC, of Provo, Utah
+- Hazard: The braking system can unexpectedly engage when the vehicle is airborne causing the operator to experience a sudden brake lockup upon landing, posing a risk of serious injury or death from a crash hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Vanderhall-Recalls-Brawley-GTS-Electric-Recreational-Off-Highway-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27091/
+
+### Hultafors Group North America Recalls Lighted Portfolios, Angle Locators, Calipers and Calculators Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries
+- ID: cpsc-27090
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-19 (CPSC recall date)
+- Company or firm: Hultafors Group North America, Inc., of Mequon, Wisconsin
+- Hazard: The various trade tools violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27090/
+
+### Boshengya Recalls Rugs Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Carpets and Rugs
+- ID: cpsc-27088
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-12 (CPSC recall date)
+- Company or firm: Boshengya Dianzi Shangwu (Tianjin) Youxian Gongsi (Boshengya E-Commerce Tianjin Co., Ltd.), dba Boshengya, of China
+- Hazard: The recalled rugs violate the mandatory standard for the flammability of carpets and rugs, posing a risk of serious injury or death from fire hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Boshengya-Recalls-Rugs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Carpets-and-Rugs
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27088/
+
+### Cummins Recalls Portable Generators Due to Risk of Serious Injury from Fire and Burn Hazards
+- ID: cpsc-27087
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-12 (CPSC recall date)
+- Company or firm: Cummins Inc., of Columbus, Indiana
+- Hazard: The valves in the recalled generators were installed incorrectly, preventing fuel vapors from venting properly from the gasoline tank, causing excessive pressure to build up. This pressure can cause fuel to discharge or the fuel cap to eject, posing a risk of serious injury from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Cummins-Recalls-Portable-Generators-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27087/
+
+### Huffy Recalls Buzz Bicycles Cerana T2 E-Trikes Due to Risk of Serious Injury from Fall Hazard
+- ID: cpsc-27086
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-12 (CPSC recall date)
+- Company or firm: Huffy Corporation, of Miamisburg, Ohio
+- Hazard: The recalled tricycles’ rear wheels can become loose or separate from the rear frame, posing a risk of serious injury from a fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Huffy-Recalls-Buzz-Bicycles-Cerana-T2-E-Trikes-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27086/
+
+### Kakgold Recalls 4WD Remote-Controlled Car Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27085
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-12 (CPSC recall date)
+- Company or firm: Shenzhenshi Juteng Lechuang Technology Co., Ltd., dba Kakgold, of China
+- Hazard: The recalled remote-controlled cars violate the mandatory standard for toys because they contain button cell and lithium-ion batteries in the remote control that can be easily accessed by children, posing a deadly ingestion hazard to children. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death
+- Official notice: https://www.cpsc.gov/Recalls/2027/Kakgold-Recalls-4WD-Remote-Controlled-Car-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27085/
+
+### QIOMALA Pressure Washers Recalled Due to Serious Risk of Injury or Death from Shock and Electrocution Hazards
+- ID: cpsc-27084
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-12 (CPSC recall date)
+- Company or firm: Ningbo Miyao E-Commerce Co., dba QIOMALA, of China
+- Hazard: The recalled pressure washers lack an adequate-length power cord, which can encourage use of an extension cord, posing a serious risk of injury or death from shock and electrocution hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/QIOMALA-Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27084/
+
+### SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets Due to Risk of Serious Injury or Death from Choking; Violate Mandatory Small Parts Ban
+- ID: cpsc-27083
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-12 (CPSC recall date)
+- Company or firm: SHEIN Distribution Corporation, of Los Angeles, California
+- Hazard: The recalled toy sets violate the small parts ban because they are intended for children under three years old and the purple and orange knobs can detach from the product, posing a deadly choking hazard to young children.
+- Official notice: https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27083/
+
+### Allstar Recalls Sharper Image Tabletop and Infinity Fire Pits Due to Risk of Serious Injury from Burn and Fire Hazards
+- ID: cpsc-27082
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-12 (CPSC recall date)
+- Company or firm: Allstar Marketing Group, LLC, of Winston-Salem, North Carolina
+- Hazard: Ignited flammable liquid can escape from the recalled fire pits or trigger flame jetting from the fuel containers, posing a risk of serious injury from burn and fire hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Allstar-Recalls-Sharper-Image-Tabletop-and-Infinity-Fire-Pits-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27082/
+
+### Magnetopia Recalls Magnetic Building Cubes and Blocks Due to Risk of Serious Injury or Death from Magnet Ingestion Hazard
+- ID: cpsc-27076
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: HBT LTD, dba Magnetopia, of Hong Kong
+- Hazard: The recalled magnetic building cubes contain magnets that can become loose if the cubes break or open, posing a magnet ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Magnetopia-Recalls-Magnetic-Building-Cubes-and-Blocks-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27076/
+
+### U.S. Titan Recalls X-Pro Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs
+- ID: cpsc-27074
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: Titan Imports, Inc., dba U.S. Titan, of Ontario, California
+- Hazard: The recalled ATVs violate the mandatory ATV safety standard because the speed-adjusting module included with the vehicle allows for the ATV’s speed to be adjusted in excess of the maximum speed for vehicles intended for children 6 years old and older, posing a risk of serious injury or death from a crash.
+- Official notice: https://www.cpsc.gov/Recalls/2027/U-S-Titan-Recalls-X-Pro-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27074/
+
+### Sanven Technology Recalls Vevor BMX Bicycles Due to Risk of Serious Injury or Death from Crash Hazard; Violate Federal Requirements for Bicycles
+- ID: cpsc-27073
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: Sanven Technology Ltd., Rancho Cucamonga, California.
+- Hazard: The bicycles violate the mandatory safety regulation for bicycles, because they are not equipped with a chain guard. Loose clothing can get entrapped in the chain drive, posing a risk of serious injury or deadly crash hazard. In addition, the bicycles do not comply with the labeling requirements.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-BMX-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Federal-Requirements-for-Bicycles
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27073/
+
+### Baby Brezza Enterprises Recalls SuperFast Sterilizer Dryers Due to Overheating and Burn Hazards
+- ID: cpsc-27072
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: Baby Brezza Enterprises LLC, of Newark, New Jersey
+- Hazard: The recalled sterilizer dryers can overheat when plugged in and operating, posing a risk of injury from a burn hazard if the surface is handled.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Baby-Brezza-Enterprises-Recalls-SuperFast-Sterilizer-Dryers-Due-to-Overheating-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27072/
+
+### Kikea Store Recalls X-VESOLJE Nursing Pillows Due to Risk of Serious Injury or Death from Suffocation; Violate Mandatory Standards for Nursing Pillows
+- ID: cpsc-27071
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: Shenzhen Yiyi Jiajia Trading Co., Ltd., doing business asKikea Store, of China
+- Hazard: The recalled nursing pillows violate the mandatory safety standards for nursing pillows because they can obstruct an infant’s breathing, posing a serious risk of injury or death from suffocation.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Kikea-Store-Recalls-X-VESOLJE-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27071/
+
+### C.A.M.P. Recalls Mountain Ice Axes Due to Risk of Serious Injury or Death from Fall Hazard
+- ID: cpsc-27070
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: C.A.M.P. USA Inc., of Golden, Colorado
+- Hazard: A screw on the recalled mountain ice axes can loosen during use, causing the handle or pick to detach, posing a risk of serious injury or death from fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/CAMP-Recalls-Mountain-Ice-Axes-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27070/
+
+### Gourmia Recalls 9-Slice Digital Air Fryer Ovens Due to Burn Hazard
+- ID: cpsc-27069
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: The Steelstone Group LLC, dba Gourmia, of Brooklyn, New York.
+- Hazard: The oven’s doors can unexpectedly close when bumped, posing a burn hazard to consumers retrieving hot food.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Gourmia-Recalls-9-Slice-Digital-Air-Fryer-Ovens-Due-to-Burn-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27069/
+
+### Jiastfeng Recalls HAUOMS Eight-drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units
+- ID: cpsc-27068
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: Zhengzhoushi Rupiao Electronic Commerce Co., Ltd., dba Jiastfeng, of China
+- Hazard: The recalled dressers are unstable if they are not anchored to the wall, posing tip-over and entrapment hazards that can result in risks of serious injuries or death to children. The dressers violate the mandatory safety standards as required by the STURDY Act.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Jiastfeng-Recalls-HAUOMS-Eight-drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27068/
+
+### Little Giant Recalls Ladders with Rapid Locks Due to Risk of Serious Injury from Fall Hazard
+- ID: cpsc-27067
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: Little Giant Ladder Systems, LLC, of Springville, Utah
+- Hazard: The ladders can suddenly retract if the Rapid Locks are not fully engaged, posing a fall hazard to consumers.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Little-Giant-Recalls-Ladders-with-Rapid-Locks-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27067/
+
+### Arlopu Recalls Slide Playsets Due to Risk of Serious Injury and Death from Head and Neck Entrapment Hazards
+- ID: cpsc-27066
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: SHENZHENSHIMINGXIAOSHANGMAOYOUXIANGONGSI dba Arlopu, of China
+- Hazard: The recalled products contain multiple openings where a child’s torso can fit through the opening, but a child’s head cannot, posing a risk of serious injury and death due to head and neck entrapment hazards. Additionally, the basketball nets on the recalled products with model number KT-CS17 can come unhooked from the rim, forming a loop large enough for a child’s head, posing entanglement and strangulation hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Arlopu-Recalls-Slide-Playsets-Due-to-Risk-of-Serious-Injury-and-Death-from-Head-and-Neck-Entrapment-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27066/
+
+### Bose Recalls Lithium-Ion Battery Packs for S1 Pro and S1 Pro+ Bluetooth Speaker Systems Due to Risk of Injury from Fire and Overheating Hazards
+- ID: cpsc-27065
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: Bose Corporation, of Framingham, Massachusetts
+- Hazard: The recalled lithium-ion battery packs can overheat and ignite, posing a risk of injury from fire and overheating hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27065/
+
+### Vanderhall North America Recalls All Model Year 2024-2026 Brawley Electric Recreational Off-road Vehicles Due to Injury and Crash Hazards
+- ID: cpsc-27064
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-11-05 (CPSC recall date)
+- Company or firm: Vanderhall North America LLC, of Provo, Utah
+- Hazard: The seat belts in Brawley ROVs can permanently lockup in the fully retracted position. If this occurs, consumers would be unable to reset the seat belt and put it on when the vehicle is operating, posing injury and crash hazards to consumers.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Vanderhall-North-America-Recalls-All-Model-Year-2024-2026-Brawley-Electric-Recreational-Off-road-Vehicles-Due-to-Injury-and-Crash-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27064/
+
+### Longjili Trading Recalls Pamag Pieeoo Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability
+- ID: cpsc-27061
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Longjili Trading (Shenzhen) Co., Ltd. of China
+- Hazard: The recalled mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Longjili-Trading-Recalls-Pamag-Pieeoo-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27061/
+
+### Harkla Recalls Children’s Sensory Swings Due to Risk of Serious Injury from Fall Hazard
+- ID: cpsc-27060
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Base Products LLC, dba Harkla, of Boise, Idaho
+- Hazard: The recalled swings’ ceiling hook can separate from its plate, posing a risk of serious injury from a fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27060/
+
+### Yinklev Recalls Jocoevol 6-Drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units
+- ID: cpsc-27059
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Shenzhen City Yiping Technology Co., Ltd., dba Yinklev, of China
+- Hazard: The recalled dressers are unstable if they are not anchored to the wall, posing tip-over and entrapment hazards that can result in risks of serious injuries or death to children. The dressers violate the mandatory safety standards as required by the STURDY Act.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Yinklev-Recalls-Jocoevol-6-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27059/
+
+### RootStim Recalls Minoxidil Hair Regrowth Treatment Bottles Due to Risk of Serious Injury or Death from Child Poisoning; Violate Mandatory Standard for Child-Resistant Packaging
+- ID: cpsc-27058
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: RootStim LLC, of New York, New York
+- Hazard: The recalled hair regrowth products contain minoxidil, which must be in child-resistant packaging, as required by the Poison Prevention Packaging Act. The bottle is not child-resistant, posing a risk of serious injury or death from poisoning if the contents are ingested by young children.
+- Official notice: https://www.cpsc.gov/Recalls/2027/RootStim-Recalls-Minoxidil-Hair-Regrowth-Treatment-Bottles-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-Violate-Mandatory-Standard-for-Child-Resistant-Packaging
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27058/
+
+### HAIARA Power Banks Recalled Due to Risk of Serious Injury or Death from Fire and Burn Hazards; Sold on Amazon.com by Mitrytech
+- ID: cpsc-27056
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Huizhou Yancheng Trading Co., Ltd. d/b/a Mitrytech, of China
+- Hazard: The power bank’s lithium battery can explode and ignite, posing fire and burn hazards to consumers.
+- Official notice: https://www.cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27056/
+
+### Bodum USA Recalls 5.9 Million French Press Coffee Makers with Replaceable Glass Carafes Due to Risk of Serious Burn Injury
+- ID: cpsc-27055
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Bodum USA, Inc., of New York, New York
+- Hazard: The carafe can unexpectedly break during use if the glass carafe is damaged or cracked, including by use of a metal spoon to stir the coffee, posing a risk of serious burn injuries.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Bodum-USA-Recalls-5-9-Million-French-Press-Coffee-Makers-with-Replaceable-Glass-Carafes-Due-to-Risk-of-Serious-Burn-Injury
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27055/
+
+### DREO Recalls DR-HSH015 Space Heaters Due to Fire and Burn Hazards
+- ID: cpsc-27054
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Hesung Innovation Corp, dba DREO, of Clifton, New Jerse
+- Hazard: The recalled space heaters can overheat and ignite, posing fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27054/
+
+### NTI and HTP Brand Gas Boilers Recalled Due to Risk of Serious Injury or Death from Fire, Carbon Monoxide (CO) Poisoning and Impact Hazards; Manufactured by Ariston, formerly NTI Boilers
+- ID: cpsc-27051
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Ariston Canada Inc. (Formerly NTI Boilers Inc.), of Canada
+- Hazard: The condensate dish inside the boiler can crack during a delayed ignition, allowing unburned gas to build up inside the sealed cabinet. If the gas ignites, the front cover can suddenly detach, posing a risk of serious injury or death from fire, carbon monoxide (CO) poisoning, and impact hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/NTI-and-HTP-Brand-Gas-Boilers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Carbon-Monoxide-CO-Poisoning-and-Impact-Hazards-Manufactured-by-Ariston-formerly-NTI-Boilers
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27051/
+
+### Whatever Works Recalls Microwave Grills Due to Risk of Serious Injury or Death from Fire Hazard
+- ID: cpsc-27050
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Potpourri Group, Inc., dba Whatever Works, of Billerica, Massachusetts
+- Hazard: The recalled grills can overheat and ignite, posing a risk of serious injury or death from fire hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Whatever-Works-Recalls-Microwave-Grills-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27050/
+
+### SOOWERY Recalls 8-Drawer Fabric Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units
+- ID: cpsc-27049
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Shenzhen Zhongyuantong Technology Co., Ltd., dba SOOWERY of China
+- Hazard: The recalled dressers are unstable if they are not anchored to the wall, posing tip-over and entrapment hazards that can result in risks of serious injuries or death to children. The dressers violate the mandatory safety standards as required by the STURDY Act.
+- Official notice: https://www.cpsc.gov/Recalls/2027/SOOWERY-Recalls-8-Drawer-Fabric-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27049/
+
+### PILLANI Recalls Nursing Pillows Due to Risk of Serious Injury or Death from Suffocation; Violate Mandatory Standards for Nursing Pillows
+- ID: cpsc-27047
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: G.M.H.L. LLP, dba PILLANI, of Houston, Texas
+- Hazard: The recalled nursing pillows violate the mandatory safety standards for nursing pillows because they can obstruct an infant’s breathing, posing a serious risk of injury or death from suffocation.
+- Official notice: https://www.cpsc.gov/Recalls/2027/PILLANI-Recalls-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27047/
+
+### Fashion Brand Apparel Recalls QZH.DUAO Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear
+- ID: cpsc-27045
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-29 (CPSC recall date)
+- Company or firm: Xingtai Yunchuang Commerce and Trade Ltd., dba Fashion Brand Apparel Co., of China
+- Hazard: The recalled children’s pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious burn injuries.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Fashion-Brand-Apparel-Recalls-QZH-DUAO-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27045/
+
+### BAMAMON Recalls LED Projecting Finger Light Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27042
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-22 (CPSC recall date)
+- Company or firm: Shenzhen Maiduoduo Trading Technology Co., Ltd., dba Bamamon, of China
+- Hazard: None reported.
+- Official notice: https://www.cpsc.gov/Recalls/2027/BAMAMON-Recalls-LED-Projecting-Finger-Light-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27042/
+
+### Lithonia Lighting Recalls RSX Luminaires with Adjustable Tilt Arm Mountings Due to Risk of Serious Injury from Impact Hazard
+- ID: cpsc-27041
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-22 (CPSC recall date)
+- Company or firm: Lithonia Lighting, of Atlanta, Georgia
+- Hazard: The knuckle of the recalled adjustable tilt arm mountings can fail, allowing the luminaire to fall from the mounting arm, posing a risk of serious injury due to impact hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Lithonia-Lighting-Recalls-RSX-Luminaires-with-Adjustable-Tilt-Arm-Mountings-Due-to-Risk-of-Serious-Injury-from-Impact-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27041/
+
+### Costway Recalls Convertible High Chairs Due to Risk of Serious Injury or Death from Entrapment and Fall Hazards; Violate Mandatory Standard for High Chairs
+- ID: cpsc-27040
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-22 (CPSC recall date)
+- Company or firm: Goplus Corporation, dba Costway, of Fontana, California
+- Hazard: The convertible high chairs violate the mandatory safety standard for high chairs because they do not contain a passive restraint system and a child can slip through the opening between the feeding tray and seat and become entrapped or fall, posing a risk of serious injury or death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Costway-Recalls-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Fall-Hazards-Violate-Mandatory-Standard-for-High-Chairs
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27040/
+
+### VQQQ Gas Patio Heaters Recalled Due to Risk of Serious Injury or Death from Fire and Burn Hazards
+- ID: cpsc-27039
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-22 (CPSC recall date)
+- Company or firm: Shanxi Yuhe Sheng Maoyi Youxian Gongsi, dba VQQQ, of China
+- Hazard: Components on the recalled patio heaters can malfunction, causing gas to be released, posing a risk of serious injury or death from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/VQQQ-Gas-Patio-Heaters-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27039/
+
+### FoShanShiNanHaiQuNuoAiTongZhuangShangHang Recalls CIYTI Light-Up Princess Costumes Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27038
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-22 (CPSC recall date)
+- Company or firm: FoShanShiNanHaiQuNuoAiTongZhuangShangHang, of China
+- Hazard: The costumes violate the mandatory safety standard for toys because the button cell batteries can be accessed easily by children, posing a deadly ingestion hazard. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/FoShanShiNanHaiQuNuoAiTongZhuangShangHang-Recalls-CIYTI-Light-Up-Princess-Costumes-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27038/
+
+### usOpal Recalls Xalirium Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails
+- ID: cpsc-27029
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-15 (CPSC recall date)
+- Company or firm: Opal Vista Ltd., dba usOpal, of China
+- Hazard: The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. The bed rails do not meet structural stability or retention strap requirements, posing a fall hazard. In addition, the bed rails do not bear the required hazard warning labels.
+- Official notice: https://www.cpsc.gov/Recalls/2027/usOpal-Recalls-Xalirium-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27029/
+
+### Primark Recalls 101 Dalmatians Faux Leather Children’s Coin Purses Due to Phthalate Levels and Risk of Ingestion
+- ID: cpsc-27028
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-15 (CPSC recall date)
+- Company or firm: Primark US Corp., of Boston, Massachusetts
+- Hazard: The coin purses contain higher phthalate concentration levels. Phthalates can be harmful if young children are exposed to sufficient amounts, including through ingestion, and certain phthalates have been associated with adverse health effects, particularly effects on development and the hormone system.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Primark-Recalls-101-Dalmatians-Faux-Leather-Childrens-Coin-Purses-Due-to-Phthalate-Levels-and-Risk-of-Ingestion
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27028/
+
+### Papablic, of USA Recalls Convertible Bedside Sleepers Due to Risk of Serious Injury or Death from Entrapment, Suffocation and Fall Hazards; Violate Mandatory Standard for Play Yards
+- ID: cpsc-27027
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-15 (CPSC recall date)
+- Company or firm: Papablic, Inc., doing business as Papablic, of USA, of Chicago, Illinois
+- Hazard: The bedside sleepers with play yard extensions violate the mandatory safety standard for play yards because the mattress can become displaced, causing a baby to become entrapped between the sleeping pad and bottom posing a deadly suffocation hazard. In addition, the latching and locking mechanism can fail, causing the product to collapse, posing a risk of serious injury or deadly entrapment and fall hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Papablic-of-USA-Recalls-Convertible-Bedside-Sleepers-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-Suffocation-and-Fall-Hazards-Violate-Mandatory-Standard-for-Play-Yards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27027/
+
+### Loving Thyself Rocks Recalls Crystal Glass Cups Due to Risk of Serious Injury from Ingestion and Laceration Hazards
+- ID: cpsc-27026
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-15 (CPSC recall date)
+- Company or firm: Loving Thyself Rocks LLC, of Winter Park, Florida
+- Hazard: Glass can break inside the recalled cups while in use, posing a risk of serious injury from ingestion and laceration hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Loving-Thyself-Rocks-Recalls-Crystal-Glass-Cups-Due-to-Risk-of-Serious-Injury-from-Ingestion-and-Laceration-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27026/
+
+### HatsanUSA Recalls Blitz Air Rifles Due to Risk of Serious Injury or Death from Projectile Hazard
+- ID: cpsc-27025
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-15 (CPSC recall date)
+- Company or firm: HatsanUSA, Inc., of Bentonville, Arkansas
+- Hazard: The recalled air rifles can fire unexpectedly when releasing the bolt before the air rifle is fully cocked, posing a risk of serious injury or death from projectile hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/HatsanUSA-Recalls-Blitz-Air-Rifles-Due-to-Risk-of-Serious-Injury-or-Death-from-Projectile-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27025/
+
+### 3M Company Recalls Scotch™ Thermal Laminators Due to Risk of Serious Injury or Death from Fire Hazard
+- ID: cpsc-27024
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-15 (CPSC recall date)
+- Company or firm: 3M Company, of St. Paul, Minnesota
+- Hazard: The recalled thermal laminators can overheat, posing a fire hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/3M-Company-Recalls-ScotchTM-Thermal-Laminators-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27024/
+
+### The Conqueror Recalls Avengers Medals Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Magnets
+- ID: cpsc-27022
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-08 (CPSC recall date)
+- Company or firm: Actionary Limited, dba The Conqueror, of New Zealand
+- Hazard: The recalled medals violate the mandatory safety standard for magnets because the high-powered magnets may detach, posing a deadly ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/The-Conqueror-Recalls-Avengers-Medals-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Magnets
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27022/
+
+### Snow Peak Recalls Propane Fireplace Inserts and Lava Rocks Due to Risk of Serious Injury or Death from Burn and Fire Hazards
+- ID: cpsc-27021
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-08 (CPSC recall date)
+- Company or firm: Snow Peak USA, Inc., of Portland, Oregon
+- Hazard: The fireplace's lava rocks can ignite and explode when heated in the propane insert, posing a risk of serious injury or death from burn and fire hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Snow-Peak-Recalls-Propane-Fireplace-Inserts-and-Lava-Rocks-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-and-Fire-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27021/
+
+### Romorgniz Recalls Six-Drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units
+- ID: cpsc-27020
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-08 (CPSC recall date)
+- Company or firm: Zhangzhou Jinhao Sen Smart Home Co., Ltd., of China
+- Hazard: The recalled dressers are unstable if they are not anchored to the wall, posing tip-over and entrapment hazards that can result in risks of serious injuries or death to children. The dressers violate the mandatory safety standards as required by the STURDY Act.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Romorgniz-Recalls-Six-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27020/
+
+### Pacearth Direct Recalls PACEARTH Swing Seats Due to Risk of Serious Injury from Fall Hazard
+- ID: cpsc-27019
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-08 (CPSC recall date)
+- Company or firm: Pacearth Direct, of City of Industry, California
+- Hazard: The seats, metal carabiners or quick links, or webbing straps of the recalled swing seats can break during use, posing a risk of serious injury due to fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Pacearth-Direct-Recalls-PACEARTH-Swing-Seats-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27019/
+
+### ONTHEWEI Recalls Baby Bath Seats Due to Risk of Serious Injury or Death to Children from Drowning; Violate Mandatory Standard for Infant Bath Seats
+- ID: cpsc-27018
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-08 (CPSC recall date)
+- Company or firm: Hubei Youhong Trading Co., Ltd., dba ONTHEWEI, of China
+- Hazard: The recalled bath seats violate the mandatory standard for infant bath seats because they are unstable and can tip over while in use, posing a risk of serious injury or death due to drowning.
+- Official notice: https://www.cpsc.gov/Recalls/2027/ONTHEWEI-Recalls-Baby-Bath-Seats-Due-to-Risk-of-Serious-Injury-or-Death-to-Children-from-Drowning-Violate-Mandatory-Standard-for-Infant-Bath-Seats
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27018/
+
+### Decathlon America Recalls Van Rysel GRVL AF Bicycles Due to Risk of Serious Injury or Death from Crash Hazard
+- ID: cpsc-27017
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-08 (CPSC recall date)
+- Company or firm: Decathlon America LLC, of San Francisco, California
+- Hazard: The recalled bicycles' front lock nut can loosen during use, causing the front wheel to dislodge or loosen over time, posing a crash hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Decathlon-America-Recalls-Van-Rysel-GRVL-AF-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27017/
+
+### DR Power Equipment Recalls Pilot and Premier Trimmer Mowers Due to Risk of Serious Injury or Death from Fire and Burn Hazards
+- ID: cpsc-27016
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-08 (CPSC recall date)
+- Company or firm: Generac Power Systems Inc., of Waukesha, Wisconsin
+- Hazard: Grass and debris can accumulate in the trimmer mowers and ignite, posing a risk of serious injury or death from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/DR-Power-Equipment-Recalls-Pilot-and-Premier-Trimmer-Mowers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27016/
+
+### Giant Bicycle Recalls LED-Light Keys Included with SureLock Bike Lock Sets Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Button Cell Batteries
+- ID: cpsc-27015
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-08 (CPSC recall date)
+- Company or firm: Giant Bicycle, Inc., of Newbury Park, California
+- Hazard: The LED-light key that was included with certain SureLock Bicycle Lock sets violates the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese's Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Giant-Bicycle-Recalls-LED-Light-Keys-Included-with-SureLock-Bike-Lock-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27015/
+
+### Agrish Reannounces and Expands Recall of Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; Additional Units Added
+- ID: cpsc-27014
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Zhongshan Lebo Medical Co., Ltd., of China
+- Hazard: The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. The bed rails do not meet structural stability or retention strap requirements, posing a fall hazard. Additionally, the bed rails' push pins and push pin holes are incorrectly sized, posing a laceration hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Agrish-Reannounces-and-Expands-Recall-of-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-Additional-Units-Added
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27014/
+
+### Golden Resale Recalls Portable Camping Showers Due to Risk of Serious Injury or Death from Fire Hazard
+- ID: cpsc-27013
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Golden Resale LLC, of Mesa, Arizona
+- Hazard: The recalled camping showers' immersion heaters can quickly ignite when they are partially or completely out of water, posing a risk of serious injury or death from a fire hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Golden-Resale-Recalls-Portable-Camping-Showers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27013/
+
+### Dollar Tree Stores Recalls Electric Balloon Pumps Due to Burn Hazard
+- ID: cpsc-27012
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Dollar Tree Stores, Inc. ("Dollar Tree") of Chesapeake, Virginia
+- Hazard: The recalled electric balloon pumps can overheat, posing a burn hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Dollar-Tree-Stores-Recalls-Electric-Balloon-Pumps-Due-to-Burn-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27012/
+
+### Kobayashi Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury from Fire and Burn Hazards
+- ID: cpsc-27011
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Kobayashi Consumer Products, LLC, of Dalton, Georgia
+- Hazard: The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Kobayashi-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27011/
+
+### Walmart Recalls Over 4.4 Million Expert Grill Brushes Due to Ingestion Hazard
+- ID: cpsc-27010
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Walmart, Inc. of Bentonville, Arkansas
+- Hazard: Small metal wire bristles can detach from the brushes and stick to the grill or food, posing an ingestion hazard and risk of serious internal injuries that could require surgery.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Walmart-Recalls-Over-4-4-Million-Expert-Grill-Brushes-Due-to-Ingestion-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27010/
+
+### Gobi Heat Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury from Fire and Burn Hazards
+- ID: cpsc-27009
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Dragon Gear Inc., dba Gobi Heat, of Severance, Colorado
+- Hazard: The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Gobi-Heat-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27009/
+
+### GBYMIUY Recalls Magnetic Stick Figure Toy Sets Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27008
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Ningbo Jiboyou Trading Co., Ltd. dba GBYMIUY, of China
+- Hazard: The magnetic stick figure toy sets violate the mandatory standard for toys because they can liberate loose high-powered magnets posing an ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.
+- Official notice: https://www.cpsc.gov/Recalls/2027/GBYMIUY-Recalls-Magnetic-Stick-Figure-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27008/
+
+### Designs Direct Recalls Cupcakes and Cashmere Brand Three-Light Floor Lamps, Due to Risk of Serious Injury from Fire and Burn Hazards
+- ID: cpsc-27007
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Designs Direct LLC, d/b/a Designs Direct Creative Group, of Covington, Kentucky
+- Hazard: When plugged in or switched on, the lamp cord or internal wiring can smoke, melt, spark, overheat or ignite, posing a risk of serious injury from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Designs-Direct-Recalls-Cupcakes-and-Cashmere-Brand-Three-Light-Floor-Lamps-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27007/
+
+### LLK Trading Recalls Mochi Malrang Mystery Dumpling Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27006
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: LLK Trading Inc., of Vernon, California
+- Hazard: The mystery dumpling toys violate the mandatory safety standard for toys because the water beads inside the dumplings expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child's body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child.
+- Official notice: https://www.cpsc.gov/Recalls/2027/LLK-Trading-Recalls-Mochi-Malrang-Mystery-Dumpling-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27006/
+
+### YunHeng Recalls LandTale Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails
+- ID: cpsc-27005
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Landtale Group Limited, dba YunHeng LLC, of China
+- Hazard: The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels.
+- Official notice: https://www.cpsc.gov/Recalls/2027/YunHeng-Recalls-LandTale-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27005/
+
+### Gazelle USA Recalls Urban Arrow Cargo Electric Bikes Due to Fall Hazard
+- ID: cpsc-27004
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: Gazelle USA LLC, of Santa Cruz, California
+- Hazard: The front bolt in the seat post clamping mechanism can break, causing the seat to become loose, posing a fall hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Gazelle-USA-Recalls-Urban-Arrow-Cargo-Electric-Bikes-Due-to-Fall-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27004/
+
+### ABC Trading Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-27003
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-10-01 (CPSC recall date)
+- Company or firm: ABC Trading Inc., of Vernon, California
+- Hazard: The squishy toys violate the mandatory safety standard for toys because the water beads inside the toys expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child's body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child.
+- Official notice: https://www.cpsc.gov/Recalls/2027/ABC-Trading-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27003/
+
+### ABC Trading Recalls Light-Up Children’s Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys
+- ID: cpsc-26799
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: ABC Trading Inc., of Vernon, California
+- Hazard: The recalled children’s toys violate the mandatory standard for toys because they contain button cell batteries and the compartments that hold the batteries can be easily accessed by children, posing a deadly ingestion hazard to children. When button cell and coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.
+- Official notice: https://www.cpsc.gov/Recalls/2026/ABC-Trading-Recalls-Light-Up-Childrens-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26799/
+
+### Love To Dream Recalls Portable Sleep Machines Due to Risk of Injury from Fire and Burn Hazards
+- ID: cpsc-26798
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: Love To Dream, Inc., of Wilmington, Delaware
+- Hazard: The lithium-ion battery in the recalled portable sleep machines can overheat if the charger is not compatible with the unit, posing a risk of injury from fire and burn hazards.
+- Official notice: https://www.cpsc.gov/Recalls/2026/Love-To-Dream-Recalls-Portable-Sleep-Machines-Due-to-Risk-of-Injury-from-Fire-and-Burn-Hazards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26798/
+
+### INMO International Technology Limited Recalls INMO Air3 Smart Glasses Due to Risk of Serious Injury or Death from Burn Hazard
+- ID: cpsc-26797
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: INMO International Technology Limited, of China
+- Hazard: The left temple of the recalled smart glasses can overheat during extended use, posing a risk of serious injury or death due to burn hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2026/INMO-International-Technology-Limited-Recalls-INMO-Air3-Smart-Glasses-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26797/
+
+### Style Homeware Recalls Emerspring Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability
+- ID: cpsc-26796
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: Style Homeware, Inc., of Monrovia, California
+- Hazard: The recalled mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire.
+- Official notice: https://www.cpsc.gov/Recalls/2026/Style-Homeware-Recalls-Emerspring-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26796/
+
+### Yuyitop Recalls Aitjunz 8-Drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units
+- ID: cpsc-26794
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: Dongguan Meiying Sen Smart Home Co., Ltd., of China
+- Hazard: The recalled dressers are unstable if they are not anchored to the wall, posing tip-over and entrapment hazards that can result in risks of serious injuries or death to children. The dressers violate the mandatory safety standards, as required by the STURDY Act.
+- Official notice: https://www.cpsc.gov/Recalls/2026/Yuyitop-Recalls-Aitjunz-8-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26794/
+
+### Xinan Home Recalls WinxMatrs Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability
+- ID: cpsc-26793
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: Huizhou Xiqijun Trading Co., Ltd, dba Xinan Home, of China
+- Hazard: The recalled mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire.
+- Official notice: https://www.cpsc.gov/Recalls/2026/Xinan-Home-Recalls-WinxMatrs-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26793/
+
+### NEWDERY Power Banks Recalled Due to Fire and Burn Hazards; Risk of Serious Injury; Sold on Amazon
+- ID: cpsc-26792
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: Shenzhen Xinkewangda Electronics Co., Ltd., d/b/a NEWDERY, of China
+- Hazard: The lithium-ion battery in the power banks can explode or ignite, posing fire and burn hazards to consumers.
+- Official notice: https://www.cpsc.gov/Recalls/2026/NEWDERY-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-Sold-on-Amazon
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26792/
+
+### The Blue Cactus Company Reclining Chair Battery Packs Recalled Due to Fire and Burn Hazards; Sold on Amazon
+- ID: cpsc-26791
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: Go North Rocket 28 AB, of Sweden
+- Hazard: The lithium-ion battery in the recalled battery packs can overheat, posing fire and burn hazards to consumers.
+- Official notice: https://www.cpsc.gov/Recalls/2026/The-Blue-Cactus-Company-Reclining-Chair-Battery-Packs-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26791/
+
+### Hyperfuels Recalls Methanol and Ethanol Fuel Containers Due to Risk of Serious Injury or Death from Child Poisoning and Flame Jetting; Violates Multiple Federal Safety Standards
+- ID: cpsc-26790
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: Hyperfuels LLC, of Houston, Texas
+- Hazard: The recalled fuel containers violate the mandatory safety standards for portable fuel containers because they lack flame mitigation devices required under the Portable Fuel Container Safety Act, posing a deadly flame jetting hazard. Furthermore, the methanol container is not child-resistant as required under the Poison Prevention Packaging Act, posing a risk of serious injury or death if the contents are swallowed by young children. The containers also do not comply with the labeling requirements of the Federal Hazardous Substances Act.
+- Official notice: https://www.cpsc.gov/Recalls/2026/Hyperfuels-Recalls-Methanol-and-Ethanol-Fuel-Containers-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-and-Flame-Jetting-Violates-Multiple-Federal-Safety-Standards
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26790/
+
+### 5Color Recalls Children’s Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets
+- ID: cpsc-26789
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: Hengqin Guangwei Consulting Co., Ltd., dba. 5Color, of China
+- Hazard: The helmets in the recalled sets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with the impact attenuation, retention system, positional stability, labeling and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury.
+- Official notice: https://www.cpsc.gov/Recalls/2026/5Color-Recalls-Childrens-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26789/
+
+### ZCK01 Recalls Kesyup Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability
+- ID: cpsc-26788
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-09-24 (CPSC recall date)
+- Company or firm: S-Q Business (HK) Limited, dba ZCK01, of China
+- Hazard: The recalled mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire.
+- Official notice: https://www.cpsc.gov/Recalls/2026/ZCK01-Recalls-Kesyup-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26788/

@@ -27,6 +27,8 @@
   var params = new URLSearchParams(window.location.search);
   var qInput = form.querySelector("[name='q']");
   var categoryInput = form.querySelector("[name='category']");
+  var classInput = form.querySelector("[name='classification']");
+  var stateInput = form.querySelector("[name='state']");
   var sortInput = form.querySelector("[name='sort']");
   var index = [];
   var page = 1;
@@ -34,6 +36,8 @@
 
   if (params.get("q")) qInput.value = params.get("q");
   if (params.get("category")) categoryInput.value = params.get("category");
+  if (classInput && params.get("classification")) classInput.value = params.get("classification");
+  if (stateInput && params.get("state")) stateInput.value = params.get("state");
   if (params.get("sort")) sortInput.value = params.get("sort");
 
   function normalize(value) {
@@ -60,12 +64,16 @@
     var query = normalize(qInput.value);
     var terms = query ? query.split(" ") : [];
     var category = categoryInput.value;
+    var classification = classInput ? classInput.value : "";
+    var state = stateInput ? stateInput.value : "";
     var haystack = item.search || "";
     var matchesQuery = terms.every(function (term) {
       return haystack.indexOf(term) !== -1;
     });
     var matchesCategory = !category || item.category === category;
-    return matchesQuery && matchesCategory;
+    var matchesClass = !classification || item.classification === classification;
+    var matchesState = !state || item.state === state;
+    return matchesQuery && matchesCategory && matchesClass && matchesState;
   }
 
   function card(item) {
@@ -112,7 +120,9 @@
     var sort = sortInput.value || "newest";
     var query = normalize(qInput.value);
     var category = categoryInput.value;
-    var browsing = !query && !category;
+    var classification = classInput ? classInput.value : "";
+    var state = stateInput ? stateInput.value : "";
+    var browsing = !query && !category && !classification && !state;
     var visible = index.filter(matches);
     visible.sort(function (a, b) {
       if (a.recall_date === b.recall_date) return (a.id || "").localeCompare(b.id || "");
@@ -132,7 +142,7 @@
           pageItems.length +
           " of the " +
           visible.length +
-          " newest recalls. Enter a product, brand, keyword, or category to search the full directory.";
+          " newest recalls. Enter a product, brand, keyword, category, FDA class, or state to search the full directory.";
       } else {
         count.textContent = visible.length + (visible.length === 1 ? " recall" : " recalls");
       }
@@ -143,6 +153,8 @@
     var next = new URLSearchParams();
     if (qInput.value.trim()) next.set("q", qInput.value.trim());
     if (categoryInput.value) next.set("category", categoryInput.value);
+    if (classInput && classInput.value) next.set("classification", classInput.value);
+    if (stateInput && stateInput.value) next.set("state", stateInput.value);
     if (sort && sort !== "newest") next.set("sort", sort);
     var queryString = next.toString();
     window.history.replaceState({}, "", window.location.pathname + (queryString ? "?" + queryString : ""));
@@ -161,14 +173,21 @@
       var entry = {
         q: qInput.value.trim(),
         category: categoryInput.value,
+        classification: classInput ? classInput.value : "",
+        state: stateInput ? stateInput.value : "",
         savedAt: new Date().toISOString(),
       };
-      if (!entry.q && !entry.category) {
-        if (status) status.textContent = "Enter a product, brand, keyword, or category before saving.";
+      if (!entry.q && !entry.category && !entry.classification && !entry.state) {
+        if (status) status.textContent = "Enter a product, brand, keyword, category, FDA class, or state before saving.";
         return;
       }
       var items = savedSearches().filter(function (item) {
-        return !(item.q === entry.q && item.category === entry.category);
+        return !(
+          item.q === entry.q &&
+          item.category === entry.category &&
+          (item.classification || "") === entry.classification &&
+          (item.state || "") === entry.state
+        );
       });
       items.unshift(entry);
       try {
@@ -254,7 +273,9 @@
       return haystack.indexOf(term) !== -1;
     });
     var matchesCategory = !saved.category || item.category === saved.category;
-    return matchesQuery && matchesCategory;
+    var matchesClass = !saved.classification || item.classification === saved.classification;
+    var matchesState = !saved.state || item.state === saved.state;
+    return matchesQuery && matchesCategory && matchesClass && matchesState;
   }
 
   var previousVisit = "";
@@ -285,7 +306,12 @@
                   return (item.first_seen || "") > previousVisit;
                 }).length
               : 0;
-            var label = [entry.q || "Any keyword", entry.category || "All categories"].join(" · ");
+            var label = [
+              entry.q || "Any keyword",
+              entry.category || "All categories",
+              entry.classification || "All FDA classes",
+              entry.state || "All states",
+            ].join(" · ");
             var visitNote = previousVisit
               ? newCount +
                 (newCount === 1 ? " match was" : " matches were") +
@@ -328,6 +354,8 @@
               '</p><p><a href="/recallsourcebook/search/?q=' +
               encodeURIComponent(entry.q || "") +
               (entry.category ? "&category=" + encodeURIComponent(entry.category) : "") +
+              (entry.classification ? "&classification=" + encodeURIComponent(entry.classification) : "") +
+              (entry.state ? "&state=" + encodeURIComponent(entry.state) : "") +
               '">Open this search</a> · <button type="button" class="secondary" data-remove-search="' +
               indexNumber +
               '">Remove</button></p><div class="recall-list">' +

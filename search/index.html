@@ -6,6 +6,7 @@
   <title>Search recalls — RecallSourcebook</title>
   <meta name="description" content="Search every recent U.S. recall in this directory by product, brand, keyword, lot, or category.">
   <link rel="canonical" href="https://chumzygood.github.io/recallsourcebook/search/">
+  <link rel="alternate" type="application/rss+xml" title="RecallSourcebook recent recalls" href="https://chumzygood.github.io/recallsourcebook/feed.xml">
   <meta property="og:title" content="Search recalls — RecallSourcebook">
   <meta property="og:description" content="Search every recent U.S. recall in this directory by product, brand, keyword, lot, or category.">
   <meta property="og:type" content="website">
@@ -19,7 +20,7 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="/recallsourcebook/">RecallSourcebook</a>
-      <nav class="nav" aria-label="Primary"><a href="/recallsourcebook/">Home</a><a href="/recallsourcebook/recalls/">Recalls</a><a href="/recallsourcebook/new/">New</a><a href="/recallsourcebook/search/" aria-current="page">Search</a><a href="/recallsourcebook/saved/">Saved</a><a href="/recallsourcebook/companies/">Companies</a><a href="/recallsourcebook/about/">About</a></nav>
+      <nav class="nav" aria-label="Primary"><a href="/recallsourcebook/">Home</a><a href="/recallsourcebook/recalls/">Recalls</a><a href="/recallsourcebook/new/">New</a><a href="/recallsourcebook/search/" aria-current="page">Search</a><a href="/recallsourcebook/saved/">Saved</a><a href="/recallsourcebook/companies/">Companies</a><a href="/recallsourcebook/recall-basics/">Basics</a><a href="/recallsourcebook/about/">About</a></nav>
     </div>
   </header>
   <div class="banner">
@@ -32,7 +33,7 @@
       
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/recallsourcebook/">Home</a></li><li aria-current="page">Search</li></ol></nav>
 <h1>Search recalls</h1>
-<p class="lede">Search covers all 627 recalls in this directory, including lot and code text copied from the official source. You can save a search in this browser. No account is required.</p>
+<p class="lede">Search covers all 627 recalls in this directory, including lot and code text copied from the official source. Filter by category, FDA recall class, or state, and sort by date. You can save a search in this browser. No account is required.</p>
 <form class="search-panel" data-search-app action="/recallsourcebook/search/" method="get" role="search">
   <div class="search-grid">
     <div>
@@ -54,6 +55,17 @@
       <button type="submit">Search</button>
     </div>
   </div>
+  <div class="search-grid search-grid-filters">
+    <div>
+      <label for="classification">FDA recall class</label>
+      <select id="classification" name="classification"><option value="">All FDA classes</option><option value="Class I">Class I</option><option value="Class II">Class II</option><option value="Class III">Class III</option></select>
+    </div>
+    <div>
+      <label for="state">State</label>
+      <select id="state" name="state"><option value="">All states</option><option value="AL">Alabama</option><option value="AR">Arkansas</option><option value="AZ">Arizona</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="MA">Massachusetts</option><option value="MD">Maryland</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NC">North Carolina</option><option value="NE">Nebraska</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NV">Nevada</option><option value="NY">New York</option><option value="OH">Ohio</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="PR">Puerto Rico</option><option value="SC">South Carolina</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WI">Wisconsin</option><option value="WV">West Virginia</option><option value="WY">Wyoming</option></select>
+    </div>
+  </div>
+  <p class="form-note">FDA class uses the classification in the FDA enforcement record. CPSC records have no FDA class. State uses a U.S. state in the FDA firm location, or a U.S. state named at the end of the CPSC company field. Records without that state are left out of a state filter.</p>
   <div class="search-actions">
     <button type="button" class="secondary" data-save-search>Save this search</button>
   </div>
@@ -72,7 +84,7 @@
     <div class="wrap">
       <p>RecallSourcebook copies recall facts from public CPSC and FDA sources and links to each official notice. It does not replace those notices.</p>
       <p><a href="/recallsourcebook/recalls/">All recalls</a> · <a href="/recallsourcebook/new/">New since yesterday</a> · <a href="/recallsourcebook/search/">Search</a> · <a href="/recallsourcebook/saved/">Saved searches</a> · <a href="/recallsourcebook/category/consumer-products/">Consumer products</a> · <a href="/recallsourcebook/category/food/">Food</a> · <a href="/recallsourcebook/category/drugs/">Drugs</a> · <a href="/recallsourcebook/companies/">Companies</a></p>
-      <p><a href="/recallsourcebook/about/">About the data</a> · <a href="/recallsourcebook/llms.txt">llms.txt</a> · <a href="/recallsourcebook/data/recalls.json">Source data file</a></p>
+      <p><a href="/recallsourcebook/recall-basics/">Recall basics</a> · <a href="/recallsourcebook/about/">About the data</a> · <a href="/recallsourcebook/feed.xml">Recall feed</a> · <a href="/recallsourcebook/llms.txt">llms.txt</a> · <a href="/recallsourcebook/llms-full.txt">llms-full.txt</a> · <a href="/recallsourcebook/data/recalls.json">Source data file</a></p>
     </div>
   </footer>
   <script src="/recallsourcebook/assets/app.js" defer></script>
