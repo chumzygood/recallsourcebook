@@ -2,7 +2,7 @@
 
 > Unofficial directory of recent U.S. consumer product recalls from the U.S. Consumer Product Safety Commission (CPSC), and recent food and drug recalls from the U.S. Food and Drug Administration (FDA).
 
-RecallSourcebook is a preview directory. It is not a government website and it is not affiliated with CPSC or FDA. Confirm every detail on the official agency notice linked from each entry.
+RecallSourcebook is an unofficial directory. It is not a government website and it is not affiliated with CPSC or FDA. Confirm every detail on the official agency notice linked from each entry.
 
 ## Entity names
 
@@ -38,7 +38,7 @@ RecallSourcebook is a preview directory. It is not a government website and it i
 - openFDA drug enforcement: https://api.fda.gov/drug/enforcement.json
 - FDA enforcement reports: https://www.accessdata.fda.gov/scripts/ires/index.cfm
 
-USDA FSIS, NHTSA, FDA device recalls, and the FDA recall RSS feed are not included in this preview.
+USDA FSIS, NHTSA, FDA device recalls, and the FDA recall RSS feed are not included in this directory.
 
 ## Key pages
 
