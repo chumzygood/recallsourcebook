@@ -37,7 +37,30 @@
 
 
 <p class="panel">No recalls were first added to RecallSourcebook since yesterday. This list uses the date an entry was first stored by the refresh, not the agency recall date.</p>
+<section class="panel" aria-labelledby="next-steps-heading">
+  <h2 id="next-steps-heading">What to check next</h2>
+  <ul>
+    <li><a href="/recallsourcebook/recalls/">Browse all 627 recent recalls</a> from CPSC and FDA.</li>
+    <li><a href="/recallsourcebook/search/">Search by product, brand, lot, FDA class, or state</a>.</li>
+    <li><a href="/recallsourcebook/feed.xml">Subscribe via RSS</a> to track new entries as they are added.</li>
+  </ul>
+</section>
 
+<section class="signup" aria-labelledby="signup-heading">
+    <h2 id="signup-heading">Get U.S. recall updates</h2>
+    <p>Sign up for RecallSourcebook updates covering CPSC consumer product and FDA food and drug recalls, with direct links to official agency notices. Prefer RSS? Subscribe via the <a href="/recallsourcebook/feed.xml">RSS feed</a>.</p>
+    <form data-signup-form action="https://app.kit.com/forms/10279348/subscriptions" method="post">
+      <label for="email">Email</label>
+      <input id="email" name="email_address" type="email" autocomplete="email" required>
+      <label class="opt-in" for="recall-updates-opt-in">
+        <input id="recall-updates-opt-in" name="recall_updates_opt_in" type="checkbox" value="yes" required>
+        Yes, sign me up for RecallSourcebook recall updates. I can unsubscribe at any time.
+      </label>
+      <p class="form-note">Submitting sends your email to Kit for RecallSourcebook recall updates. You can unsubscribe from any update email. RecallSourcebook does not keep a separate copy of the address.</p>
+      <button type="submit">Sign up</button>
+    </form>
+    <p class="notice" data-signup-note hidden></p>
+  </section>
 
     </div>
   </main>
