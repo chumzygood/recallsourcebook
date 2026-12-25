@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Saved recalls and searches — RecallSourcebook</title>
-  <meta name="description" content="Saved recall searches stay in this browser. RecallSourcebook does not store them on a server.">
+  <meta name="description" content="Your saved recalls and saved recall searches stay in this browser. RecallSourcebook does not store them on a server.">
   <link rel="canonical" href="https://chumzygood.github.io/recallsourcebook/saved/">
   <link rel="alternate" type="application/rss+xml" title="RecallSourcebook recent recalls" href="https://chumzygood.github.io/recallsourcebook/feed.xml">
-  <meta property="og:title" content="Saved searches — RecallSourcebook">
-  <meta property="og:description" content="Saved recall searches stay in this browser. RecallSourcebook does not store them on a server.">
+  <meta property="og:title" content="Saved recalls and searches — RecallSourcebook">
+  <meta property="og:description" content="Your saved recalls and saved recall searches stay in this browser. RecallSourcebook does not store them on a server.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://chumzygood.github.io/recallsourcebook/saved/">
   <link rel="icon" href="/recallsourcebook/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/recallsourcebook/assets/styles.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chumzygood.github.io/recallsourcebook/"}, {"@type": "ListItem", "position": 2, "name": "Saved searches", "item": "https://chumzygood.github.io/recallsourcebook/saved/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chumzygood.github.io/recallsourcebook/"}, {"@type": "ListItem", "position": 2, "name": "Saved recalls and searches", "item": "https://chumzygood.github.io/recallsourcebook/saved/"}]}</script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -31,9 +31,9 @@
   <main id="content">
     <div class="wrap">
       
-<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/recallsourcebook/">Home</a></li><li aria-current="page">Saved searches</li></ol></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/recallsourcebook/">Home</a></li><li aria-current="page">Saved recalls and searches</li></ol></nav>
 <h1>Saved recalls and searches</h1>
-<p class="lede">Saved searches stay in this browser. RecallSourcebook does not create an account and does not store these searches on a server. Matches marked new were first added after your last visit.</p>
+<p class="lede">Saved recalls and saved searches stay in this browser. RecallSourcebook does not create an account and does not store them on a server. Search matches marked new were first added after your last visit.</p>
 <section class="saved-section" aria-labelledby="saved-recalls-heading">
   <h2 id="saved-recalls-heading">Saved recalls</h2>
   <div class="recall-list" data-saved-recalls>
@@ -48,6 +48,21 @@
 </div>
 </section>
 <p><a href="/recallsourcebook/search/">Search recalls</a> · <a href="/recallsourcebook/class-i/">Browse FDA Class I recalls</a></p>
+<section class="signup" aria-labelledby="signup-heading">
+    <h2 id="signup-heading">Get U.S. recall updates</h2>
+    <p>Sign up for RecallSourcebook updates covering CPSC consumer product and FDA food and drug recalls, with direct links to official agency notices. Prefer RSS? Subscribe via the <a href="/recallsourcebook/feed.xml">RSS feed</a>.</p>
+    <form data-signup-form action="https://app.kit.com/forms/10279348/subscriptions" method="post">
+      <label for="email">Email</label>
+      <input id="email" name="email_address" type="email" autocomplete="email" required>
+      <label class="opt-in" for="recall-updates-opt-in">
+        <input id="recall-updates-opt-in" name="recall_updates_opt_in" type="checkbox" value="yes" required>
+        Yes, sign me up for RecallSourcebook recall updates. I can unsubscribe at any time.
+      </label>
+      <p class="form-note">Submitting sends your email to Kit for RecallSourcebook recall updates. You can unsubscribe from any update email. RecallSourcebook does not keep a separate copy of the address.</p>
+      <button type="submit">Sign up</button>
+    </form>
+    <p class="notice" data-signup-note hidden></p>
+  </section>
 
     </div>
   </main>
