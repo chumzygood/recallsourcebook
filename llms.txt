@@ -54,7 +54,10 @@ USDA FSIS, NHTSA, FDA device recalls, and the FDA recall RSS feed are not includ
 - About and disclaimer: https://chumzygood.github.io/recallsourcebook/about/
 - Recent recall feed: https://chumzygood.github.io/recallsourcebook/feed.xml
 - Full high-severity summary: https://chumzygood.github.io/recallsourcebook/llms-full.txt
-- Source data: https://chumzygood.github.io/recallsourcebook/data/recalls.json
+- FDA Class I recalls hub: https://chumzygood.github.io/recallsourcebook/class-i/
+- FDA Class I RSS feed: https://chumzygood.github.io/recallsourcebook/feeds/class-i.xml
+- Compact JSON summary (recommended for quick AI lookups): https://chumzygood.github.io/recallsourcebook/data/summary.json
+- Full source data: https://chumzygood.github.io/recallsourcebook/data/recalls.json
 
 ## How to cite
 

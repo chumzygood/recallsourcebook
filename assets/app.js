@@ -461,3 +461,110 @@
       });
   });
 })();
+
+/* dec25-noon-enhancements */
+(function () {
+  var STORAGE_KEY = "recallsourcebook.savedRecalls";
+  function readSavedRecalls() {
+    try { var p = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"); return Array.isArray(p) ? p : []; } catch (e) { return []; }
+  }
+  function writeSavedRecalls(list) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); return true; } catch (e) { return false; }
+  }
+  function fallbackCopy(text, onDone) {
+    try {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed"; area.style.opacity = "0";
+      document.body.appendChild(area); area.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(area); onDone(Boolean(ok));
+    } catch (e) { onDone(false); }
+  }
+  function copyText(text, onDone) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { onDone(true); }, function () { fallbackCopy(text, onDone); });
+    } else { fallbackCopy(text, onDone); }
+  }
+  var saveBtn = document.querySelector("[data-save-recall]");
+  var copyLinkBtn = document.querySelector("[data-copy-link]");
+  var copyCiteBtn = document.querySelector("[data-copy-citation]");
+  var actionStatus = document.querySelector("[data-action-status]");
+  function setStatus(msg) { if (actionStatus) actionStatus.textContent = msg; }
+  if (saveBtn) {
+    var slug = saveBtn.getAttribute("data-save-recall");
+    function syncSaveBtn() {
+      var isSaved = readSavedRecalls().indexOf(slug) !== -1;
+      saveBtn.setAttribute("aria-pressed", isSaved ? "true" : "false");
+      saveBtn.textContent = isSaved ? "Saved recall (remove)" : "Save this recall";
+    }
+    syncSaveBtn();
+    saveBtn.addEventListener("click", function () {
+      var saved = readSavedRecalls(); var idx = saved.indexOf(slug);
+      if (idx === -1) {
+        saved.unshift(slug);
+        setStatus(writeSavedRecalls(saved) ? "Saved in this browser. View it on the Saved page." : "Browser storage is unavailable.");
+      } else {
+        saved.splice(idx, 1); writeSavedRecalls(saved);
+        setStatus("Removed from saved recalls.");
+      }
+      syncSaveBtn();
+    });
+  }
+  if (copyLinkBtn) {
+    copyLinkBtn.addEventListener("click", function () {
+      var canonical = document.querySelector('link[rel="canonical"]');
+      var url = (canonical && canonical.getAttribute("href")) || window.location.href;
+      copyText(url, function (ok) { setStatus(ok ? "Recall link copied." : "Could not copy link."); });
+    });
+  }
+  if (copyCiteBtn) {
+    copyCiteBtn.addEventListener("click", function () {
+      var citeP = document.querySelector(".citation p");
+      var text = citeP ? citeP.textContent.replace(/\s+/g, " ").trim() : "";
+      if (!text) return;
+      copyText(text, function (ok) { setStatus(ok ? "Source citation copied." : "Could not copy citation."); });
+    });
+  }
+  var savedRecallsRoot = document.querySelector("[data-saved-recalls]");
+  if (savedRecallsRoot) {
+    function esc(v) { return String(v || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+    function fmtDate(v) {
+      if (!v) return "Date not listed";
+      var p = v.split("-"); if (p.length !== 3) return v;
+      return new Date(Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2]))).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+    }
+    fetch("/recallsourcebook/data/search-index.json")
+      .then(function (r) { if (!r.ok) throw new Error("index"); return r.json(); })
+      .then(function (payload) {
+        var bySlug = {};
+        (payload.recalls || []).forEach(function (item) { bySlug[item.slug] = item; });
+        function renderSavedRecalls() {
+          var slugs = readSavedRecalls();
+          if (!slugs.length) {
+            savedRecallsRoot.innerHTML = "<p>No recalls are saved in this browser yet. Open any recall page and select <strong>Save this recall</strong>.</p>";
+            return;
+          }
+          savedRecallsRoot.innerHTML = slugs.map(function (s) {
+            var item = bySlug[s];
+            if (!item) {
+              return '<article class="recall-card"><p>Saved recall <code>' + esc(s) + '</code> is no longer in the current 90-day window.</p><button type="button" class="secondary" data-remove-saved-recall="' + esc(s) + '">Remove</button></article>';
+            }
+            return (
+              '<article class="recall-card"><div class="meta"><span class="pill">' + esc(item.category_label) + '</span><span>' + esc(item.agency_short) + (item.classification ? " · " + esc(item.classification) : "") + '</span><time datetime="' + esc(item.recall_date) + '">' + esc(fmtDate(item.recall_date)) + '</time></div><h3><a href="/recallsourcebook/recalls/' + esc(item.slug) + '/">' + esc(item.title) + '</a></h3><p class="meta"><span>' + esc(item.company || "") + '</span></p><p><button type="button" class="secondary" data-remove-saved-recall="' + esc(item.slug) + '">Remove</button></p></article>'
+            );
+          }).join("");
+        }
+        renderSavedRecalls();
+        savedRecallsRoot.addEventListener("click", function (ev) {
+          var btn = ev.target.closest("[data-remove-saved-recall]");
+          if (!btn) return;
+          var target = btn.getAttribute("data-remove-saved-recall");
+          writeSavedRecalls(readSavedRecalls().filter(function (s) { return s !== target; }));
+          renderSavedRecalls();
+        });
+      })
+      .catch(function () { savedRecallsRoot.innerHTML = "<p>Could not load saved recalls right now.</p>"; });
+  }
+})();

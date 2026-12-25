@@ -399,3 +399,13 @@ th, td {
   .facts div { grid-template-columns: 1fr; }
   .header-row { align-items: flex-start; flex-direction: column; }
 }
+
+/* dec25-noon-enhancements */
+.quick-filters { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin-top: 0.75rem; }
+.quick-filters-label { font-size: 0.88rem; color: var(--muted); font-weight: 600; margin-right: 0.2rem; }
+.chip { display: inline-block; padding: 0.25rem 0.65rem; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--teal-dark); text-decoration: none; font-size: 0.88rem; line-height: 1.35; }
+.chip:hover, .chip:focus-visible { background: #e9e2d3; border-color: var(--teal); }
+.detail-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.75rem 0 1rem; }
+.detail-actions button { padding: 0.4rem 0.8rem; font-size: 0.92rem; }
+.detail-actions button[aria-pressed="true"] { background: var(--teal); color: #fff; border-color: var(--teal); }
+.saved-section { margin-bottom: 2rem; }
