@@ -1,8 +1,8 @@
 # RecallSourcebook high-severity recall summary
 
 RecallSourcebook is an unofficial directory. Confirm every detail on the official agency notice.
-Last checked: 2026-12-24
-Window: 2026-09-24 to 2026-12-24
+Last checked: 2026-12-25
+Window: 2026-09-24 to 2026-12-25
 
 This file lists FDA Class I recalls and CPSC consumer product recalls in the current directory.
 FDA Class I means FDA classified the recall as a situation in which there is a reasonable probability that the use of or exposure to a violative product will cause serious adverse health consequences or death.
