@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-25T13:58:31+00:00",
-  "checked_date": "2026-12-25",
+  "fetched_at": "2026-12-27T13:41:57+00:00",
+  "checked_date": "2026-12-27",
   "window_start": "2026-09-24",
-  "window_end": "2026-12-25",
+  "window_end": "2026-12-27",
   "days": 90,
   "sources": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "openFDA food enforcement API",
-      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20261225]",
+      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20261227]",
       "http_status": 200,
       "ok": true,
       "records": 251,
@@ -35,7 +35,7 @@
     },
     {
       "name": "openFDA drug enforcement API",
-      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20261225]",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20261227]",
       "http_status": 200,
       "ok": true,
       "records": 248,
@@ -50,9 +50,9 @@
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml",
       "http_status": 200,
       "content_type": "application/rss+xml; charset=utf-8",
-      "bytes": 18140,
+      "bytes": 18362,
       "used": false,
-      "note": "Left out of the directory."
+      "note": "Left out of the directory. Newest item pubDate on Dec 27 check: Thu, 24 Dec 2026 19:23:00 EST."
     },
     {
       "name": "USDA FSIS recall API",
@@ -88,10 +88,13 @@
     }
   },
   "notes": [
-    "CPSC RSS listed 40 items; 0 RSS notice URLs were not in the SaferProducts API window."
+    "CPSC RSS listed 40 items; 0 RSS notice URLs were not in the SaferProducts API window.",
+    "Dec 27, 2026 check (Sunday, holiday weekend): CPSC SaferProducts API, CPSC recall RSS, openFDA food enforcement, and openFDA drug enforcement responses were byte-identical (same SHA-256) to the Dec 25, 2026 scan.",
+    "Latest dates returned: CPSC SaferProducts API newest RecallDate 2026-12-17; CPSC recall RSS newest pubDate December 17, 2026; openFDA food enforcement newest report_date 2026-12-16 (meta.last_updated 2026-12-16); openFDA drug enforcement newest report_date 2026-12-16 (meta.last_updated 2026-12-16).",
+    "0 new recalls from the directory sources; total stays 627 (128 CPSC, 251 FDA food, 248 FDA drug)."
   ],
   "retained_previous": [],
   "corrected_previous": [],
   "sources_fetched_successfully": true,
-  "site_last_checked": "2026-12-25"
+  "site_last_checked": "2026-12-27"
 }
