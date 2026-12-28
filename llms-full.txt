@@ -3,6 +3,10 @@
 RecallSourcebook is an unofficial directory. Confirm every detail on the official agency notice.
 Last checked: 2026-12-28
 Window: 2026-09-24 to 2026-12-28
+[rsb-dec28:start]
+Hazard pages: https://chumzygood.github.io/recallsourcebook/hazards/listeria/ (19), https://chumzygood.github.io/recallsourcebook/hazards/salmonella/ (21), https://chumzygood.github.io/recallsourcebook/hazards/undeclared-allergens/ (104)
+License: The underlying recall records come from U.S. government sources (CPSC and FDA) and are U.S. government public data. See https://www.usa.gov/government-works.
+[rsb-dec28:end]
 
 This file lists FDA Class I recalls and CPSC consumer product recalls in the current directory.
 FDA Class I means FDA classified the recall as a situation in which there is a reasonable probability that the use of or exposure to a violative product will cause serious adverse health consequences or death.

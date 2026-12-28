@@ -409,3 +409,10 @@ th, td {
 .detail-actions button { padding: 0.4rem 0.8rem; font-size: 0.92rem; }
 .detail-actions button[aria-pressed="true"] { background: var(--teal); color: #fff; border-color: var(--teal); }
 .saved-section { margin-bottom: 2rem; }
+
+/* rsb-dec28:start */
+.since-visit-note { margin: 0.75rem 0 0; font-weight: 600; }
+.badge-since-visit { margin-left: 0.35rem; }
+.key-facts { border-left: 4px solid var(--teal, #2a6f6f); padding: 0.6rem 0.9rem; margin: 0.75rem 0 1rem; background: var(--paper, #f7f3ea); }
+.more-from-company ul { padding-left: 1.2rem; }
+/* rsb-dec28:end */

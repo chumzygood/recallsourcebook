@@ -568,3 +568,67 @@
       .catch(function () { savedRecallsRoot.innerHTML = "<p>Could not load saved recalls right now.</p>"; });
   }
 })();
+
+/* rsb-since-visit:start */
+(function () {
+  // Marks recall list items whose recall/report date is newer than the visitor's previous visit.
+  // Uses localStorage/sessionStorage only; no cookies, no external calls. Does nothing if storage is unavailable.
+  var path = window.location.pathname.replace(/index\.html$/, "");
+  var isHome = path === "/recallsourcebook/";
+  var isList = isHome || /^\/recallsourcebook\/(new|class-i)\/?$/.test(path) || /^\/recallsourcebook\/category\//.test(path);
+  if (!isList) return;
+  var prev = "";
+  try {
+    var KEY = "recallsourcebook.sinceVisitAt";
+    var SKEY = "recallsourcebook.sinceVisitPrev";
+    var stored = sessionStorage.getItem(SKEY);
+    if (stored === null) {
+      prev = localStorage.getItem(KEY) || "";
+      if (!prev) {
+        // Fall back to the date stored by the existing visit tracker, before this session updated it.
+        var legacy = sessionStorage.getItem("recallsourcebook.previousVisit") || "";
+        if (/^\d{4}-\d{2}-\d{2}$/.test(legacy)) prev = legacy;
+      }
+      sessionStorage.setItem(SKEY, prev);
+      localStorage.setItem(KEY, new Date().toISOString());
+    } else {
+      prev = stored;
+    }
+  } catch (e) { return; }
+  var prevDay = prev ? String(prev).slice(0, 10) : "";
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(prevDay)) return;
+  function fmt(v) {
+    var p = v.split("-");
+    var d = new Date(Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2])));
+    return d.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+  }
+  var cards = document.querySelectorAll("article.recall-card");
+  for (var i = 0; i < cards.length; i++) {
+    var t = cards[i].querySelector("time[datetime]");
+    if (!t) continue;
+    var day = (t.getAttribute("datetime") || "").slice(0, 10);
+    if (day && day > prevDay && !cards[i].querySelector(".badge-since-visit")) {
+      var b = document.createElement("span");
+      b.className = "badge-new badge-since-visit";
+      b.textContent = "New";
+      b.title = "Recall date is after your last visit on " + fmt(prevDay);
+      (t.parentNode || cards[i]).appendChild(b);
+    }
+  }
+  if (!isHome) return;
+  var anchor = document.querySelector(".home-grid") || document.querySelector(".recall-list");
+  if (!anchor || document.querySelector("[data-since-visit-note]")) return;
+  fetch("/recallsourcebook/data/search-index.json")
+    .then(function (r) { if (!r.ok) throw new Error("index"); return r.json(); })
+    .then(function (payload) {
+      var list = payload.recalls || [];
+      var n = list.filter(function (item) { return String(item.recall_date || "").slice(0, 10) > prevDay; }).length;
+      var p = document.createElement("p");
+      p.className = "since-visit-note";
+      p.setAttribute("data-since-visit-note", "");
+      p.textContent = n + (n === 1 ? " recall" : " recalls") + " new since your last visit on " + fmt(prevDay) + " (by agency recall or report date).";
+      anchor.parentNode.insertBefore(p, anchor);
+    })
+    .catch(function () { /* leave the page unchanged */ });
+})();
+/* rsb-since-visit:end */

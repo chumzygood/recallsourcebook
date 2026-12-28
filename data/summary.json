@@ -351,5 +351,18 @@
       "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets",
       "directory_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27134/"
     }
-  ]
+  ],
+  "license": {
+    "url": "https://www.usa.gov/government-works",
+    "note": "The underlying recall records come from U.S. government sources (CPSC and FDA) and are U.S. government public data. See https://www.usa.gov/government-works."
+  },
+  "isAccessibleForFree": true,
+  "creator": {
+    "name": "RecallSourcebook",
+    "url": "https://chumzygood.github.io/recallsourcebook/"
+  },
+  "publisher": {
+    "name": "RecallSourcebook",
+    "url": "https://chumzygood.github.io/recallsourcebook/"
+  }
 }
