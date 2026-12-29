@@ -7,6 +7,11 @@ Window: 2026-09-24 to 2026-12-29
 Hazard pages: https://chumzygood.github.io/recallsourcebook/hazards/listeria/ (19), https://chumzygood.github.io/recallsourcebook/hazards/salmonella/ (21), https://chumzygood.github.io/recallsourcebook/hazards/undeclared-allergens/ (104)
 License: The underlying recall records come from U.S. government sources (CPSC and FDA) and are U.S. government public data. See https://www.usa.gov/government-works.
 [rsb-dec28:end]
+[rsb-dec29-noon:start]
+Monthly archives: https://chumzygood.github.io/recallsourcebook/months/ — https://chumzygood.github.io/recallsourcebook/months/2026-12/ (135), https://chumzygood.github.io/recallsourcebook/months/2026-11/ (206), https://chumzygood.github.io/recallsourcebook/months/2026-10/ (250), https://chumzygood.github.io/recallsourcebook/months/2026-09/ (36)
+Monthly archive date rules: CPSC recalls are grouped by CPSC recall date. FDA food and FDA drug recalls are grouped by FDA enforcement report date.
+Company RSS feeds: 68 companies with two or more recalls have RSS feeds at https://chumzygood.github.io/recallsourcebook/feeds/company/<company-slug>.xml, linked from each company page. Company index: https://chumzygood.github.io/recallsourcebook/companies/
+[rsb-dec29-noon:end]
 
 This file lists FDA Class I recalls and CPSC consumer product recalls in the current directory.
 FDA Class I means FDA classified the recall as a situation in which there is a reasonable probability that the use of or exposure to a violative product will cause serious adverse health consequences or death.

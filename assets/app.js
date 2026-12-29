@@ -632,3 +632,12 @@
     .catch(function () { /* leave the page unchanged */ });
 })();
 /* rsb-since-visit:end */
+
+/* rsb-dec29-noon:start */
+(function () {
+  document.addEventListener("click", function (event) {
+    var button = event.target && event.target.closest ? event.target.closest("[data-print-recall]") : null;
+    if (button) window.print();
+  });
+})();
+/* rsb-dec29-noon:end */
