@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-28T14:01:42+00:00",
-  "checked_date": "2026-12-28",
+  "fetched_at": "2026-12-29T13:47:38+00:00",
+  "checked_date": "2026-12-29",
   "window_start": "2026-09-24",
-  "window_end": "2026-12-28",
+  "window_end": "2026-12-29",
   "days": 90,
   "sources": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "openFDA food enforcement API",
-      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20261228]",
+      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20261229]",
       "http_status": 200,
       "ok": true,
       "records": 251,
@@ -35,7 +35,7 @@
     },
     {
       "name": "openFDA drug enforcement API",
-      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20261228]",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20261229]",
       "http_status": 200,
       "ok": true,
       "records": 248,
@@ -50,9 +50,9 @@
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml",
       "http_status": 200,
       "content_type": "application/rss+xml; charset=utf-8",
-      "bytes": 18362,
+      "bytes": 18171,
       "used": false,
-      "note": "Left out of the directory. Newest item pubDate on Dec 28 check: Thu, 24 Dec 2026 19:23:00 EST."
+      "note": "Left out of the directory. Newest item pubDate on Dec 29 check: Mon, 28 Dec 2026 17:36:00 EST."
     },
     {
       "name": "USDA FSIS recall API",
@@ -61,7 +61,7 @@
       "content_type": "text/html",
       "bytes": 410,
       "used": false,
-      "note": "Left out of the directory."
+      "note": "Left out of the directory. Not rechecked on Dec 29, 2026; status shown is from Dec 28, 2026."
     },
     {
       "name": "NHTSA recalls API",
@@ -70,7 +70,7 @@
       "content_type": "application/json;charset=UTF-8",
       "bytes": 7021,
       "used": false,
-      "note": "Left out of the directory."
+      "note": "Left out of the directory. Not rechecked on Dec 29, 2026; status shown is from Dec 28, 2026."
     }
   ],
   "counts": {
@@ -89,12 +89,13 @@
   },
   "notes": [
     "CPSC RSS listed 40 items; 0 RSS notice URLs were not already in the directory. One RSS link is double-encoded (Propain Spindrift) and matches the existing cpsc-27154 notice.",
-    "Dec 28, 2026 check: CPSC SaferProducts API, CPSC recall RSS, openFDA food enforcement, and openFDA drug enforcement responses were byte-identical (same SHA-256) to the Dec 27, 2026 scan.",
+    "Dec 29, 2026 check: CPSC SaferProducts API, CPSC recall RSS, openFDA food enforcement, and openFDA drug enforcement responses were byte-identical (same SHA-256) to the Dec 28, 2026 scan.",
     "Latest dates returned: CPSC SaferProducts API newest RecallDate 2026-12-17; CPSC recall RSS newest pubDate December 17, 2026; openFDA food enforcement newest report_date 2026-12-16 (meta.last_updated 2026-12-16); openFDA drug enforcement newest report_date 2026-12-16 (meta.last_updated 2026-12-16).",
-    "0 new recalls from the directory sources; total stays 627 (128 CPSC, 251 FDA food, 248 FDA drug)."
+    "0 new recalls from the directory sources; total stays 627 (128 CPSC, 251 FDA food, 248 FDA drug).",
+    "Additional openFDA queries sorting the entire food and drug enforcement datasets by report_date descending also returned 2026-12-16 as the newest report date."
   ],
   "retained_previous": [],
   "corrected_previous": [],
   "sources_fetched_successfully": true,
-  "site_last_checked": "2026-12-28"
+  "site_last_checked": "2026-12-29"
 }

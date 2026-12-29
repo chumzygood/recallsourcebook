@@ -416,3 +416,19 @@ th, td {
 .key-facts { border-left: 4px solid var(--teal, #2a6f6f); padding: 0.6rem 0.9rem; margin: 0.75rem 0 1rem; background: var(--paper, #f7f3ea); }
 .more-from-company ul { padding-left: 1.2rem; }
 /* rsb-dec28:end */
+
+/* rsb-dec29:start */
+.contextual-signup { margin: 1.25rem 0; border-color: #b8d2d4; border-left: 5px solid var(--teal); padding: 1.1rem 1.2rem; scroll-margin-top: 1rem; }
+.contextual-signup h2 { margin: 0 0 0.5rem; font-size: 1.3rem; }
+.contextual-signup input[type="email"] { max-width: 28rem; }
+.signup-jump { font-weight: 600; display: inline-block; padding: 0.25rem 0; }
+.signup-jump-line { margin: 0.6rem 0 1rem; }
+@media (min-width: 861px) {
+  .contextual-signup { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 1.5rem; }
+  .contextual-signup > h2 { grid-column: 1; grid-row: 1; }
+  .contextual-signup > h2 + p { grid-column: 1; grid-row: 2; margin-bottom: 0; }
+  .contextual-signup > form { grid-column: 2; grid-row: 1 / span 2; }
+  .contextual-signup > [data-signup-note] { grid-column: 1 / -1; }
+}
+@media print { .signup-jump, .signup-jump-line { display: none !important; } }
+/* rsb-dec29:end */

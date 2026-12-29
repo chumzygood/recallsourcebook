@@ -1,8 +1,8 @@
 # RecallSourcebook high-severity recall summary
 
 RecallSourcebook is an unofficial directory. Confirm every detail on the official agency notice.
-Last checked: 2026-12-28
-Window: 2026-09-24 to 2026-12-28
+Last checked: 2026-12-29
+Window: 2026-09-24 to 2026-12-29
 [rsb-dec28:start]
 Hazard pages: https://chumzygood.github.io/recallsourcebook/hazards/listeria/ (19), https://chumzygood.github.io/recallsourcebook/hazards/salmonella/ (21), https://chumzygood.github.io/recallsourcebook/hazards/undeclared-allergens/ (104)
 License: The underlying recall records come from U.S. government sources (CPSC and FDA) and are U.S. government public data. See https://www.usa.gov/government-works.
