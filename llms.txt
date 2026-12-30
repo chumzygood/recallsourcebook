@@ -4,6 +4,13 @@
 
 RecallSourcebook is an unofficial directory. It is not a government website and it is not affiliated with CPSC or FDA. Confirm every detail on the official agency notice linked from each entry.
 
+[//]: # (rsb-dec30-noon:start)
+- CSV download: https://chumzygood.github.io/recallsourcebook/data/recalls.csv — one row per recall (627), with key fields, the official source URL, and the RecallSourcebook URL.
+- Data update log: https://chumzygood.github.io/recallsourcebook/updates/
+- FDA recalls by recalling firm's state: https://chumzygood.github.io/recallsourcebook/states/
+- Hazard RSS feeds: https://chumzygood.github.io/recallsourcebook/feeds/hazard/listeria.xml, https://chumzygood.github.io/recallsourcebook/feeds/hazard/salmonella.xml, https://chumzygood.github.io/recallsourcebook/feeds/hazard/undeclared-allergens.xml
+[//]: # (rsb-dec30-noon:end)
+
 ## Entity names
 
 - Site: RecallSourcebook

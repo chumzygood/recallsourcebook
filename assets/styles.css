@@ -476,3 +476,20 @@ th, td {
   @page { margin: 15mm; }
 }
 /* rsb-dec29-noon:end */
+
+/* rsb-dec30-noon:start */
+.recall-neighbors { margin: 1.5rem 0; padding: 1rem; border: 1px solid var(--line, #d9d1c3); border-radius: 10px; }
+.recall-neighbors h2 { margin-top: 0; }
+.recall-neighbor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.recall-neighbor, .recall-neighbor a { display: flex; flex-direction: column; gap: 0.3rem; overflow-wrap: anywhere; }
+.recall-neighbor.next { text-align: right; }
+.recall-neighbor-label { font-weight: 700; }
+.recall-neighbor-date { font-size: 0.9rem; }
+.recall-neighbor-note { margin-top: 0; }
+.data-updates th, .data-updates td { vertical-align: top; padding: 0.5rem; text-align: left; }
+.data-updates .update-date-note { display: block; font-size: 0.85rem; font-weight: 400; }
+@media (max-width: 640px) {
+  .recall-neighbor-grid { grid-template-columns: 1fr; }
+  .recall-neighbor.next { text-align: left; }
+}
+/* rsb-dec30-noon:end */
