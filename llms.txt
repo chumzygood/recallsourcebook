@@ -20,13 +20,13 @@ RecallSourcebook is an unofficial directory. It is not a government website and 
 
 ## Coverage in this build
 
-- Window: 2026-09-24 to 2026-12-30
-- Last checked: 2026-12-30
+- Window: 2026-09-24 to 2026-12-31
+- Last checked: 2026-12-31
 - Total recalls: 627
 - Consumer products (CPSC): 128
 - Food (FDA): 251
 - Drugs (FDA): 248
-- First added after 2026-12-29: 0
+- First added after 2026-12-30: 0
 - openFDA last updated: 2026-12-16
 
 ## Date rules
