@@ -1,0 +1,87 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27047/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27047/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/PILLANI-Recalls-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27047",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27047",
+    "slug": "cpsc-27047",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27047",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/PILLANI-Recalls-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27047",
+    "event_id": "11037",
+    "title": "PILLANI Recalls Nursing Pillows Due to Risk of Serious Injury or Death from Suffocation; Violate Mandatory Standards for Nursing Pillows",
+    "recall_date": "2026-10-29",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-29",
+    "report_date_label": "CPSC last publish date",
+    "company": "G.M.H.L. LLP, dba PILLANI, of Houston, Texas",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "PILLANI Nursing Pillows"
+    ],
+    "products": [
+      {
+        "name": "PILLANI Nursing Pillows",
+        "description": null,
+        "model": null,
+        "type": "Infant Bedding- Blankets, Pads, Pillows, Sheets, Etc",
+        "units": "About 25,762"
+      }
+    ],
+    "description": "This recall involves PILLANI-branded nursing pillows. The U-shaped nursing pillows were sold in the following colors and prints: cloud and stars, wild animal, white with leaf and feather, stars, pink with leaf, light blue, pink, light yellow, gray, light gray, beige and light green. The pillows have a smaller pillow attached atop and an adjustable waist strap. The brand name, model number NP4351 and batch numbers 202604, 202605 or 202606 are printed on an attached label.",
+    "hazards": [
+      "The recalled nursing pillows violate the mandatory safety standards for nursing pillows because they can obstruct an infant’s breathing, posing a serious risk of injury or death from suffocation."
+    ],
+    "remedies": [
+      "Consumers should stop using the nursing pillows immediately and contact PILLANI for a full refund. Consumers will be asked to send a photo of the product and be provided with disposal instructions. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "PILLANI by email at pillanirecall@gmail.com, or online at https://pill-ani.com/pages/recall or https://pill-ani.com and click “Recall” at the top of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from April 2026 through September 2026 for between $30 and $40.",
+      "G.M.H.L. LLP, dba PILLANI, of Houston, Texas"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/PILLANI1.png",
+        "caption": "Recalled PILLANI Nursing Pillow – sold in varying prints and colors"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/PILLANI2.png",
+        "caption": "Pillani, model number NP4351 and batch numbers 202604, 202605 or 202606 are printed on a label attached to the recalled nursing pillow"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

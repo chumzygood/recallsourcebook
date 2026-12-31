@@ -1,0 +1,83 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27151/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27151/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/ZZZTLI-Recalls-IMSGVIFO-Roll-Up-Bamboo-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27151",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27151",
+    "slug": "cpsc-27151",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27151",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/ZZZTLI-Recalls-IMSGVIFO-Roll-Up-Bamboo-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27151",
+    "event_id": "11115",
+    "title": "ZZZTLI Recalls IMSGVIFO Roll-Up Bamboo Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+    "recall_date": "2026-12-17",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-17",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shaanxi Kakatengfan Trading Co., Ltd., dba ZZZTLI, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "IMSGVIFO Roll-Up Bamboo Blinds"
+    ],
+    "products": [
+      {
+        "name": "IMSGVIFO Roll-Up Bamboo Blinds",
+        "description": null,
+        "model": null,
+        "type": "Blinds, Shades & Cords",
+        "units": "About 210"
+      }
+    ],
+    "description": "This recall involves IMSGVIFO Roll-Up Bamboo Blinds, model ZL-TH001. The blinds come in bamboo color and measure 72 inches long and 35 inches wide. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail and cords used to raise and lower the blinds. The blinds do not have any labels.",
+    "hazards": [
+      "The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings"
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled blinds immediately and contact ZZZTLI for a full refund. Consumers will be asked to destroy the blinds by cutting the cords and writing “RECALLED” on the blinds’ headrail in permanent marker. A photo of the destroyed product should be sent to imsgviforecall@outlook.com. Consumers should then dispose of the product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "ZZZTLI by email at imsgviforecall@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from November 2025 through October 2026 for about $35.",
+      "Shaanxi Kakatengfan Trading Co., Ltd., dba ZZZTLI, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/ZZZTLI1.png?VersionId=Q1s3zt_aLbWEXwDpefxi5JH71snhgNR1",
+        "caption": "Recalled IMSGVIFO Roll-Up Bamboo Blind"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

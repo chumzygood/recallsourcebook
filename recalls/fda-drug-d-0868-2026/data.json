@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0868-2026/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0868-2026/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99762",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0868-2026%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0868-2026",
+    "slug": "fda-drug-d-0868-2026",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0868-2026%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99762",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0868-2026",
+    "event_id": "99762",
+    "title": "Exenatide Injection, USP, 250 mcg/mL, 1.2 mL per prefilled pen, Rx Only, Subcutaneous Use Only, For Single Patient Use Only, Manufactured by: Amneal Pharmaceuticals Pvt. Ltd., Ahmedabad 382213, India; Distributed by: Amneal Pharmaceuticals LLC, Bridgewater, NJ 08807, NDC 70121-1685-1",
+    "recall_date": "2026-09-30",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-09-30",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-08-28",
+    "classification_date": "2026-09-22",
+    "company": "Amneal Pharmaceuticals of New York, LLC",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "EXENATIDE"
+    ],
+    "generic_names": [
+      "EXENATIDE"
+    ],
+    "product_names": [
+      "Exenatide Injection, USP, 250 mcg/mL, 1.2 mL per prefilled pen, Rx Only, Subcutaneous Use Only, For Single Patient Use Only, Manufactured by: Amneal Pharmaceuticals Pvt. Ltd., Ahmedabad 382213, India; Distributed by: Amneal Pharmaceuticals LLC, Bridgewater, NJ 08807, NDC 70121-1685-1"
+    ],
+    "products": [
+      {
+        "name": "Exenatide Injection, USP, 250 mcg/mL, 1.2 mL per prefilled pen, Rx Only, Subcutaneous Use Only, For Single Patient Use Only, Manufactured by: Amneal Pharmaceuticals Pvt. Ltd., Ahmedabad 382213, India; Distributed by: Amneal Pharmaceuticals LLC, Bridgewater, NJ 08807, NDC 70121-1685-1",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "5,694 pens"
+      }
+    ],
+    "description": "Exenatide Injection, USP, 250 mcg/mL, 1.2 mL per prefilled pen, Rx Only, Subcutaneous Use Only, For Single Patient Use Only, Manufactured by: Amneal Pharmaceuticals Pvt. Ltd., Ahmedabad 382213, India; Distributed by: Amneal Pharmaceuticals LLC, Bridgewater, NJ 08807, NDC 70121-1685-1",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Amneal Pharmaceuticals LLC"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Defective Delivery System: Possibility of no medication in the prefilled pen.",
+    "code_info": "Lot #: AP250095A, Exp 2/28/2027",
+    "more_code_info": null,
+    "quantity": "5,694 pens",
+    "distribution": "USA Nationwide",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "50 Horseblock Rd, Brookhaven, NY, 11719-9509, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

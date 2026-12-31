@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27069/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27069/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Gourmia-Recalls-9-Slice-Digital-Air-Fryer-Ovens-Due-to-Burn-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27069",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27069",
+    "slug": "cpsc-27069",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27069",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Gourmia-Recalls-9-Slice-Digital-Air-Fryer-Ovens-Due-to-Burn-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27069",
+    "event_id": "11046",
+    "title": "Gourmia Recalls 9-Slice Digital Air Fryer Ovens Due to Burn Hazard",
+    "recall_date": "2026-11-05",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-05",
+    "report_date_label": "CPSC last publish date",
+    "company": "The Steelstone Group LLC, dba Gourmia, of Brooklyn, New York.",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Gourmia Stainless Steel Digital 9 Slice Digital Air Fryer Ovens"
+    ],
+    "products": [
+      {
+        "name": "Gourmia Stainless Steel Digital 9 Slice Digital Air Fryer Ovens",
+        "description": null,
+        "model": null,
+        "type": "Electric Counter-top Ovens, Broilers or Toaster Ovens",
+        "units": "About 175,951"
+      }
+    ],
+    "description": "This recall involves Gourmia 9-SliceDigitalAir Fryer Ovens with model number GTF7530, and UPC Code 810002862779. The recalled ovens are stainless steel and have two spring-loaded glass front French doors with metal handles. The Ovens can be identified with model and UPC codes on packaging. The Model number GTF7530 and codes 3021 to 0126 can also be found on a label on back of the unit.",
+    "hazards": [
+      "The oven’s doors can unexpectedly close when bumped, posing a burn hazard to consumers retrieving hot food."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled Ovens immediately and contact Gourmia for a free repair kit by mail. The repair kit will include an added doorstop and instructions on how to install."
+    ],
+    "injuries": [
+      "Gourmia has received 57 reports of the oven doors closing unexpectedly when retrieving food, resulting in 40 incidents of burns to consumer hands or wrists."
+    ],
+    "consumer_contact": "Gourmia toll free at 888-834-0092 Monday through Friday 9 a.m. to 5p.m. or online at www.gourmia.com/recall.asp or Gourmia.com and click on the “Recall Information” link at the top of the page for more information.",
+    "retailers": [
+      "Sold At:\nTarget stores nationwide and online at Target.com from October 2021 through June 2026 for about $150."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "The Steelstone Group LLC, dba Gourmia, of Brooklyn, New York."
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Gourmia1.png",
+        "caption": "Recalled Gourmia Air Fryer Oven"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Gourmia2.png",
+        "caption": "Label on Back of Oven"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

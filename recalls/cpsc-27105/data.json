@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27105/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27105/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/YY-Vertical-Recalls-VerticalBase-Hangboard-Doorway-Mount-Holders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27105",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27105",
+    "slug": "cpsc-27105",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27105",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/YY-Vertical-Recalls-VerticalBase-Hangboard-Doorway-Mount-Holders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27105",
+    "event_id": "11077",
+    "title": "YY Vertical Recalls VerticalBase Hangboard Doorway Mount Holders Due to Risk of Serious Injury or Death from Fall Hazard",
+    "recall_date": "2026-11-25",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-25",
+    "report_date_label": "CPSC last publish date",
+    "company": "YY Vertical, of Saint Vincent de Mercuze, France",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "YY Vertical VerticalBase Hangboard Doorway Mount Holders"
+    ],
+    "products": [
+      {
+        "name": "YY Vertical VerticalBase Hangboard Doorway Mount Holders",
+        "description": null,
+        "model": null,
+        "type": "Bars",
+        "units": "About 227"
+      }
+    ],
+    "description": "This recall involves the VerticalBase doorframe mounted support system designed to hold a climbing training hangboard for hanging exercises. The system includes safety clamps and the hangboard is sold separately. The products were sold as ASIN B0FNS2SNSX and EAN 3760305272935 which are printed on the side of the product packaging.",
+    "hazards": [
+      "The expansion system can lose pressure over time, causing the recalled doorframe mount to detach during use, posing a risk of serious injury or death from a fall hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled doorframe mount immediately and contact YY Vertical for free repair kit, including shipping at no cost to the consumer. The repair kit consists of replacement safety clamps, with availability beginning in late January 2027. If the replacement safety clamps are not suitable for a consumer’s installation, the consumer will receive a full refund. Consumers should email yyvertical.mkp@gmail.com and provide their name, full mailing address, telephone number, Amazon order number (if available), installation details including the doorframe trim thickness and width or the hallway width and a photo of the installed product. A receipt is not required to participate in the recall."
+    ],
+    "injuries": [
+      "The firm has received three reports of the assembly tilting forward when body weight was applied or of users falling from the doorframe mount, including one report of an injury."
+    ],
+    "consumer_contact": "YY Vertical toll-free 855-531-6779 from 9 a.m. to 12 p.m. ET Monday through Friday, email at yyvertical.mkp@gmail.com or online at  https://www.yyvertical.com/en/pages/verticalbase-recall or  https://yyvertical.com and click on “US Customers Recall Procedure” at the top of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from November 2025 through October 2026 for about $300."
+    ],
+    "manufacturers": [
+      "YY Vertical, of Saint Vincent de Mercuze, France"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/YY1.png?VersionId=O47KdP_OH2y2.nHUPDHLKtObo9CWCKfb",
+        "caption": "Recalled YY Vertical VerticalBase Doorframe Mount"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/YY2.png?VersionId=KZlk2rfCX1cefrDNv1vZznmn2Ze5xv0O",
+        "caption": "Recalled YY Vertical VerticalBase Product Package"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

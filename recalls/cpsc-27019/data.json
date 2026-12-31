@@ -1,0 +1,84 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27019/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27019/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Pacearth-Direct-Recalls-PACEARTH-Swing-Seats-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27019",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27019",
+    "slug": "cpsc-27019",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27019",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Pacearth-Direct-Recalls-PACEARTH-Swing-Seats-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27019",
+    "event_id": "11015",
+    "title": "Pacearth Direct Recalls PACEARTH Swing Seats Due to Risk of Serious Injury from Fall Hazard",
+    "recall_date": "2026-10-08",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-08",
+    "report_date_label": "CPSC last publish date",
+    "company": "Pacearth Direct, of City of Industry, California",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "PACEARTH Swing Seats"
+    ],
+    "products": [
+      {
+        "name": "PACEARTH Swing Seats",
+        "description": null,
+        "model": null,
+        "type": "Swing Sets",
+        "units": "About 110,550"
+      }
+    ],
+    "description": "This recall involves PACEARTH U-type swing seats. The swing seats were sold in various colors including green, blue, pink, red and turquoise. The chain is coated in yellow plastic. Metal carabiners or quick links and yellow webbing straps were included with the swing seats to attach the swing to outdoor swing sets or tree branches. The swing seats were sold as a single unit or a pack of two.",
+    "hazards": [
+      "The seats, metal carabiners or quick links, or webbing straps of the recalled swing seats can break during use, posing a risk of serious injury due to fall hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled swing seats immediately and contact Pacearth Direct for a full refund. Consumers will be asked to write \"RECALLED\" on the swing seat with permanent marker, take a photo of it, including the PACEARTH logo and email to recall@pacearth.com."
+    ],
+    "injuries": [
+      "Pacearth Direct has received at least 30 reports of falls, resulting in at least nine injuries, including fractures, head injuries and bruising."
+    ],
+    "consumer_contact": "Pacearth Direct by email at recall@pacearth.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from May 2017 through June 2026 for between $27 and $57."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "Pacearth Direct, of City of Industry, California"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Pacearth1.png",
+        "caption": "PACEARTH Swing Seat"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

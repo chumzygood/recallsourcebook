@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0879-2026/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0879-2026/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99866",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0879-2026%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0879-2026",
+    "slug": "fda-drug-d-0879-2026",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0879-2026%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99866",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0879-2026",
+    "event_id": "99866",
+    "title": "Benzoyl Peroxide Wash, USP, 10%, packaged in a)5 FL OZ (148mL) bottles (NDC 0536-1261-63), and b) 8.5 FL OZ (237 mL) bottles (NDC 0536-1351-42), Distributed by: Rugby Laboratories, 17177 N. Laurel Park Drive, Suite 233, Livonia, MI 48152.",
+    "recall_date": "2026-10-07",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-10-07",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-09-01",
+    "classification_date": "2026-09-30",
+    "company": "SV Labs Toronto Corporation",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "RUGBY BENZOYL PEROXIDE WASH"
+    ],
+    "generic_names": [
+      "BENZOYL PEROXIDE"
+    ],
+    "product_names": [
+      "Benzoyl Peroxide Wash, USP, 10%, packaged in a)5 FL OZ (148mL) bottles (NDC 0536-1261-63), and b) 8.5 FL OZ (237 mL) bottles (NDC 0536-1351-42), Distributed by: Rugby Laboratories, 17177 N. Laurel Park Drive, Suite 233, Livonia, MI 48152."
+    ],
+    "products": [
+      {
+        "name": "Benzoyl Peroxide Wash, USP, 10%, packaged in a)5 FL OZ (148mL) bottles (NDC 0536-1261-63), and b) 8.5 FL OZ (237 mL) bottles (NDC 0536-1351-42), Distributed by: Rugby Laboratories, 17177 N. Laurel Park Drive, Suite 233, Livonia, MI 48152.",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": ""
+      }
+    ],
+    "description": "Benzoyl Peroxide Wash, USP, 10%, packaged in a)5 FL OZ (148mL) bottles (NDC 0536-1261-63), and b) 8.5 FL OZ (237 mL) bottles (NDC 0536-1351-42), Distributed by: Rugby Laboratories, 17177 N. Laurel Park Drive, Suite 233, Livonia, MI 48152.",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Rugby Laboratories"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Microbial contamination of topical product.",
+    "code_info": "a) Lot #: 0575-01-366, Exp. Date Jan-27; 0565-02-336, Exp. Date FEB-27;  b) Lot #: 0645-02-355,  0575-02-336, Exp. Date Feb-27;  0565-12-317, Exp. Date Dec-26",
+    "more_code_info": null,
+    "quantity": null,
+    "distribution": "IL only",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "E-Mail",
+    "firm_location": "296 Orenda Rd, Brampton, N/A, Canada",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

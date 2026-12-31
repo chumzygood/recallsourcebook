@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27107/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27107/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27107",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27107",
+    "slug": "cpsc-27107",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27107",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27107",
+    "event_id": "11079",
+    "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
+    "recall_date": "2026-11-25",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-25",
+    "report_date_label": "CPSC last publish date",
+    "company": "Zero Motorcycles, Inc., of Scotts Valley, California",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Zero XB and XE Electric Off-Road Motorcycles"
+    ],
+    "products": [
+      {
+        "name": "Zero XB and XE Electric Off-Road Motorcycles",
+        "description": null,
+        "model": null,
+        "type": "Motorcycles/Dirt Bikes (Off-Road) & Accessories",
+        "units": "About 2,371"
+      }
+    ],
+    "description": "This recall involves all 2026 Zero XB and XE electric off-road motorcycles. The compact dirt bikes were sold in white and black and have a rechargeable lithium-ion battery. “Zero” and the model are printed on the motorcycles’ frame.",
+    "hazards": [
+      "The recalled motorcycles’ cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the motorcycles, also known as dirt bikes, immediately and contact an authorized Zero Motorcycles dealer to schedule a free repair. A qualified technician will install updated cruise control operating firmware."
+    ],
+    "injuries": [
+      "Zero Motorcycles has received four reports of the motorcycle’s cruise control unexpectedly increasing the dirt bike’s power. No injuries have been reported."
+    ],
+    "consumer_contact": "Zero Motorcycles toll-free at 888-786-9376 from 9 a.m. to 5 p.m. PT Monday through Friday, email at support@zeromotorcycles.com, or online at https://zeromotorcycles.com/recall-information or https://zeromotorcycles.com, click on “Owners” at bottom of the page and then on “Recall & Service Campaigns” at the bottom of the Owners page, for more information.",
+    "retailers": [
+      "Sold At:\nZero Motorcycles dealers nationwide and online at zeromotorcycles.com from April 2025 through October 2026 for between $4,400 and $6,000."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Zero Motorcycles, Inc., of Scotts Valley, California"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Zero1.png?VersionId=gpEO0KuGHFR31pOF3ZE_eidJimMR4U64",
+        "caption": "Recalled 2026 Zero XB Electric Off-Road Motorcycle"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Zero2.png?VersionId=an0TYJePsk3n7U2p6U3B5p7DfDwPeG36",
+        "caption": "Recalled 2026 Zero XE Electric Off-Road Motorcycle"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

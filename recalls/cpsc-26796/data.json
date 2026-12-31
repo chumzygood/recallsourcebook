@@ -1,0 +1,87 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26796/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26796/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2026/Style-Homeware-Recalls-Emerspring-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26796",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-26796",
+    "slug": "cpsc-26796",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26796",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2026/Style-Homeware-Recalls-Emerspring-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "26796",
+    "event_id": "10993",
+    "title": "Style Homeware Recalls Emerspring Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+    "recall_date": "2026-09-24",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-09-24",
+    "report_date_label": "CPSC last publish date",
+    "company": "Style Homeware, Inc., of Monrovia, California",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Emerspring Mattresses"
+    ],
+    "products": [
+      {
+        "name": "Emerspring Mattresses",
+        "description": null,
+        "model": null,
+        "type": "Mattresses, Not Otherwise Specified",
+        "units": "About 263"
+      }
+    ],
+    "description": "This recall involves Emerspring Mattresses. The mattresses are 12 inches thick and  sold in queen size. They have a white top and white sides with a green trim. They were sold compressed in a box. “Prototype ID: EMERS-12” and the manufacture date “6/2025” are printed on a sewn-in white label located on one side of the mattress.",
+    "hazards": [
+      "The recalled mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled mattresses immediately and contact Style Homeware to receive a free fitted cover to put over their mattress, which will bring the mattress into compliance with mandatory flammability standards."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Style Homeware email at EmerspringMattressRecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from January 2026 through May 2026 for $226.",
+      "Style Homeware, Inc., of Monrovia, California"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "Indonesia"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Emerspring1.png",
+        "caption": "Recalled Emerspring Mattress"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Emerspring2.png",
+        "caption": "\"Prototype ID: \" and the manufacture date \"6/2025\" are printed on a sewn-in white label located on one side of the mattress"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

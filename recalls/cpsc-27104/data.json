@@ -1,0 +1,90 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27104/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27104/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27104",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27104",
+    "slug": "cpsc-27104",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27104",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27104",
+    "event_id": "11078",
+    "title": "HOMEAL US Recalls Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+    "recall_date": "2026-11-25",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-25",
+    "report_date_label": "CPSC last publish date",
+    "company": "Foshan Yuekangkanghu Equipment Co., Ltd., of China",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "HOMEAL Adult Portable Bed Rails"
+    ],
+    "products": [
+      {
+        "name": "HOMEAL Adult Portable Bed Rails",
+        "description": null,
+        "model": null,
+        "type": "Adult Bed Rails",
+        "units": "About 3,897"
+      }
+    ],
+    "description": "This recall involves HOMEAL-branded adult portable bed rails. The gray or black steel bed rails measure about 40 inches tall by 12 inches wide and have rounded gray foam rubber handle grips and a black fabric pouch. “Model 317” and “Batch No. BG-202501129-001” are printed on labels located on the bed rail’s fabric pouch.",
+    "hazards": [
+      "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation."
+    ],
+    "remedies": [
+      "Consumers should stop using the bed rails immediately and contact HOMEAL US for a full refund. Consumers will be asked to cut the black storage bag and straps and to cut the foam padding on the bed rails, write “RECALLED” on the upper and lower bed rails, and send a photo of the marked rails to Homealrecall@outlook.com. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "HOMEAL US by email at Homealrecall@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from December 2025 through October 2026 for about $48."
+    ],
+    "manufacturers": [
+      "Foshan Yuekangkanghu Equipment Co., Ltd., of China"
+    ],
+    "importers": [
+      "Shenzhen Yiying Industrial Co., Ltd., dba HOMEAL US, of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/HOMEAL1.png?VersionId=NuqedE6mee_d1wQ70eZZbIUgnnnnBSYD",
+        "caption": "Recalled HOMEAL Adult Portable Bed Rail"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/HOMEAL2.png?VersionId=nXKh3yoXBfNdb1WcR9ytMiuLha.AXt7v",
+        "caption": "“Model 317” and “Batch No. BG-202501129-001” are printed on labels located on the fabric pouch of the recalled HOMEAL bed rails."
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

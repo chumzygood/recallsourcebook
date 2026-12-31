@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0203-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0203-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100417",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0203-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0203-2027",
+    "slug": "fda-drug-d-0203-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0203-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100417",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0203-2027",
+    "event_id": "100417",
+    "title": "Prazosin Hydrochloride Capsules, USP, 5 mg, a) 100 capsules (NDC 76282-723-01) and b) 250 capsules (NDC 76282-723-25) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.",
+    "recall_date": "2026-12-16",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-12-16",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-11-19",
+    "classification_date": "2026-12-08",
+    "company": "Granules Pharmaceuticals Inc.",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "PRAZOSIN HYDROCHLORIDE"
+    ],
+    "generic_names": [
+      "PRAZOSIN HYDROCHLORIDE"
+    ],
+    "product_names": [
+      "Prazosin Hydrochloride Capsules, USP, 5 mg, a) 100 capsules (NDC 76282-723-01) and b) 250 capsules (NDC 76282-723-25) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432."
+    ],
+    "products": [
+      {
+        "name": "Prazosin Hydrochloride Capsules, USP, 5 mg, a) 100 capsules (NDC 76282-723-01) and b) 250 capsules (NDC 76282-723-25) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "19,944 bottles"
+      }
+    ],
+    "description": "Prazosin Hydrochloride Capsules, USP, 5 mg, a) 100 capsules (NDC 76282-723-01) and b) 250 capsules (NDC 76282-723-25) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Exelan Pharmaceuticals"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit.",
+    "code_info": "a) [100-count] Batch, expiry:  Batch GPC240237A, exp 2/28/2027 and b) [250-count] Batch, expiry:  GPC240049A , exp 12/31/2026 ; GPC240229A , exp 12/31/2026 ; GPC240230A , exp 12/31/2026 ; GPC240231A , exp 12/31/2026 ; GPC240232A , exp 12/31/2026 ; GPC240233A , exp 12/31/2026 ; GPC240234A , exp 1/31/2027 ; GPC240235A , exp 1/31/2027 ; GPC240236A , exp 1/31/2027 ; GPC240238A , exp 2/28/2027 ; GPC240306A , exp 2/28/2027 ; GPC240307A , exp 2/28/2027 ; GPC240308A , exp 2/28/2027 ; GPC240309A , exp 2/28/2027 ;",
+    "more_code_info": null,
+    "quantity": "19,944 bottles",
+    "distribution": "Nationwide within the U.S.A.",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "3701 Concorde Pkwy, Chantilly, VA, 20151-1126, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

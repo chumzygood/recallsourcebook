@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26797/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26797/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2026/INMO-International-Technology-Limited-Recalls-INMO-Air3-Smart-Glasses-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26797",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-26797",
+    "slug": "cpsc-26797",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26797",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2026/INMO-International-Technology-Limited-Recalls-INMO-Air3-Smart-Glasses-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "26797",
+    "event_id": "10995",
+    "title": "INMO International Technology Limited Recalls INMO Air3 Smart Glasses Due to Risk of Serious Injury or Death from Burn Hazard",
+    "recall_date": "2026-09-24",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-09-24",
+    "report_date_label": "CPSC last publish date",
+    "company": "INMO International Technology Limited, of China",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "INMO AIR3 Smart Glasses"
+    ],
+    "products": [
+      {
+        "name": "INMO AIR3 Smart Glasses",
+        "description": null,
+        "model": null,
+        "type": "Eyeglasses",
+        "units": "About 1,643 (In addition, about 120 were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves smart glasses with model number AIR3 and are used for AI translation, AI-assisted productivity and media streaming. The recalled products are black with “AIR3” and “INMO” printed on a label on the right temple of the product.",
+    "hazards": [
+      "The left temple of the recalled smart glasses can overheat during extended use, posing a risk of serious injury or death due to burn hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled INMO Air3 Smart Glasses immediately and contact INMO for a free repair. The firm will assist users in updating the system to version V3.16 online."
+    ],
+    "injuries": [
+      "The firm has received 10 reports of the AIR3 glasses overheating including reports of a burning sensation to the face and the left side of the ear."
+    ],
+    "consumer_contact": "INMO International toll free at 888-212-9620 between 9 a.m. and 5 p.m. ET Monday through Friday, email at support.usa@inmoxr.com or online at https://inmoxr.com/pages/recall and click on “Product Recalls” at the top of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com, Inmoxr.com, Kickstarter.com from December 2025 to August 2026 for between $900 and $1300."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "INMO International Technology Limited, of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/INMOAir3%20-1.jpg",
+        "caption": "Recalled INMO Air3 Smart Glasses"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/INMOAir3-2.png",
+        "caption": "Label Located on the Inner Side of the Right Leg with Product \"INMO AIR3\""
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27076/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27076/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Magnetopia-Recalls-Magnetic-Building-Cubes-and-Blocks-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27076",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27076",
+    "slug": "cpsc-27076",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27076",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Magnetopia-Recalls-Magnetic-Building-Cubes-and-Blocks-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27076",
+    "event_id": "11049",
+    "title": "Magnetopia Recalls Magnetic Building Cubes and Blocks Due to Risk of Serious Injury or Death from Magnet Ingestion Hazard",
+    "recall_date": "2026-11-05",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-05",
+    "report_date_label": "CPSC last publish date",
+    "company": "HBT LTD, dba Magnetopia, of Hong Kong",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Magnetopia Magnetic Building Cubes and Blocks"
+    ],
+    "products": [
+      {
+        "name": "Magnetopia Magnetic Building Cubes and Blocks",
+        "description": null,
+        "model": null,
+        "type": "Blocks, Stacking Toys or Pull Toys",
+        "units": "About 7,600"
+      }
+    ],
+    "description": "This recall involves Magnetopia-branded Magnetic Building Cubes and Blocks, which are magnetic cubes sold in sets of 60, 100, 150 and 200. The cubes contain small, powerful magnets that allow the cubes to stick together and create 3D designs. The sets are available in a variety of themed building/landscape designs and colors. The following styles and models are included in the recall:\n\nStyle Name\tModel Number\nDarkhouse\tMAT-030\nArean\tMAT-031\nDarkgrass\tMAT-032\nFarmday\tMAT-033\nBluehous\tMAT-034\nPinkfarm\tMAT-035\nDarkForest\tMAT-036\nPinkHouse\tMAT-037\nSeafight\tMAT-038\nFirefarm\tMAT-039\nDarkfarm\tMAT-040\nDarkhouse\tT009\nBrownFarm\tT025\nFarm\tT076\nDarkhero\tT078\nThe model numbers of the recalled cubes are located on the back of the product packaging.",
+    "hazards": [
+      "The recalled magnetic building cubes contain magnets that can become loose if the cubes break or open, posing a magnet ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled magnetic building cubes immediately and contact Magnetopia for a full refund. Consumers will be provided with a pre-paid label to return the recalled magnetic cubes to receive a refund."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Magnetopia by email at toyrecall78945@outlook.com or online at recall.magnetopia.com for more information.",
+    "retailers": [
+      "Sold Online At:\nMagnetopia.comfrom April 2025 through October 2026 for between $20 and $40."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "HBT LTD, dba Magnetopia, of Hong Kong"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Magnetopia1.png",
+        "caption": "Recalled Magnetopia Building Cubes – Darkgrass, Model MAT-032"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Magnetopia2.png",
+        "caption": "Recalled Magnetopia Building Cubes – DarkForest, Model MAT-036"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Magnetopia3.png",
+        "caption": "Recalled Magnetopia Building Cubes – Arean, Model MAT-031"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Magnetopia4.png",
+        "caption": "Location of model number on the back of the product packaging"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

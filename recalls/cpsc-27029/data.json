@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27029/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27029/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/usOpal-Recalls-Xalirium-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27029",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27029",
+    "slug": "cpsc-27029",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27029",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/usOpal-Recalls-Xalirium-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27029",
+    "event_id": "11025",
+    "title": "usOpal Recalls Xalirium Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+    "recall_date": "2026-10-15",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-15",
+    "report_date_label": "CPSC last publish date",
+    "company": "Opal Vista Ltd., dba usOpal, of China",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Xalirium Adult Portable Bed Rails"
+    ],
+    "products": [
+      {
+        "name": "Xalirium Adult Portable Bed Rails",
+        "description": null,
+        "model": null,
+        "type": "Adult Bed Rails",
+        "units": "About 200"
+      }
+    ],
+    "description": "This recall involves Xalirium-branded adult portable bed rails. They have a white frame with black foam rubber grips and a black fabric pouch. The bed rails measure about 17.15 inches high, 4.33 inches wide and 1.99 inches long. \"Xalirium\" is printed on the label of the product packaging. Only bed rails without vertical bars inside the opening are included in this recall.",
+    "hazards": [
+      "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. The bed rails do not meet structural stability or retention strap requirements, posing a fall hazard. In addition, the bed rails do not bear the required hazard warning labels."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled adult portable bed rails immediately and contact usOpal for a full refund. Consumers will be asked to cut the black storage bag and straps and to cut the foam padding on the bed rails, write \"RECALLED\" on the upper and lower bed rails, and send a photo of the marked rails to xaliriumofficial@outlook.com. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "usOpal by email at xaliriumofficial@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from February 2026 through August 2026 for about $60."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Opal Vista Ltd., dba usOpal, of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/usOpal1.png",
+        "caption": "Recalled Xalirium Adult Portable Bed Rails"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/usOpal2.png",
+        "caption": "Xalirium is printed on the label of the recalled adult portable bed rail"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

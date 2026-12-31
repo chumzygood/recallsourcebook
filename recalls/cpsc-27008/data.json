@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27008/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27008/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/GBYMIUY-Recalls-Magnetic-Stick-Figure-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27008",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27008",
+    "slug": "cpsc-27008",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27008",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/GBYMIUY-Recalls-Magnetic-Stick-Figure-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27008",
+    "event_id": "11006",
+    "title": "GBYMIUY Recalls Magnetic Stick Figure Toy Sets Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
+    "recall_date": "2026-10-01",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-01",
+    "report_date_label": "CPSC last publish date",
+    "company": "Ningbo Jiboyou Trading Co., Ltd. dba GBYMIUY, of China",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "GBYMIUY Magnetic Stick Figure Toy Sets"
+    ],
+    "products": [
+      {
+        "name": "GBYMIUY Magnetic Stick Figure Toy Sets",
+        "description": null,
+        "model": null,
+        "type": "Toy Figures",
+        "units": "About 10,750"
+      }
+    ],
+    "description": "This recall involves GBYMIUY stick figure toy sets. The magnetic toys were sold in packs of 30 multi-colored transparent and opaque human-shaped figures. Each figure measures about 2.91 inches tall by 2.3 inches wide. The toys contain magnets in the hand and foot locations. \"GBYMIUY\" and number \"X004TVHD2Z\" are printed on the product packaging.",
+    "hazards": [
+      "The magnetic stick figure toy sets violate the mandatory standard for toys because they can liberate loose high-powered magnets posing an ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death."
+    ],
+    "remedies": [
+      "Consumers should take the stick figures away from children immediately, stop using them and contact GBYMIUY for a full refund. Consumers will be asked to throw away the stick figure toys and send a photo of the disposed toys to zhangfa0426@outlook.com."
+    ],
+    "injuries": [
+      "No injuries have been reported."
+    ],
+    "consumer_contact": "GBYMIUY by email at zhangfa0426@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from April 2026 through July 2026 for about $20."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Ningbo Jiboyou Trading Co., Ltd. dba GBYMIUY, of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/GBYM1.png",
+        "caption": "Recalled GBYMIUY magnetic stick figure toys"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/GBYM2.png",
+        "caption": "Recalled GBYMIUY magnetic stick figure"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/GBYM3.png",
+        "caption": "\"GBYMIUY \"and \"X004TVHD2Z\" are printed on the stick figure toy package"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

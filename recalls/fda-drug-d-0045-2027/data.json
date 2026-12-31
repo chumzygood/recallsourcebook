@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0045-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0045-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100053",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0045-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0045-2027",
+    "slug": "fda-drug-d-0045-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0045-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100053",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0045-2027",
+    "event_id": "100053",
+    "title": "Amlodipine and Olmesartan Medoxomil Tablets, 10mg/40mg, 30 Tablets, Rx only, Manufactured by: Alkem Laboratories Ltd., INDIA, Distributed by: Ascend Laboratories, LLC, Parsippany, NJ 07054, NDC 67877-502-30.",
+    "recall_date": "2026-10-28",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-10-28",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-10-06",
+    "classification_date": "2026-10-16",
+    "company": "Ascend Laboratories, LLC",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "AMLODIPINE AND OLMESARTAN MEDOXOMIL"
+    ],
+    "generic_names": [
+      "AMLODIPINE AND OLMESARTAN MEDOXOMIL"
+    ],
+    "product_names": [
+      "Amlodipine and Olmesartan Medoxomil Tablets, 10mg/40mg, 30 Tablets, Rx only, Manufactured by: Alkem Laboratories Ltd., INDIA, Distributed by: Ascend Laboratories, LLC, Parsippany, NJ 07054, NDC 67877-502-30."
+    ],
+    "products": [
+      {
+        "name": "Amlodipine and Olmesartan Medoxomil Tablets, 10mg/40mg, 30 Tablets, Rx only, Manufactured by: Alkem Laboratories Ltd., INDIA, Distributed by: Ascend Laboratories, LLC, Parsippany, NJ 07054, NDC 67877-502-30.",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "11,424 bottles."
+      }
+    ],
+    "description": "Amlodipine and Olmesartan Medoxomil Tablets, 10mg/40mg, 30 Tablets, Rx only, Manufactured by: Alkem Laboratories Ltd., INDIA, Distributed by: Ascend Laboratories, LLC, Parsippany, NJ 07054, NDC 67877-502-30.",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Ascend Laboratories, LLC"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Out of specification due to dissolution.",
+    "code_info": "Lot # 25120696, Exp Date: December 31, 2026.",
+    "more_code_info": null,
+    "quantity": "11,424 bottles.",
+    "distribution": "Nationwide within the United States",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "135 Us Highway 202 206 Ste 15, Bedminster, NJ, 07921-2608, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

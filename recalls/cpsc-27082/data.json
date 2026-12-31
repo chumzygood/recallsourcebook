@@ -1,0 +1,96 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27082/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27082/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Allstar-Recalls-Sharper-Image-Tabletop-and-Infinity-Fire-Pits-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27082",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27082",
+    "slug": "cpsc-27082",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27082",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Allstar-Recalls-Sharper-Image-Tabletop-and-Infinity-Fire-Pits-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27082",
+    "event_id": "11060",
+    "title": "Allstar Recalls Sharper Image Tabletop and Infinity Fire Pits Due to Risk of Serious Injury from Burn and Fire Hazards",
+    "recall_date": "2026-11-12",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-12",
+    "report_date_label": "CPSC last publish date",
+    "company": "Allstar Marketing Group, LLC, of Winston-Salem, North Carolina",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Sharper Image Tabletop Fire Pits and Sharper Image Tabletop Infinity Fire Pits"
+    ],
+    "products": [
+      {
+        "name": "Sharper Image Tabletop Fire Pits and Sharper Image Tabletop Infinity Fire Pits",
+        "description": null,
+        "model": null,
+        "type": "Outdoor Patio Heaters or Firepits (Manufactured)",
+        "units": "About 265,000"
+      }
+    ],
+    "description": "This recall involves outdoor Sharper Image-Branded Tabletop Fire Pits and Sharper Image-Branded Tabletop Infinity Fire Pits. The units have a “77” logo on the front, a Lot Code sticker in the center of the base, a round black sticker marked “CHINA” with a 5-digit code, the letters KS-CY or KS-FC, and a date code in YYYY-MM-DD format. The Sharper Image-Branded Tabletop Fire Pits feature a small cylindrical concrete body with a removable snuffing lid and an open burn chamber at the top. The Sharper Image-Branded Tabletop Infinity Fire Pits feature a steel base and tempered‑glass side panels.",
+    "hazards": [
+      "Ignited flammable liquid can escape from the recalled fire pits or trigger flame jetting from the fuel containers, posing a risk of serious injury from burn and fire hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled fire pits immediately and contact Allstar for a full refund. Consumers will be asked to register at www.firepitrecall.expertinquiry.com, write “RECALLED – DO NOT USE” in permanent marker, and submit three photographs following the instructions on Allstar’s recall page. After registration is confirmed, consumers should dispose of any remaining fuel in accordance with local hazardous-waste requirements and discard the recalled fire pits safely."
+    ],
+    "injuries": [
+      "The firm has received four reports of ignited fuel escaping from the unit during use, resulting in four injuries including third and fourth degree burns to multiple body parts."
+    ],
+    "consumer_contact": "Allstar toll-free at 855-215-5032 from 9 a.m. to 5 p.m. ET Monday through Friday, email at allstarmarketing6861@sedgwick.com  or online at www.firepitrecall.expertinquiry.com or www.allstarmg.com and click on “Fire Pit Safety Recall” at the bottom of the page for more information.",
+    "retailers": [
+      "Sold At:\nAce Hardware, Burlington, Home Depot, Lowe’s, Kohl’s, Marshalls, Nordstrom, Rite Aid, Target, TJ Maxx, Walgreens, Walmart and other retailers nationwide, and online, including Amazon.com and Hsn.com from January 2023 through June 2026 for between $30 and $50."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Allstar Marketing Group, LLC, of Winston-Salem, North Carolina"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Allstar1.jpg",
+        "caption": "Sharper Image Tabletop Fire Pits"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Allstar2.jpg",
+        "caption": "Lot Code Sticker Location"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Allstar3.jpg",
+        "caption": "Sharper Image Tabletop Infinity Fire Pits"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Allstar4.jpg",
+        "caption": "Lot Code Sticker Location"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

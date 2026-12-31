@@ -1,0 +1,104 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27128/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27128/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27128",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27128",
+    "slug": "cpsc-27128",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27128",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27128",
+    "event_id": "11095",
+    "title": "The T-Shirt Guys Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
+    "recall_date": "2026-12-10",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-10",
+    "report_date_label": "CPSC last publish date",
+    "company": "The T-Shirt Guys, of Los Angeles, California",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "Rainbow Mystery Squishy Bun Toys"
+    ],
+    "products": [
+      {
+        "name": "Rainbow Mystery Squishy Bun Toys",
+        "description": null,
+        "model": null,
+        "type": "Toys",
+        "units": "About 4,752"
+      }
+    ],
+    "description": "This recall involves two different rainbow mystery squishy bun toy models. Both TC-613 and 02176-7 models were sold in multiple translucent colors, containing glitter and water beads, have a cartoon face and came in a tan plastic container shaped like a bamboo bun steamer. For model TC-613, “Glow in dark” is printed on the front of the removable package labeling. Model 02176-7 has a unicorn horn and ears.",
+    "hazards": [
+      "The mystery squishy bun toys violate the mandatory safety standard for toys because the water beads inside the buns expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child’s body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled toys immediately and contact The T-Shirt Guys for a full refund. Consumers will be asked to write in permanent marker “RECALLED” on the squishy buns and its tan plastic container and send a photo of the marked toys in the trash to tshirtsguys@gmail.com. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "The T-Shirt Guys by email at tshirtsguys@gmail.com",
+    "retailers": [
+      "Sold At:\nHappy Moments mall kiosks and The T-Shirt Guys in California from March 2026 through August 2026 for about $2."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "The T-Shirt Guys, of Los Angeles, California"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/TShirtGuys1.png?VersionId=5cIgEHGy_RVeuuZodGy2xldpRREfkA8X",
+        "caption": "Recalled Rainbow Mystery Squishy Buns packaging, Model TC-613"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/TShirtGuys2.png?VersionId=3VgjMQ9KdgfgKJDpHHHl2uLvz3UE6aKS",
+        "caption": "Recalled Rainbow Mystery Squishy Buns packaging full label, Model TC-613"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/TShirtGuys3.png?VersionId=1oVnp0PlbCxU2n9BxcUnmIaHf9xnpSY8",
+        "caption": "Recalled Rainbow Mystery Squishy Buns and tan plastic container, Model TC-613"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/TShirtGuys4.png?VersionId=xhb30iOwT.4o8FOQ7j8.qq6B_CXZh5ZM",
+        "caption": "Recalled Rainbow Mystery Squishy Buns packaging, Model 02176-7"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/TShirtGuys5.png?VersionId=Plg81uyYspDqUEYf63iihpM8PZ.J2U1n",
+        "caption": "Recalled Rainbow Mystery Squishy Buns and tan plastic container, Model 02176-7"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/TShirtGuys6.png?VersionId=E_8oiKRXlu3nNZA3hk2euviX1G6uCNDq",
+        "caption": "Recalled Rainbow Mystery Squishy Buns, Model 02176-7"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

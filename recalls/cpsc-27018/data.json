@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27018/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27018/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/ONTHEWEI-Recalls-Baby-Bath-Seats-Due-to-Risk-of-Serious-Injury-or-Death-to-Children-from-Drowning-Violate-Mandatory-Standard-for-Infant-Bath-Seats",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27018",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27018",
+    "slug": "cpsc-27018",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27018",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/ONTHEWEI-Recalls-Baby-Bath-Seats-Due-to-Risk-of-Serious-Injury-or-Death-to-Children-from-Drowning-Violate-Mandatory-Standard-for-Infant-Bath-Seats",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27018",
+    "event_id": "11014",
+    "title": "ONTHEWEI Recalls Baby Bath Seats Due to Risk of Serious Injury or Death to Children from Drowning; Violate Mandatory Standard for Infant Bath Seats",
+    "recall_date": "2026-10-08",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-08",
+    "report_date_label": "CPSC last publish date",
+    "company": "Hubei Youhong Trading Co., Ltd., dba ONTHEWEI, of China",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "ONTHEWEI Baby Bath Seats"
+    ],
+    "products": [
+      {
+        "name": "ONTHEWEI Baby Bath Seats",
+        "description": null,
+        "model": null,
+        "type": "Baby Bathtub Seats or Rings (Not Toys)",
+        "units": "About 2,140"
+      }
+    ],
+    "description": "This recall involves ONTHEWEI-branded baby bath seats. They are sold in gray, pink, blue and mist green and have detachable restraint arms and suction cups on the underside. \"Model No: MY002\" and \"Date of manufacturer: 2026/1/10\" are printed on a label on the back of the bath seat.",
+    "hazards": [
+      "The recalled bath seats violate the mandatory standard for infant bath seats because they are unstable and can tip over while in use, posing a risk of serious injury or death due to drowning."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled bath seats immediately and contact ONTHEWEI for a full refund. Consumers will be asked to destroy the bath seat by writing in permanent marker \"RECALLED\" on the front of the bath seat, disassembling it by removing the back rest and arm restraints and cutting the three suction cups on the seat's underside and send a photo of the destroyed bath seat showing the marked product to onthewei@outlook.com. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "ONTHEWEI by email at onthewei@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com in April 2026 for between $40 and $50."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "Hubei Youhong Trading Co., Ltd., dba ONTHEWEI, of China"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/ONTHEWEI1.png",
+        "caption": "Recalled ONTHEWEI Baby Bath Seats"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/ONTHEWEI2.jpg",
+        "caption": "\"Model No: MY002\" and \"Date of manufacturer: 2026/1/10\" are printed on a label on the back of the recalled ONTHEWEI bath seat"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

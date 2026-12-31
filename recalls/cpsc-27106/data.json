@@ -1,0 +1,91 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27106/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27106/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27106",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27106",
+    "slug": "cpsc-27106",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27106",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27106",
+    "event_id": "11076",
+    "title": "YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+    "recall_date": "2026-11-25",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-25",
+    "report_date_label": "CPSC last publish date",
+    "company": "Yihebaozhuangsheji(shenzhen)youxiangongsi (Shenzhen Yi He Packaging Design Co., Ltd.) dba YiHe-US, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Easymake Adult Portable Bed Rails"
+    ],
+    "products": [
+      {
+        "name": "Easymake Adult Portable Bed Rails",
+        "description": null,
+        "model": null,
+        "type": "Adult Bed Rails",
+        "units": "About 4,499"
+      }
+    ],
+    "description": "This recall involves Easymake-branded adult portable bed rails, Model HC030-3. The recalled bed rails have a white frame with gray foam rubber grips or black foam rubber grips. The bed rails measure about 31.31 inches wide and 39.37 inches high. “Brand: easymake” and “Model: HC030-3” are printed on the packaging and on a white label on the bottom rail of the product.",
+    "hazards": [
+      "The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled adult portable bed rails immediately and contact YiHe-US for a full refund. Consumers will be asked to cut the black safety strap in half, write “RECALLED” on the upper portion of the bed rail with a permanent marker and email a photo of the marked bed rail to FWproductrecall@163.com. Consumers should then dispose of the destroyed product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "YiHe-US by email at FWproductrecall@163.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from March 2026 through July 2026 for about $60.",
+      "Yihebaozhuangsheji(shenzhen)youxiangongsi (Shenzhen Yi He Packaging Design Co., Ltd.) dba YiHe-US, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/YiHe-US1.png?VersionId=7vMmbnrx3UaZxSkCRksOyGvhKV0QZbYc",
+        "caption": "Recalled Easymake Bed Rail"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/YiHe-US2.jpg?VersionId=yqPM7BPCc7p7Quz4B1g4Nfw6dP3U62RU",
+        "caption": "Recalled Easymake Bed Rail (top view)"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/YiHe-US3.jpg?VersionId=lQDKTgO9JqvfP.uH7bVAxMX8nh0imb_f",
+        "caption": "“Brand: easymake” and “Model: HC030-3” are printed on a label on the bottom rail of the product"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

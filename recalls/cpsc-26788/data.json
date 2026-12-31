@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26788/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26788/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2026/ZCK01-Recalls-Kesyup-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26788",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-26788",
+    "slug": "cpsc-26788",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26788",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2026/ZCK01-Recalls-Kesyup-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "26788",
+    "event_id": "10991",
+    "title": "ZCK01 Recalls Kesyup Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+    "recall_date": "2026-09-24",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-09-24",
+    "report_date_label": "CPSC last publish date",
+    "company": "S-Q Business (HK) Limited, dba ZCK01, of China",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "Kesyup-branded Mattresses"
+    ],
+    "products": [
+      {
+        "name": "Kesyup-branded Mattresses",
+        "description": null,
+        "model": null,
+        "type": "Mattresses, Not Otherwise Specified",
+        "units": "About 48,405"
+      }
+    ],
+    "description": "This recall involves Kesyup-branded Mattresses. They are 12 inches thick and were sold in twin, full, queen and king sizes. They have a white top and blue sides with blue trim. The mattresses were sold in compressed boxes. “Prototype ID: PU-US” is printed on a sewn-in white label on one side of the mattress.",
+    "hazards": [
+      "The recalled mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled mattresses immediately and contact ZCK01 for a full refund. Consumers will be asked to destroy the mattress by writing in permanent marker “Recalled,” their name and the date on mattress’ top surface, and to email a photo of the destroyed mattress to keysup123@163.com. Consumers should then dispose of the recalled product in accordance with local and/or state disposal procedures."
+    ],
+    "injuries": [
+      "None Reported."
+    ],
+    "consumer_contact": "ZCK01 by email at keysup123@163.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from December 2024 through April 2026 for between $100 and $200."
+    ],
+    "manufacturers": [
+      "S-Q Business (HK) Limited, dba ZCK01, of China"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Picture1_180.png",
+        "caption": "Recalled Kesyup Mattress"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Picture2_146.png",
+        "caption": "\"Prototype ID: \" is printed on a sewn-in white label on one side of the recalled Kesyup mattress"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

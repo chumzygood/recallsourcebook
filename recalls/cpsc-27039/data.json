@@ -1,0 +1,83 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27039/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27039/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/VQQQ-Gas-Patio-Heaters-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27039",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27039",
+    "slug": "cpsc-27039",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27039",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/VQQQ-Gas-Patio-Heaters-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27039",
+    "event_id": "11028",
+    "title": "VQQQ Gas Patio Heaters Recalled Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "recall_date": "2026-10-22",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-22",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shanxi Yuhe Sheng Maoyi Youxian Gongsi, dba VQQQ, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "VQQQ Natural Gas Patio Heaters"
+    ],
+    "products": [
+      {
+        "name": "VQQQ Natural Gas Patio Heaters",
+        "description": null,
+        "model": null,
+        "type": "Gas or Lp Heaters, Not Specified",
+        "units": "About 100"
+      }
+    ],
+    "description": "This recall involves VQQQ-branded natural gas patio heaters, models VQQQ-A1 and VQQQ-001. They have a bronze pole with a round base and a silver mushroom-shaped top with an adjustable height of 55 inches to 78 inches. A 24-foot-long gray gas hose is attached to the heater's base. The brand and model numbers are printed on the product's purchase receipt.",
+    "hazards": [
+      "Components on the recalled patio heaters can malfunction, causing gas to be released, posing a risk of serious injury or death from fire and burn hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled patio heaters immediately, shut the valve at the portable gas source, disconnect the gas hose and contact VQQQ for a full refund. Consumers will be asked to write in permanent marker \"Recalled\" on the heater's base and send a photo of the marked heater to vqqqrecall@163.com. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "VQQQ by email at vqqqrecall@163.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from July 2024 through August 2026 for about $346.",
+      "Shanxi Yuhe Sheng Maoyi Youxian Gongsi, dba VQQQ, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/RecalledVQQQNaturalGasPatioHeater.png",
+        "caption": "Recalled VQQQ Natural Gas Patio Heater"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0876-2026/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0876-2026/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99902",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0876-2026%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0876-2026",
+    "slug": "fda-drug-d-0876-2026",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0876-2026%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99902",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0876-2026",
+    "event_id": "99902",
+    "title": "Buprenorphine Hydrochloride, Injection 0.3 mg/mL, Rx Only, 5 x 1 mL Single Dose Vials, Manufactured for: Endo USA, Malvern, PA, NDC 42023-179-05",
+    "recall_date": "2026-10-07",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-10-07",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-09-08",
+    "classification_date": "2026-09-29",
+    "company": "Par Health USA, LLC",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "BUPRENORPHINE HYDROCHLORIDE"
+    ],
+    "generic_names": [
+      "BUPRENORPHINE HYDROCHLORIDE"
+    ],
+    "product_names": [
+      "Buprenorphine Hydrochloride, Injection 0.3 mg/mL, Rx Only, 5 x 1 mL Single Dose Vials, Manufactured for: Endo USA, Malvern, PA, NDC 42023-179-05"
+    ],
+    "products": [
+      {
+        "name": "Buprenorphine Hydrochloride, Injection 0.3 mg/mL, Rx Only, 5 x 1 mL Single Dose Vials, Manufactured for: Endo USA, Malvern, PA, NDC 42023-179-05",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "154210 bottles"
+      }
+    ],
+    "description": "Buprenorphine Hydrochloride, Injection 0.3 mg/mL, Rx Only, 5 x 1 mL Single Dose Vials, Manufactured for: Endo USA, Malvern, PA, NDC 42023-179-05",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Par Health USA, LLC"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Crystallization",
+    "code_info": "Lot#:83912, Exp Date 10/2026 Lot#:84234, Exp Date 11/2026 Lot#:84990, Exp Date 11/2026 Lot#:85003, Exp Date 12/2026 Lot#:86443, Exp Date 01/2027  Lot#:89909, Exp Date 05/2027",
+    "more_code_info": null,
+    "quantity": "154210 bottles",
+    "distribution": "U.S. Nationwide",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "870 Parkdale Rd, Rochester, MI, 48307-1740, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

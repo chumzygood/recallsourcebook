@@ -1,0 +1,91 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27088/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27088/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Boshengya-Recalls-Rugs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Carpets-and-Rugs",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27088",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27088",
+    "slug": "cpsc-27088",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27088",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Boshengya-Recalls-Rugs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Carpets-and-Rugs",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27088",
+    "event_id": "11063",
+    "title": "Boshengya Recalls Rugs Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Carpets and Rugs",
+    "recall_date": "2026-11-12",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-12",
+    "report_date_label": "CPSC last publish date",
+    "company": "Boshengya Dianzi Shangwu (Tianjin) Youxian Gongsi (Boshengya E-Commerce Tianjin Co., Ltd.), dba Boshengya, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Boshengya Shag Area Rugs"
+    ],
+    "products": [
+      {
+        "name": "Boshengya Shag Area Rugs",
+        "description": null,
+        "model": null,
+        "type": "Carpets/Rugs",
+        "units": "83"
+      }
+    ],
+    "description": "This recall involves Boshengya-branded rugs. The pink or orange shag area rugs measure about 5 or 6 feet wide and 8 feet long. ‘INCREDIBLY SOFT’ is printed on a label on the product packaging.",
+    "hazards": [
+      "The recalled rugs violate the mandatory standard for the flammability of carpets and rugs, posing a risk of serious injury or death from fire hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the rugs immediately and contact Boshengya for a full refund. Consumers will be asked to destroy the rug by cutting it in half and send a photo of the destroyed rug to boshengya666@outlook.com. Consumers will then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Boshengya by email at boshengya666@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from September 2026 through October 2026 for between $30 and $65.",
+      "Boshengya Dianzi Shangwu (Tianjin) Youxian Gongsi (Boshengya E-Commerce Tianjin Co., Ltd.), dba Boshengya, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Boshengya1.png",
+        "caption": "Recalled Boshengya Shag Area Rug - Pink"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Boshengya2.png",
+        "caption": "Recalled Boshengya Shag Area Rug - Orange"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Boshengya3.png",
+        "caption": "INCREDIBLY SOFT is printed on a label on the product packaging of the recalled Boshengya shag area rugs"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

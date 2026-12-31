@@ -1,0 +1,86 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27060/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27060/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27060",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27060",
+    "slug": "cpsc-27060",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27060",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27060",
+    "event_id": "11033",
+    "title": "Harkla Recalls Children’s Sensory Swings Due to Risk of Serious Injury from Fall Hazard",
+    "recall_date": "2026-10-29",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-29",
+    "report_date_label": "CPSC last publish date",
+    "company": "Base Products LLC, dba Harkla, of Boise, Idaho",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Harkla Sensory Swings"
+    ],
+    "products": [
+      {
+        "name": "Harkla Sensory Swings",
+        "description": null,
+        "model": null,
+        "type": "Swings",
+        "units": "About 25,541 (In addition, about 5,534 were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves Harkla’s children’s sensory swings. The compression swings have a blue fabric seat and come with a four-hole hook and ceiling mounting hardware for suspension, with a drop length of 18 to 24 inches. Only swings with a four-hole hook are included in this recall. SKU number LS-COMP-1BLU or LS-COMP-1BLU-SW is printed on the side of the product packaging.",
+    "hazards": [
+      "The recalled swings’ ceiling hook can separate from its plate, posing a risk of serious injury from a fall hazard."
+    ],
+    "remedies": [],
+    "injuries": [
+      "Harkla has received 29 reports of the swing’s ceiling hook separating, including 14 injuries that resulted in two concussions, a broken arm, bumps and bruises."
+    ],
+    "consumer_contact": "Harkla toll-free at 844-442-7552 from 9 a.m. to 5 p.m. PT Monday through Friday, by email at recall@harkla.co or online at https://harkla.co/pages/ceiling-hook-recall-2026 or https://harkla.co and click “Recall” at the top of the page.",
+    "retailers": [
+      "Sold At:\nSensory Tool House, Hammer & Jacks, Loaded Sensory and Renew (Faire), and online at Amazon.com and Harkla.co from March 2020 through December 2025 for between $100 and $130."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Base Products LLC, dba Harkla, of Boise, Idaho"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Harkla1.png",
+        "caption": "Recalled Harkla Children's Compression Sensory Swing"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Harkla2.png",
+        "caption": "Four-hole ceiling hook mounting plate that came with the recalled Harkla sensory swing"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

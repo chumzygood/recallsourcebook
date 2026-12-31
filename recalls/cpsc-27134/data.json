@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27134/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27134/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27134",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27134",
+    "slug": "cpsc-27134",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27134",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27134",
+    "event_id": "11097",
+    "title": "Magnicore Laboratories Recalls Magnecron Fidget Magnetic Jewelry Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Magnets",
+    "recall_date": "2026-12-10",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-10",
+    "report_date_label": "CPSC last publish date",
+    "company": "Magnicore Laboratories LLC, of Madison, Wisconsin",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "Magnecron MAGLEV Fidget Magnetic Bracelets and Necklaces"
+    ],
+    "products": [
+      {
+        "name": "Magnecron MAGLEV Fidget Magnetic Bracelets and Necklaces",
+        "description": null,
+        "model": null,
+        "type": "Jewelry",
+        "units": "About 200 (In addition, about three were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves the Magnecron MAGLEV fidget bracelets and necklaces, original and gold-plated editions. The modular jewelry consists of a nylon cord with strung magnets and a clasp. The bracelets were sold in custom lengths. The necklace measures about 30 inches long.",
+    "hazards": [
+      "The recalled jewelry violates the mandatory standard for magnets because the high-powered magnets can break apart or loosen and detach, posing an ingestion hazard. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death."
+    ],
+    "remedies": [
+      "Consumers should stop using the jewelry immediately and contact Magnicore Laboratories for a full refund. Consumers will receive a pre-paid shipping label to return the recalled product."
+    ],
+    "injuries": [
+      "Magnicore Laboratories has received three reports of the jewelry’s magnets separating. No injuries have been reported."
+    ],
+    "consumer_contact": "Magnicore Laboratories by email at magnicorelaboratoriesllc@gmail.com",
+    "retailers": [
+      "Sold Online At:\nKickstarter.com from May 2025 through December 2025 for between $27 and $149."
+    ],
+    "manufacturers": [
+      "Magnicore Laboratories LLC, of Madison, Wisconsin"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "United States"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Magnicore1.jpg?VersionId=yVoaz4kbeNgAmdebYDVccIvcvBGM2w_U",
+        "caption": "Recalled Magnecron MAGLEV Fidget Bracelet - original"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Magnicore2.jpg?VersionId=4O0PMyT3I739iRRRFE2GNNc2rv_jHG5t",
+        "caption": "Recalled Magnecron MAGLEV Fidget Bracelet - gold-plated"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Magnicore3.jpg?VersionId=qkWbmyiH7SBM6hupWSoss2fCdbXJyqgL",
+        "caption": "Recalled Magnecron MAGLEV Fidget Necklace"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

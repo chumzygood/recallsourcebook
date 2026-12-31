@@ -1,0 +1,116 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27090/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27090/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27090",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27090",
+    "slug": "cpsc-27090",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27090",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27090",
+    "event_id": "11066",
+    "title": "Hultafors Group North America Recalls Lighted Portfolios, Angle Locators, Calipers and Calculators Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+    "recall_date": "2026-11-19",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-19",
+    "report_date_label": "CPSC last publish date",
+    "company": "Hultafors Group North America, Inc., of Mequon, Wisconsin",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "Custom Leather Craft (CLC) Lighted Portfolio, Johnson Level & Tool (Johnson Level) Digital Angle Locator, Digital Caliper and Building Calculator"
+    ],
+    "products": [
+      {
+        "name": "Custom Leather Craft (CLC) Lighted Portfolio, Johnson Level & Tool (Johnson Level) Digital Angle Locator, Digital Caliper and Building Calculator",
+        "description": null,
+        "model": null,
+        "type": "Tools Miscellaneous",
+        "units": "About 229,430"
+      }
+    ],
+    "description": "This recall involves CLC Lighted Portfolio & Johnson Level Digital Angle Locator, Digital Caliper and Building Calculator, with the model numbers located on the unit and the package labeling. The following models, UPC Codes and retail prices are included in this recall.",
+    "hazards": [
+      "The various trade tools violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled trade tools immediately, place them in an area inaccessible to children and contact Hultafors Group North America. To obtain a refund, consumers will be asked to upload a photograph of the product at  www.HG2026.expertinquiry.com and certify that the product has been disposed of and will no longer be used. Upon verification, consumers will receive the retail price, as shown in table below in the form of a virtual Visa gift card. The virtual Visa gift card may be redeemed at any establishment that accepts Visa.\n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Hultafors Group North America toll-free at 877-722-7026 from 9 a.m. to 5 p.m. ET Monday through Friday, email at HultaforsGroup7307@sedgwick.com or online at www.HG2026.expertinquiry.com.",
+    "retailers": [
+      "Sold At:\nThe Johnson Level Digital Angle Locator, Digital Caliper and Building Calculator were sold at Lowe’s Home Improvement, Menards, W.W. Grainger, True Value Hardware and other hardware stores nationwide and online at Amazon.com from February 2023 through November 2026 between $64 and $400. The CLC Lighted Portfolio and Johnson Level 7” Digital Angle Locator and Ruler were sold at Lowe’s Home Improvement, Menards, W.W. Grainger, True Value Hardware and other hardware stores nationwide and online at Amazon.com from March 2024 through November 2026 between $45 and $55."
+    ],
+    "manufacturers": [
+      "Hultafors Group North America, Inc., of Mequon, Wisconsin"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors1.png",
+        "caption": "Recalled CLC Lighted Portfolio, Model L217"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors2.png",
+        "caption": "Recalled Johnson Level 12\" Digital Angle Locator, Model 1750-1200"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors3.png",
+        "caption": "Recalled Johnson Level Professional Magnetic Digital Angle Locator 2 Button, Model 1886-0100"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors4.png",
+        "caption": "Recalled Johnson Level Professional Magnetic Digital Angle Locator 3 Button, Model 1886-0200"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors5.png",
+        "caption": "Recalled Johnson Level 7\" Angle Locator and Ruler, Model 1888-0700"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors6.png",
+        "caption": "Recalled Johnson Level 11\" Angle Locator and Ruler, Model 1888-1100"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors7.png",
+        "caption": "Recalled Johnson Level Digital Caliper, Model 1889-0600"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors8.png",
+        "caption": "Recalled Johnson Level 21\" Digital Magnetic Level & Angle Locator with Dot Laser, Model 40-6065"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Hultafors9.png",
+        "caption": "Recalled Johnson Level Building Calculator, Model CALC-1500"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

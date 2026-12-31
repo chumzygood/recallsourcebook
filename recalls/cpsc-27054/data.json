@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27054/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27054/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27054",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27054",
+    "slug": "cpsc-27054",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27054",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27054",
+    "event_id": "11038",
+    "title": "DREO Recalls DR-HSH015 Space Heaters Due to Fire and Burn Hazards",
+    "recall_date": "2026-10-29",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-29",
+    "report_date_label": "CPSC last publish date",
+    "company": "Hesung Innovation Corp, dba DREO, of Clifton, New Jerse",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "DREO Space Heaters, model DR-HSH015"
+    ],
+    "products": [
+      {
+        "name": "DREO Space Heaters, model DR-HSH015",
+        "description": null,
+        "model": null,
+        "type": "Electric Space Heaters,not Otherwise Specified",
+        "units": "About 338,800 (In addition, about 36,300 were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves DREO space heaters, model number DR-HSH015. The ceramic, electric heaters are black and measure about 11.5 inches wide and 13 inches tall and include a remote control. Only units manufactured from April 2025 through January 2026 are included in this recall. The manufacture date, in YYYY/MM format, and the model number are printed on a label on the heater’s underside and “DREO” on the front of the unit.",
+    "hazards": [
+      "The recalled space heaters can overheat and ignite, posing fire and burn hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled space heaters immediately and contact DREO for a free replacement space heater. Consumers will be asked to unplug the space heater, destroy it by cutting the electrical cord and follow instructions to send a photo of the destroyed heater."
+    ],
+    "injuries": [
+      "DREO has received 17 reports of space heaters igniting, three resulting in property damage and one in a burn injury to the hand."
+    ],
+    "consumer_contact": "DREO toll-free at 833-820-0887 from 8:30 a.m. to 6 p.m. ET Monday through Friday, by email at spaceheater@realtimeresults.net, or online at www.dreo.com and click on “PRODUCT RECALLS” on the top of the page, or www.recallrtr.com/spaceheater for more information.",
+    "retailers": [
+      "Sold At:\nCostco stores nationwide and online at Dreo.com, BestBuy.com, Kohls.com, Lowes.com, QVC.com, HomeDepot.com, B2BRenew.com and Costco.com from September 2025 through October 2026 for between $70 and $110."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Hesung Innovation Corp, dba DREO, of Clifton, New Jerse"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "Vietnam"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/DREO1.png",
+        "caption": "Recalled DREO Space Heater - model DR-HSH015"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/DREO2.jpg",
+        "caption": "The manufacture date, in YYYY/MM format, and model \"DR-HSH015\" are printed on a label on the underside of the recalled DREO space heaters"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

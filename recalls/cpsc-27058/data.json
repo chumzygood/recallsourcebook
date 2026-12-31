@@ -1,0 +1,91 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27058/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27058/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/RootStim-Recalls-Minoxidil-Hair-Regrowth-Treatment-Bottles-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-Violate-Mandatory-Standard-for-Child-Resistant-Packaging",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27058",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27058",
+    "slug": "cpsc-27058",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27058",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/RootStim-Recalls-Minoxidil-Hair-Regrowth-Treatment-Bottles-Due-to-Risk-of-Serious-Injury-or-Death-from-Child-Poisoning-Violate-Mandatory-Standard-for-Child-Resistant-Packaging",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27058",
+    "event_id": "11035",
+    "title": "RootStim Recalls Minoxidil Hair Regrowth Treatment Bottles Due to Risk of Serious Injury or Death from Child Poisoning; Violate Mandatory Standard for Child-Resistant Packaging",
+    "recall_date": "2026-10-29",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-29",
+    "report_date_label": "CPSC last publish date",
+    "company": "RootStim LLC, of New York, New York",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "RootStim 5% Minoxidil Foam Hair Regrowth Treatment with Rosemary and Biotin, RootStim Minoxidil Hair Regrowth Treatment 5% Minoxidil Rosemary & Biotin and RootStim Minoxidil Hair Regrowth Treatment 5% Minoxidil with Rosemary"
+    ],
+    "products": [
+      {
+        "name": "RootStim 5% Minoxidil Foam Hair Regrowth Treatment with Rosemary and Biotin, RootStim Minoxidil Hair Regrowth Treatment 5% Minoxidil Rosemary & Biotin and RootStim Minoxidil Hair Regrowth Treatment 5% Minoxidil with Rosemary",
+        "description": null,
+        "model": null,
+        "type": "Containers,plastic,incl.bottles,bowls, Etc.",
+        "units": "About 11,000"
+      }
+    ],
+    "description": "This recall involves three RootStim Minoxidil Hair Regrowth Treatment bottles: \n\nRootStim 5% Minoxidil Foam Hair Regrowth Treatment with Rosemary and Biotin, 6 fl. oz. The Foam comes in a blue and white package, with an orange accent band or orange lettering. The package contains three 2 fl. oz. pump-foam bottles. UPC code 810169130594 is printed on a label on the bottom of the box. \n\n\nRootStim Minoxidil Hair Regrowth Treatment 5% Minoxidil Rosemary & Biotin, 2 fl. oz. The spray comes in a magenta box with a 2 fl. oz spray-pump bottle. UPC code 810169301005 is on a label on the bottom of box. \n\nRootStim Minoxidil Hair Regrowth Treatment 5% Minoxidil with Rosemary, 4 fl. oz. The serum comes in a blue and white package with an orange accent band containing two 2 fl. oz. amber glass bottles with black spray-pump caps. UPC code 810169301012 is on a label on the bottom of the box.",
+    "hazards": [
+      "The recalled hair regrowth products contain minoxidil, which must be in child-resistant packaging, as required by the Poison Prevention Packaging Act. The bottle is not child-resistant, posing a risk of serious injury or death from poisoning if the contents are ingested by young children."
+    ],
+    "remedies": [
+      "Consumers should secure the recalled products out of sight and reach of children immediately and contact RootStim for instructions on receiving a replacement product. Consumers will be asked to write “RECALLED” on the bottle, discard the bottle and send a photo of the discarded bottle to finergraceing@gmail.com."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "RootStim at 202-743-1714 from 9 a.m. to 5 p.m. ET Monday through Friday, email at finergraceing@gmail.com or online at https://rootstim.com and click “Recall” at the top of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from August 2025 through February 2026 for between $20 and $40.",
+      "RootStim LLC, of New York, New York"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/RootStim1.png",
+        "caption": "Recalled RootStim 5% Minoxidil Foam Hair Regrowth Treatment with Rosemary and Biotin"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/RootStim2.png",
+        "caption": "Recalled RootStim Minoxidil Hair Regrowth Treatment 5% Minoxidil Rosemary & Biotin"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/RootStim3.png",
+        "caption": "Recalled RootStim Minoxidil Hair Regrowth Treatment 5% Minoxidil with Rosemary"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0042-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0042-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100100",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0042-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0042-2027",
+    "slug": "fda-drug-d-0042-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0042-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100100",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0042-2027",
+    "event_id": "100100",
+    "title": "Metoclopramide Tablets, USP, 5 mg, 100 Tablets (10 x 10), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 60687-620-01; NDC Unit Dose: 60687-620-11",
+    "recall_date": "2026-10-21",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-10-21",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-10-06",
+    "classification_date": "2026-10-14",
+    "company": "American Health Packaging",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "METOCLOPRAMIDE"
+    ],
+    "generic_names": [
+      "METOCLOPRAMIDE"
+    ],
+    "product_names": [
+      "Metoclopramide Tablets, USP, 5 mg, 100 Tablets (10 x 10), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 60687-620-01; NDC Unit Dose: 60687-620-11"
+    ],
+    "products": [
+      {
+        "name": "Metoclopramide Tablets, USP, 5 mg, 100 Tablets (10 x 10), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 60687-620-01; NDC Unit Dose: 60687-620-11",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "5,363 cartons"
+      }
+    ],
+    "description": "Metoclopramide Tablets, USP, 5 mg, 100 Tablets (10 x 10), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 60687-620-01; NDC Unit Dose: 60687-620-11",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "American Health Packaging"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Presence of Foreign Tablets/Capsules",
+    "code_info": "Lot 1028135, 1029555; Exp. Date 07/31/2027",
+    "more_code_info": null,
+    "quantity": "5,363 cartons",
+    "distribution": "US Nationwide",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "2550 John Glenn Ave Ste A, Columbus, OH, 43217-1188, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

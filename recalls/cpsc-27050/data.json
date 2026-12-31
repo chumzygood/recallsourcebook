@@ -1,0 +1,83 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27050/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27050/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Whatever-Works-Recalls-Microwave-Grills-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27050",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27050",
+    "slug": "cpsc-27050",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27050",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Whatever-Works-Recalls-Microwave-Grills-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27050",
+    "event_id": "11043",
+    "title": "Whatever Works Recalls Microwave Grills Due to Risk of Serious Injury or Death from Fire Hazard",
+    "recall_date": "2026-10-29",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-29",
+    "report_date_label": "CPSC last publish date",
+    "company": "Potpourri Group, Inc., dba Whatever Works, of Billerica, Massachusetts",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Whatever Works Microwave Grillers"
+    ],
+    "products": [
+      {
+        "name": "Whatever Works Microwave Grillers",
+        "description": null,
+        "model": null,
+        "type": "Grills, Not Specified",
+        "units": "About 8,709"
+      }
+    ],
+    "description": "This recall involves Whatever Works microwave grillers. The rectangular grills have a white plastic exterior with black locking clips on the side, hinge tabs at the rear, and two non-stick black metal plates. Model K4001 can be found on the product’s purchase receipt.",
+    "hazards": [
+      "The recalled grills can overheat and ignite, posing a risk of serious injury or death from fire hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled grills immediately and contact Whatever Works for a full refund. Consumers will be asked to write in permanent marker “Recalled” on the grill and send a photo of the marked grill to recall@whateverworks.com. Consumers will be provided with a prepaid label to return the recalled product."
+    ],
+    "injuries": [
+      "The firm has received three reports of grills igniting, all resulting in fires. No injuries have been reported."
+    ],
+    "consumer_contact": "Whatever Works toll-free at 877-756-5053 from 8 a.m. to 5 p.m. ET Monday through Friday, email at help@whateverworks.com, or online at Whateverworks.com/recall or Whateverworks.com/ and click on “Customer Service/Product Recall” for more information.",
+    "retailers": [
+      "Sold Online At:\nWhateverworks.com from January 2025 through June 2026 for about $22.",
+      "Potpourri Group, Inc., dba Whatever Works, of Billerica, Massachusetts"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "Taiwan"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/WhateverWorks1.gif",
+        "caption": "Recalled Whatever Works Microwave Grill"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27086/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27086/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Huffy-Recalls-Buzz-Bicycles-Cerana-T2-E-Trikes-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27086",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27086",
+    "slug": "cpsc-27086",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27086",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Huffy-Recalls-Buzz-Bicycles-Cerana-T2-E-Trikes-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27086",
+    "event_id": "11058",
+    "title": "Huffy Recalls Buzz Bicycles Cerana T2 E-Trikes Due to Risk of Serious Injury from Fall Hazard",
+    "recall_date": "2026-11-12",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-12",
+    "report_date_label": "CPSC last publish date",
+    "company": "Huffy Corporation, of Miamisburg, Ohio",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Buzz Bicycles Cerana T2 E-Trike"
+    ],
+    "products": [
+      {
+        "name": "Buzz Bicycles Cerana T2 E-Trike",
+        "description": null,
+        "model": null,
+        "type": "Bicycles & Accessories",
+        "units": "About 286"
+      }
+    ],
+    "description": "This recall involves Buzz Bicycles Cerana T2 E-Trike, model E4004. The tricycle is a pedal assist tricycle. The tricycle is gray with \"BUZZ\" logos on the left and right side. The tricycle has a 500-Watt motor and a 48-Volt battery. The tricycle has three 24-inch wheels. The model number is printed on a label near the pedals on the bottom side of the frame’s downtube.",
+    "hazards": [
+      "The recalled tricycles’ rear wheels can become loose or separate from the rear frame, posing a risk of serious injury from a fall hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled tricycles immediately and contact Huffy for free replacement rear axle assemblies. The rear wheel axle assemblies will be sent directly to consumers or to a third-party who will repair the tricycle. Huffy Corporation will reimburse consumers up to $100 for charges incurred by the third-party repair."
+    ],
+    "injuries": [
+      "The firm has received 12 reports of the rear wheel becoming loose or separating, resulting in three injuries of shoulder and wrists sprains, leg bruising and abrasions."
+    ],
+    "consumer_contact": "Huffy Corporation toll-free at 855-430-6240 from 8 a.m. to 5 p.m. ET Monday through Friday, email at service@huffy.com or online at https://www.buzzbicycles.com/recalls or at www.buzzbicycles.com and click on “Recalls” at the top of the page for more information.",
+    "retailers": [
+      "Sold At:\nIndependent bike shops nationwide and online atwww.buzzbicycles.com from November 2024 through July 2026 for between $1,400 and $2,500."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Huffy Corporation, of Miamisburg, Ohio"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Huffy1.jpg",
+        "caption": "Recalled Buzz Bicycle Cerana T2 E-Trike, model E4004"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

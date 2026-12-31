@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0158-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0158-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100159",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0158-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0158-2027",
+    "slug": "fda-drug-d-0158-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0158-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100159",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0158-2027",
+    "event_id": "100159",
+    "title": "Artificial Tears Lubricant Eye Drops, Visine, Pkg Size: 15, Mfg: Geri-Care: Brooklyn, NY.  NDC: 68788-7266-0",
+    "recall_date": "2026-11-11",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-11-11",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-10-16",
+    "classification_date": "2026-10-30",
+    "company": "Preferred Pharmaceuticals, Inc.",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "ARTIFICIAL TEARS"
+    ],
+    "generic_names": [
+      "GLYCERIN"
+    ],
+    "product_names": [
+      "Artificial Tears Lubricant Eye Drops, Visine, Pkg Size: 15, Mfg: Geri-Care: Brooklyn, NY.  NDC: 68788-7266-0"
+    ],
+    "products": [
+      {
+        "name": "Artificial Tears Lubricant Eye Drops, Visine, Pkg Size: 15, Mfg: Geri-Care: Brooklyn, NY.  NDC: 68788-7266-0",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "480 bottles"
+      }
+    ],
+    "description": "Artificial Tears Lubricant Eye Drops, Visine, Pkg Size: 15, Mfg: Geri-Care: Brooklyn, NY.  NDC: 68788-7266-0",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Preferred Pharmaceuticals Inc."
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Lack of Assurance of Sterility",
+    "code_info": "Lot C2825L,Exp 2/28/2027 Lot G1825U,Exp 5/28/2027                                                                  Lot D0826A,Exp 11/30/2027                           Lot D1326B,Exp 11/30/2027",
+    "more_code_info": null,
+    "quantity": "480 bottles",
+    "distribution": "U.S. Nationwide",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "1250 N Lakeview Ave Ste O, Anaheim, CA, 92807-1801, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

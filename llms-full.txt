@@ -19,6 +19,17 @@ FDA recalls by recalling firm's state: https://chumzygood.github.io/recallsource
 Hazard RSS feeds: https://chumzygood.github.io/recallsourcebook/feeds/hazard/listeria.xml, https://chumzygood.github.io/recallsourcebook/feeds/hazard/salmonella.xml, https://chumzygood.github.io/recallsourcebook/feeds/hazard/undeclared-allergens.xml
 [rsb-dec30-noon:end]
 
+[rsb-dec31-noon:start]
+Per-recall JSON: https://chumzygood.github.io/recallsourcebook/recalls/<slug>/data.json — available for each of the 627 recalls. Use the slug from the recall page URL, which is lowercase. Example: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27154/data.json. Each recall page links to its JSON with rel="alternate" type="application/json". The recall object contains the stored fields from data/recalls.json except search_text; top-level fields identify the official notice and source dataset.
+Additional hazard and recall-reason pages:
+E. coli recalls: https://chumzygood.github.io/recallsourcebook/hazards/e-coli/ (21 recalls). The FDA recall reason or CPSC hazard text mentions E. coli, E coli, or Escherichia coli.
+Lead recalls: https://chumzygood.github.io/recallsourcebook/hazards/lead/ (6 recalls). The FDA recall reason or CPSC hazard text contains the whole word "lead". Words such as "leading" are not included.
+Choking hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/choking/ (13 recalls). The FDA recall reason or CPSC hazard text mentions choking, choke, chokes, or choked. Recalls that mention only small parts without choking are not included.
+Fire and burn hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/fire-and-burn/ (53 recalls). The FDA recall reason or CPSC hazard text mentions fire, fires, burn, burns, burned, burning, or burnt. The product phrase "fat burner" is not treated as a burn hazard.
+Drug CGMP and sterility recalls: https://chumzygood.github.io/recallsourcebook/hazards/drug-cgmp-sterility/ (127 recalls). The recall is an FDA drug recall, and its recall reason mentions CGMP, CGMPs, good manufacturing practice(s), sterile, sterility, or the source misspelling "steriliry".
+Official source link check (2026-12-31): https://chumzygood.github.io/recallsourcebook/data/source-link-check.json
+[rsb-dec31-noon:end]
+
 This file lists FDA Class I recalls and CPSC consumer product recalls in the current directory.
 FDA Class I means FDA classified the recall as a situation in which there is a reasonable probability that the use of or exposure to a violative product will cause serious adverse health consequences or death.
 Source: https://www.fda.gov/safety/industry-guidance-recalls/recalls-background-and-definitions

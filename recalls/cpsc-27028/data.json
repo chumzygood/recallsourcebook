@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27028/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27028/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Primark-Recalls-101-Dalmatians-Faux-Leather-Childrens-Coin-Purses-Due-to-Phthalate-Levels-and-Risk-of-Ingestion",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27028",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27028",
+    "slug": "cpsc-27028",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27028",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Primark-Recalls-101-Dalmatians-Faux-Leather-Childrens-Coin-Purses-Due-to-Phthalate-Levels-and-Risk-of-Ingestion",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27028",
+    "event_id": "11027",
+    "title": "Primark Recalls 101 Dalmatians Faux Leather Children’s Coin Purses Due to Phthalate Levels and Risk of Ingestion",
+    "recall_date": "2026-10-15",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-15",
+    "report_date_label": "CPSC last publish date",
+    "company": "Primark US Corp., of Boston, Massachusetts",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "101 Dalmatians Faux Leather Coin Purses"
+    ],
+    "products": [
+      {
+        "name": "101 Dalmatians Faux Leather Coin Purses",
+        "description": null,
+        "model": null,
+        "type": "Purses",
+        "units": "About 2,100"
+      }
+    ],
+    "description": "This recall involves the Primark 101 Dalmatians Faux Leather Coin Purse, Model No. 2595301. The coin purse is black and has a picture of a dalmatian and \"101 Dalmatians\" printed on the front. The model number is located on the product tag attached to the zip puller.",
+    "hazards": [
+      "The coin purses contain higher phthalate concentration levels. Phthalates can be harmful if young children are exposed to sufficient amounts, including through ingestion, and certain phthalates have been associated with adverse health effects, particularly effects on development and the hormone system."
+    ],
+    "remedies": [
+      "Consumers should stop using the coin purses immediately, keep them away from children and return them to a Primark store for a full refund in the original form of payment."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Primark at 617-946-3236 from 8 a.m. to 5 p.m. ET Monday through Friday, or online at www.primark.com/recall or at www.primark.com and click on \"Recalls\" at the bottom of the page for more information.",
+    "retailers": [
+      "Sold At:\nPrimark stores located in the Northeast and in Florida, Maryland and Illinois from March 2026 through June 2026 for about $9."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Primark US Corp., of Boston, Massachusetts"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Primark1.gif",
+        "caption": "Recalled 101 Dalmatians Faux Leather Coin Purse (Model No. 2595301)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Primark2.gif",
+        "caption": "Model Number location on product tag attached to zip puller"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

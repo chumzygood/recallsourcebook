@@ -1,0 +1,91 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27094/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27094/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Qpancy-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27094",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27094",
+    "slug": "cpsc-27094",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27094",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Qpancy-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27094",
+    "event_id": "11065",
+    "title": "Qpancy Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear",
+    "recall_date": "2026-11-19",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-19",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shanghai Shengkailong Trading Co., Ltd., dba Qpancy, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Qpancy Children’s Pajama Sets"
+    ],
+    "products": [
+      {
+        "name": "Qpancy Children’s Pajama Sets",
+        "description": null,
+        "model": null,
+        "type": "Nightwear",
+        "units": "About 1,309"
+      }
+    ],
+    "description": "This recall involves Qpancy-branded matching pajama sets. They include children’s pajamas that consist of a long-sleeve, button-front top with a front pocket and shorts, and matching pajamas for dolls. The sets were sold in multicolored cat, pink bow, pink and white striped bow, and pink and white stripes, and in sizes 120 (4–5T) through 150 (10–11Y). The brand is printed on a neck label and the size on a sewn-in side-seam label.",
+    "hazards": [
+      "The recalled children’s pajama sets violate the mandatory safety standards for children’s sleepwear posing a risk of serious burn injuries."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled pajama sets immediately and contact Qpancy for a full refund. Consumers will be asked to cut the pajama in half and send a photo of the destroyed pajamas to qpancyrecall@outlook.com. Consumers should then dispose of the destroyed product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Qpancy by email at qpancyrecall@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from March 2026 through August 2026 for about $20.",
+      "Shanghai Shengkailong Trading Co., Ltd., dba Qpancy, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Qpancy1.png",
+        "caption": "Recalled Qpancy Children's Pajama Sets – Multicolored Cat and Pink Bows"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Qpancy2.png",
+        "caption": "Recalled Qpancy Children's Pajama Sets – Pink Stripes with Bows and Pink and White Stripes"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Qpancy3.png",
+        "caption": "The size on a sewn-in side-seam label of the recalled Qpancy children's pajama sets"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

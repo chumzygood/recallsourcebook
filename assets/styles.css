@@ -493,3 +493,18 @@ th, td {
   .recall-neighbor.next { text-align: left; }
 }
 /* rsb-dec30-noon:end */
+
+/* rsb-dec31-noon:start */
+.recently-viewed { margin: 1.5rem 0; }
+.recently-viewed[hidden], [data-share-recall][hidden], .share-fallback[hidden] { display: none !important; }
+.recently-viewed h2 { margin-top: 0; }
+.recently-viewed ul { padding-left: 1.25rem; margin: 0.75rem 0 1rem; overflow-wrap: anywhere; }
+.recently-viewed li { margin: 0.6rem 0; }
+.recent-meta { display: block; font-size: 0.9rem; }
+.share-fallback { display: flex; flex-wrap: wrap; gap: 0.4rem; width: 100%; align-items: center; }
+.share-fallback input { flex: 1 1 16rem; min-width: 0; }
+.additional-hazards { margin: 1.25rem 0; }
+@media print {
+  .recently-viewed, .recall-json, .report-data-problem, .share-fallback { display: none !important; }
+}
+/* rsb-dec31-noon:end */

@@ -1,0 +1,91 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27042/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27042/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/BAMAMON-Recalls-LED-Projecting-Finger-Light-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27042",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27042",
+    "slug": "cpsc-27042",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27042",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/BAMAMON-Recalls-LED-Projecting-Finger-Light-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27042",
+    "event_id": "11031",
+    "title": "BAMAMON Recalls LED Projecting Finger Light Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+    "recall_date": "2026-10-22",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-22",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shenzhen Maiduoduo Trading Technology Co., Ltd., dba Bamamon, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Bamamon LED Projecting Finger Light Toys"
+    ],
+    "products": [
+      {
+        "name": "Bamamon LED Projecting Finger Light Toys",
+        "description": null,
+        "model": null,
+        "type": "Toys",
+        "units": "About 6,533"
+      }
+    ],
+    "description": "This recall involves Bamamon LED Projecting Finger Light toys which contain three button cells batteries. The finger lights come in 32 pieces in a box in red, orange, blue, black, purple, clear, green and yellow. The finger lights project eight space themed patterns such as astronauts, rockets, UFO, galaxy and solar systems printed on labels located on the front of the package.",
+    "hazards": [
+      "None reported."
+    ],
+    "remedies": [
+      "Consumers should stop using the toys immediately and contact Bamamon. Consumers will be asked to email a photograph showing the product being properly disposed of in the trash to bamamonproductrecall@outlook.com."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Bamamon by email at bamamonproductrecall@outlook.com.",
+    "retailers": [
+      "Sold At:\nAmazon.com from March 2025 through August 2026 for about $13 to $14.",
+      "Shenzhen Maiduoduo Trading Technology Co., Ltd., dba Bamamon, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/BAMAMON1.png",
+        "caption": "Recalled Bamamon LED Projecting Finger Lights Package"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/BAMAMON2.jpg",
+        "caption": "Recalled Bamamon LED Projecting Finger Lights"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/BAMAMON3.jpg",
+        "caption": "Recalled Bamamon LED Projecting Finger Lights"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

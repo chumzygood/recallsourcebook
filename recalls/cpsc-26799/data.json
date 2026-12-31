@@ -1,0 +1,96 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26799/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26799/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2026/ABC-Trading-Recalls-Light-Up-Childrens-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26799",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-26799",
+    "slug": "cpsc-26799",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26799",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2026/ABC-Trading-Recalls-Light-Up-Childrens-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "26799",
+    "event_id": "10999",
+    "title": "ABC Trading Recalls Light-Up Children’s Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+    "recall_date": "2026-09-24",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-09-24",
+    "report_date_label": "CPSC last publish date",
+    "company": "ABC Trading Inc., of Vernon, California",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Light-Up Glasses, Crown Headbands, Sparkle Headbands and Ties"
+    ],
+    "products": [
+      {
+        "name": "Light-Up Glasses, Crown Headbands, Sparkle Headbands and Ties",
+        "description": null,
+        "model": null,
+        "type": "Other Toys",
+        "units": "About 43,674 units"
+      }
+    ],
+    "description": "These recalled products are packaged in a large clear plastic bag. A white label on the clear plastic bag has, in black font, one of the following identifiers: 6502 (for the light-up tie), HD-10 (for the light-up headbands) or L-508 (for the light-up glasses). Each of the items are packaged in individual clear plastic in the larger bag. A white label on the individual clear plastic bag has black lettering that reads: “MADE IN CHINA, Importer: ABC TRADING, INC.”",
+    "hazards": [
+      "The recalled children’s toys violate the mandatory standard for toys because they contain button cell batteries and the compartments that hold the batteries can be easily accessed by children, posing a deadly ingestion hazard to children. When button cell and coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled light-up toys immediately and contact ABC Trading for a refund. Consumers will be asked to email recallabc@gmail.com a photograph showing the product being disposed of in the trash. \n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "ABC Trading toll-free at 323-581-3688 from 9:30 a.m. to 6 p.m. PT Monday through Friday, email at recallabc@gmail.com or online at https://www.abctradinginc.com/recall-2 or www.abctradinginc.com and click “Recall Information” at the top of the page for more information.",
+    "retailers": [
+      "Sold At:\nABC Trading stores in Los Angeles, California and other specialty stores nationwide and online at abctradinginc.com from September 2016 through May 2026 for about $1."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "ABC Trading Inc., of Vernon, California"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/ABC1.png",
+        "caption": "Recalled ABC Trading Light-Up Crown Headbands"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/ABC2.png",
+        "caption": "Recalled ABC Trading Light-Up Sparkle Headbands"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/ABC3.png",
+        "caption": "Recalled ABC Trading Light-Up Glasses"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/ABC4.png",
+        "caption": "Recalled ABC Trading Light-Up Ties"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

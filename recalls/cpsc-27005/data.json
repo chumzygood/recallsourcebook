@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27005/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27005/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/YunHeng-Recalls-LandTale-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27005",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27005",
+    "slug": "cpsc-27005",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27005",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/YunHeng-Recalls-LandTale-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27005",
+    "event_id": "11004",
+    "title": "YunHeng Recalls LandTale Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+    "recall_date": "2026-10-01",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-01",
+    "report_date_label": "CPSC last publish date",
+    "company": "Landtale Group Limited, dba YunHeng LLC, of China",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "LandTale Adult Portable Bed Rails"
+    ],
+    "products": [
+      {
+        "name": "LandTale Adult Portable Bed Rails",
+        "description": null,
+        "model": null,
+        "type": "Adult Bed Rails",
+        "units": "About 730"
+      }
+    ],
+    "description": "This recall involves the LandTale-branded adult portable bed rails. The bed rails have a white frame with black foam rubber grips and measure about 18 inches wide by 42 inches high. \"LandTale\" and SKU \"EBR001\" are printed on the instruction manual and the product packaging.",
+    "hazards": [
+      "The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled adult portable bed rails immediately and contact YunHeng for a full refund. Consumers will be asked to destroy the bed rail by cutting off the handle's foam grip, disassembling the product and writing in permanent marker \"RECALLED\" on the upper and lower rails, and send a photo of the marked bed rails, showing the sender's name written on paper, to LandtaleBedRailsRecall@outlook.com. Consumers should then dispose of the destroyed product."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "YunHeng by email at LandtaleBedRailsRecall@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from February 2026 to June 2026 for about $43."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "Landtale Group Limited, dba YunHeng LLC, of China"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/YunHeng1.jpg",
+        "caption": "Recalled LandTale bed rail"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/YunHeng2.png",
+        "caption": "\"LandTale\" and SKU \"EBR001\" are printed on the product packaging and instructions manual of the recalled LandTale bed rail"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

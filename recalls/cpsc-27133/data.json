@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27133/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27133/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27133",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27133",
+    "slug": "cpsc-27133",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27133",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27133",
+    "event_id": "11088",
+    "title": "Make Believe Ideas Recalls ‘I Spy a Fly!’ Board Books Due to Choking Hazard",
+    "recall_date": "2026-12-10",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-10",
+    "report_date_label": "CPSC last publish date",
+    "company": "Make Believe Ideas Ltd., of United Kingdom",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "“I Spy a Fly!” board books"
+    ],
+    "products": [
+      {
+        "name": "“I Spy a Fly!” board books",
+        "description": null,
+        "model": null,
+        "type": "Books, Magazines, Albums",
+        "units": "About 17,200"
+      }
+    ],
+    "description": "This recall involves the recalled “I Spy a Fly!” board books showing a green frog with orange netting on the front cover below the book title. The final page shows an image of a purple fly with four iridescent plastic wings. The recalled books were sold with ISBN: 9781836422594 or 9781836427131, which can be found below the barcode on the back cover of the book.",
+    "hazards": [
+      "The fly’s wings on the last page of the recalled books can detach when pulled, posing a choking hazard to small children."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled books immediately and contact Make Believe Ideas to receive a full refund. Consumers should pull the wings off the book’s last page, cut each wing into four pieces, take a photo of the 16 pieces, on or adjacent to the last page of the book before disposing of the pieces in a bin that is inaccessible to children, and submit those photos as confirmation of destruction before a full refund will be issued. Removing the wings from the book permanently eliminates the potential hazard from the book."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Make Believe Ideas at 888-919-3919 from 5:00 a.m. to 12:00 p.m. ET Monday through Friday or by voicemail, email at ispy@makebelieveideas.com, or online at https://www.makebelieveideas.co.uk/en-us/pages/i-spy-a-fly-product-recall, or www.makebelieveideas.com and click on “Product Recall” under “Help” at the top of the page.",
+    "retailers": [
+      "Sold At:\nScholastic, I55 Fundraising, Marshalls, TJ Maxx, Literati, independent bookstores nationwide, and online at https://www.makebelieveideas.com and Amazon from October 2024 through July 2026 for about $9."
+    ],
+    "manufacturers": [
+      "Make Believe Ideas Ltd., of United Kingdom"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/MakeBel1.png?VersionId=KgTfs.UfWzdN6zPDaOjDh.41m79HO_gO",
+        "caption": "Front Cover of the Recalled “I Spy a Fly!” Board Book"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/MakeBel2.png?VersionId=MclROdwylZ0I5AfX.K4pwpUnMrfSXLeq",
+        "caption": "Back Cover of the Recalled “I Spy a Fly!” Board Book showing the ISBN location"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/MakeBel3.jpg?VersionId=0IwguXZGK3TOEHEySuRbzgjBTmFwLiJw",
+        "caption": "Last Page of the Recalled “I Spy a Fly!” Board Book Showing the Wings of the Fly"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

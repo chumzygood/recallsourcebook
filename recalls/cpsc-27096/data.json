@@ -1,0 +1,87 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27096/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27096/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27096",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27096",
+    "slug": "cpsc-27096",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27096",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27096",
+    "event_id": "11068",
+    "title": "CHE-US Recalls Magnetic Robot Toys Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
+    "recall_date": "2026-11-19",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-19",
+    "report_date_label": "CPSC last publish date",
+    "company": "Guangzhou Shian Trading Co., Ltd., dba CHE-US/CHESLICR, of China.",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "CHE-US Magnetic Robot Toys"
+    ],
+    "products": [
+      {
+        "name": "CHE-US Magnetic Robot Toys",
+        "description": null,
+        "model": null,
+        "type": "Toy Figures",
+        "units": "About 101,282"
+      }
+    ],
+    "description": "This recall involves CHE-US magnetic stick figure toys. The robot-shaped toys were sold in sets of five or 10 purple, blue, yellow, red and green stick figures. Each stick figure has four small magnets, one in each hand and foot. “X004N3MGCB” is printed on the back of the product packaging.",
+    "hazards": [
+      "The recalled magnetic stick figures violate the mandatory standard for toys because when pulled apart, the figures’ arms and legs liberate high-powered magnets posing an ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death."
+    ],
+    "remedies": [
+      "Consumers should stop using the stick figures immediately, take them away from children and contact CHE-US for a full refund. Consumers will be asked to send a photo of the toys in the trash to CHE-USMagneticRobotToysRecall@outlook.com. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "CHE-US by email at CHE-USMagneticRobotToysRecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from April 2025 through August 2026 for between t $9 and $18.",
+      "Guangzhou Shian Trading Co., Ltd., dba CHE-US/CHESLICR, of China."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/CHE-US1_0.png",
+        "caption": "Recalled CHE-US Magnetic Robot Stick Figures"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/CHE-US2_0.png",
+        "caption": "X004N3MGCB is printed on the back of the CHE-US magnetic robot stick figures' product packaging"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27067/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27067/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Little-Giant-Recalls-Ladders-with-Rapid-Locks-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27067",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27067",
+    "slug": "cpsc-27067",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27067",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Little-Giant-Recalls-Ladders-with-Rapid-Locks-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27067",
+    "event_id": "11051",
+    "title": "Little Giant Recalls Ladders with Rapid Locks Due to Risk of Serious Injury from Fall Hazard",
+    "recall_date": "2026-11-05",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-05",
+    "report_date_label": "CPSC last publish date",
+    "company": "Little Giant Ladder Systems, LLC, of Springville, Utah",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Little Giant ladders with Rapid Locks"
+    ],
+    "products": [
+      {
+        "name": "Little Giant ladders with Rapid Locks",
+        "description": null,
+        "model": null,
+        "type": "Ladders & Accessories",
+        "units": "About 3,662,000"
+      }
+    ],
+    "description": "This recall involves Little Giant ladders with Rapid Locks. Rapid Locks are designed to insert into ladder rungs for the purpose of adjusting the ladder’s height. Rapid Locks are black or orange and are located on each ladder leg. The affected models are Adjustable Fortress 2.0, Conquest 2.0, Dark Horse 2.0, Epic, King Kombo XT, Leveler, MegaLite, MegaLite+, Multi, Quantum and Vector. The brand name Little Giant and the model name are located on the side of the ladder. Only ladders without an orange rectangular “QC” sticker on the rail above one of the Rapid Locks are included in this recall.",
+    "hazards": [
+      "The ladders can suddenly retract if the Rapid Locks are not fully engaged, posing a fall hazard to consumers."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled ladders immediately until they review the information at www.littlegiantladders.com/pages/recalls or via the QR code on the ladder and contact Little Giant for a repair kit containing warning labels and instructions. The additional instructions and labels, which should be affixed to the ladder, advise consumers to verify that their Rapid Locks are properly engaged before every use and to maintain their locks with lubrication. Consumers who follow the provided instructions and have a Rapid Lock that does not function properly after the application of lubrication should contact Little Giant for evaluation. If a lock does not function properly after this evaluation, the company will offer the choice of a replacement ladder of the same or equivalent model or a refund ranging from a depreciated value determined by date of purchase up to full purchase price for ladders purchased within the past 12 months."
+    ],
+    "injuries": [
+      "Little Giant has received 25 reports of the ladders retracting, including 19 reports of injuries, consisting of three reports of head injuries such as traumatic brain injury, skull fracture, concussion, vision loss, hearing loss and cognitive impairment; and 16 reports of other injuries such as joint or bone fracture, lacerations and bruising. Little Giant has also received 39 reports of Rapid Locks not working properly."
+    ],
+    "consumer_contact": "Little Giant toll-free at 866-201-9069 from 6 a.m. to 3 p.m. MT Monday through Friday or visit www.littlegiantladders.com/pages/recalls or www.littlegiantladders.com and click on RECALLS at the top of the home page.",
+    "retailers": [
+      "Sold At:\nLowe’s, Costco and other stores nationwide and online at Lowes.com, Amazon.com, Costco.com, LittleGiantLadders.com and other websites from December 2015 through October 2026 for about $100 to $1,000."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Little Giant Ladder Systems, LLC, of Springville, Utah"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "United States",
+      "China",
+      "Mexico",
+      "Malaysia"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant1.jpg",
+        "caption": "Recalled Little Giant Adjustable Fortress 2.0 ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant2.jpg",
+        "caption": "Recalled Little Giant Conquest 2.0 ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant3.jpg",
+        "caption": "Recalled Little Giant Dark Horse 2.0 ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant4.jpg",
+        "caption": "Recalled Little Giant King Kombo XT ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant5.jpg",
+        "caption": "Recalled Little Giant Leveler ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant6.png",
+        "caption": "Recalled Little Giant MegaLite Ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant7.jpg",
+        "caption": "Recalled Little Giant MegaLite+ ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant8.jpg",
+        "caption": "Recalled Little Giant Multi ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant9.jpg",
+        "caption": "Recalled Little Giant Epic ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant10.jpg",
+        "caption": "Recalled Little Giant Quantum ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant11.jpg",
+        "caption": "Recalled Little Giant Vector ladder"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant12.jpg",
+        "caption": "RRecalled Rapid Locks in black"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LittleGiant13.jpg",
+        "caption": "Recalled Rapid Locks in orange"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

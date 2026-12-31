@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0001-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0001-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99892",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0001-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0001-2027",
+    "slug": "fda-drug-d-0001-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0001-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99892",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0001-2027",
+    "event_id": "99892",
+    "title": "0.9% Sodium Chloride Injection, USP, 100 mL single-dose container, ICU Medical, Inc., Lake Forest, Illinois 60045, USA, NDC 0990-7984-23.",
+    "recall_date": "2026-09-30",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-09-30",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-09-11",
+    "classification_date": "2026-10-01",
+    "company": "Otsuka ICU Medical LLC",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "SODIUM CHLORIDE"
+    ],
+    "generic_names": [
+      "SODIUM CHLORIDE"
+    ],
+    "product_names": [
+      "0.9% Sodium Chloride Injection, USP, 100 mL single-dose container, ICU Medical, Inc., Lake Forest, Illinois 60045, USA, NDC 0990-7984-23."
+    ],
+    "products": [
+      {
+        "name": "0.9% Sodium Chloride Injection, USP, 100 mL single-dose container, ICU Medical, Inc., Lake Forest, Illinois 60045, USA, NDC 0990-7984-23.",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "258,480 container"
+      }
+    ],
+    "description": "0.9% Sodium Chloride Injection, USP, 100 mL single-dose container, ICU Medical, Inc., Lake Forest, Illinois 60045, USA, NDC 0990-7984-23.",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "ICU Medical Inc."
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class I",
+    "status": "Ongoing",
+    "reason": "Product Mix-up: Product overwrap labeled as 0.9% SODIUM CHLORIDE Injection, USP may contain a bag of POTASSIUM CHLORIDE Inj.10 mEq",
+    "code_info": "Lot #: 1042188, Exp. Date 10/31/2027",
+    "more_code_info": null,
+    "quantity": "258,480 container",
+    "distribution": "Natinowide within the United States",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "3900 Howard Ln, Austin, TX, 78728-6515, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27125/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27125/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27125",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27125",
+    "slug": "cpsc-27125",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27125",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27125",
+    "event_id": "11090",
+    "title": "Coleman Recalls Camping Stoves Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "recall_date": "2026-12-10",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-10",
+    "report_date_label": "CPSC last publish date",
+    "company": "The Coleman Company, Inc., of Wichita, Kansas",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "Coleman 424 Dual Fuel and 425 Single Fuel 2 Burner Camping Stoves"
+    ],
+    "products": [
+      {
+        "name": "Coleman 424 Dual Fuel and 425 Single Fuel 2 Burner Camping Stoves",
+        "description": null,
+        "model": null,
+        "type": "Portable Gasoline Cooking Stoves/grills",
+        "units": "About 2,122 (In addition, about 3,704 were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves Coleman Dual Fuel 2 Burner Camping Stove Model 424, Coleman Single Fuel 2 Burner Camping Stove Model 425, and the Valve/Generator replacement parts (4126601 and 4246601) used with models 424 and 425. The stoves consist of a metal case with a carrying handle and a removable external fuel tank assembly which attaches to the front of the stove. Model numbers 424 or 425 can be found on the label on the front of the stoves.",
+    "hazards": [
+      "The valve assembly within the fuel tank on the recalled stoves can fail to operate properly and enable excess fuel around the stove burners, posing a risk of serious injury or death from fire and burn hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled Coleman 2 Burner Camping Stoves immediately and register at https://recall.coleman.com/ to participate in the recall. Consumers can either request a free repair kit with instructions to repair the stove themselves or receive a prepaid shipping label to ship the recalled stove tank and valve assembly to the firm for a free repair."
+    ],
+    "injuries": [
+      "The firm received 69 reports of fuel leaks, including 32 fires. No injuries were reported."
+    ],
+    "consumer_contact": "The Coleman Company toll-free at 800-835-3278 from 9 a.m. to 5 p.m. ET Monday through Friday by email at www.coleman.com/support/contact-us, or online at https://recall.coleman.com or www.coleman.com and click on “Recalls and Safety Information” at the bottom of the page.",
+    "retailers": [
+      "Sold At:\nRecreational Equipment Inc. (REI), True Value and Sportsman’s Warehouse and other recreational and sporting goods stores and on-line at coleman.com from January 2024 through October 2026 for about $190."
+    ],
+    "manufacturers": [
+      "The Coleman Company, Inc., of Wichita, Kansas"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "United States"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Coleman1.png?VersionId=XsfD33OP59iknpdt22SlhlbPdrlsHbEb",
+        "caption": "Recalled Coleman Dual Fuel 2-Burner Camping Stove in metal case"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Coleman2.png?VersionId=4nh_icdhhGrxEy8Chjv4Ou6lwluJvVHp",
+        "caption": "Recalled Coleman Dual Fuel 2 Burner Camping Stove (valve assembly circled)"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Coleman3.png?VersionId=NN70.rccF.rRLzqC5aS7hjRI1kO1IgrQ",
+        "caption": "Recalled Coleman 2 Burner Camping Stove, model number 424"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Coleman4.png?VersionId=KUvpS__5sPyoauceg.cs2gRy3tisWm6M",
+        "caption": "Recalled Coleman 2 Burner Camping Stove, model number 425"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

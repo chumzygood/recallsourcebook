@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27026/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27026/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Loving-Thyself-Rocks-Recalls-Crystal-Glass-Cups-Due-to-Risk-of-Serious-Injury-from-Ingestion-and-Laceration-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27026",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27026",
+    "slug": "cpsc-27026",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27026",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Loving-Thyself-Rocks-Recalls-Crystal-Glass-Cups-Due-to-Risk-of-Serious-Injury-from-Ingestion-and-Laceration-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27026",
+    "event_id": "11023",
+    "title": "Loving Thyself Rocks Recalls Crystal Glass Cups Due to Risk of Serious Injury from Ingestion and Laceration Hazards",
+    "recall_date": "2026-10-15",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-15",
+    "report_date_label": "CPSC last publish date",
+    "company": "Loving Thyself Rocks LLC, of Winter Park, Florida",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "Crystal Glass Cups with Loose Crystal Chips"
+    ],
+    "products": [
+      {
+        "name": "Crystal Glass Cups with Loose Crystal Chips",
+        "description": null,
+        "model": null,
+        "type": "Drinking Glass, Non-glass, Inc. Plastic, Paper, Pottery",
+        "units": "About 600"
+      }
+    ],
+    "description": "This recall affects Crystal Glass Cups containing loose crystal stone chips between two layers of glass. The cups are intended for both decorative use and drinking. Each cup measures approximately 3.5 by 3 inches. The crystal stone chips are sold in various options: amethyst, black obsidian, rose quartz, smoke quartz, fire and clear quartz, moss agate, hematite, black tourmaline, black tourmaline in quartz, charoite, blue apatite, morganite, larimar, red jasper, malachite, garnet, kunzite, fluorite, peridot, aquamarine, watermelon tourmaline, carnelian, lapis lazuli, tigers eye and labradorite.",
+    "hazards": [
+      "Glass can break inside the recalled cups while in use, posing a risk of serious injury from ingestion and laceration hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled crystal cup immediately and register at http://www.lovingthyselfrocks.com/recall to receive a full refund in the form of original payment. Consumer will be asked to fill out an online form and submit a photograph with the word \"RECALL\" written on the front of the crystal cup in permanent black marker. Consumers will be asked to attest to proper disposal of the recalled cup following the instructions on the firm's website."
+    ],
+    "injuries": [
+      "The firm received one reported incident of broken glass inside the cup while drinking. No injuries have been reported."
+    ],
+    "consumer_contact": "Loving Thyself Rocks LLC by email at lovingthyselfrocks@gmail.com or online at https://lovingthyselfrocks.com/recall or click on https://lovingthyselfrocks.com and go to \"Safety Recall\" at the bottom of the page for more information.",
+    "retailers": [
+      "Sold At:\nLoving Thyself store and on-line at https://www.instagram.com/lovingthyselfrocksandfossils/?hl=en and https://www.instagram.com/lovingthyselfrocks/?hl=en and Etsy.com from April 2026 through September 2026 for between $20 and $50."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "Loving Thyself Rocks LLC, of Winter Park, Florida"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Loving1.png",
+        "caption": "Recalled Crystal Glass Cups with Loose Crystal Chips (Blue Apatite and Amethyst)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Loving2.jpg",
+        "caption": "Recalled Crystal Glass Cups with Loose Crystal Chips"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Loving3.png",
+        "caption": "Recalled Crystal Glass Cups with Loose Crystal Chips"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

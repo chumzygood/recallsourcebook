@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27007/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27007/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Designs-Direct-Recalls-Cupcakes-and-Cashmere-Brand-Three-Light-Floor-Lamps-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27007",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27007",
+    "slug": "cpsc-27007",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27007",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Designs-Direct-Recalls-Cupcakes-and-Cashmere-Brand-Three-Light-Floor-Lamps-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27007",
+    "event_id": "11005",
+    "title": "Designs Direct Recalls Cupcakes and Cashmere Brand Three-Light Floor Lamps, Due to Risk of Serious Injury from Fire and Burn Hazards",
+    "recall_date": "2026-10-01",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-01",
+    "report_date_label": "CPSC last publish date",
+    "company": "Designs Direct LLC, d/b/a Designs Direct Creative Group, of Covington, Kentucky",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Designs Direct Cupcakes and Cashmere Brand Three-Light Floor Lamps"
+    ],
+    "products": [
+      {
+        "name": "Designs Direct Cupcakes and Cashmere Brand Three-Light Floor Lamps",
+        "description": null,
+        "model": null,
+        "type": "Floor Lamps or Table Lamps, Electric (Excl Halogen)",
+        "units": "About 4,200"
+      }
+    ],
+    "description": "This recall involves the Cupcakes and Cashmere Brand Three-Light Floor Lamps, model 7927-OZ and model 7927-OZ1. The lamps measure about 63-inches tall and have three six-inch diameter glass globe lampshades. The lamps are sold in multicolor and cream variants. Lamps with model number 7927-OZ (associated with HomeGoods style numbers 190734 and 211918) are gold with multi-colored lampshades. Lamps with model number 7927-OZ1 (associated with HomeGoods style numbers 192249, 208605, and 213058) are gold with cream lampshades. The model number is located on a sticker on the underside of the base of the lamp. The HomeGoods style numbers are located on the original price hangtag.",
+    "hazards": [
+      "When plugged in or switched on, the lamp cord or internal wiring can smoke, melt, spark, overheat or ignite, posing a risk of serious injury from fire and burn hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled lamp immediately, turn it off, and unplug it. Consumers will be asked to cut the cord and provide a photograph of the destroyed lamp, following the instructions at https://www.designsdirectllc.com/recalls/. Designs Direct will issue a full refund to consumers within 15 days of receipt of the photo proof of destruction."
+    ],
+    "injuries": [
+      "The firm has received 11 reports of incidents, including two shock and burn injuries."
+    ],
+    "consumer_contact": "Designs Direct toll-free at 888-425-9692 between 9 a.m. and 5 p.m. ET, Monday through Friday, or by email at recall@designsdirectllc.com, or online at https://www.designsdirectllc.com/recalls/ or https://www.designsdirectllc.com and click on \"Recalls\" at the top of the page for more information.",
+    "retailers": [
+      "Sold At:\nHomeGoods retail stores from June 2025 through July 2026 for between $79 and $89."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Designs Direct LLC, d/b/a Designs Direct Creative Group, of Covington, Kentucky"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "Cambodia"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/DesignsDirect1.jpg",
+        "caption": "Recalled 7927-OZ Floor Lamp (HomeGoods style numbers 190734 and 211918)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/DesignsDirect2.jpg",
+        "caption": "Recalled 7927-OZ1 Floor Lamp (HomeGoods style numbers 192249, 208605, and 213058)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

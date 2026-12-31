@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27012/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27012/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Dollar-Tree-Stores-Recalls-Electric-Balloon-Pumps-Due-to-Burn-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27012",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27012",
+    "slug": "cpsc-27012",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27012",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Dollar-Tree-Stores-Recalls-Electric-Balloon-Pumps-Due-to-Burn-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27012",
+    "event_id": "11012",
+    "title": "Dollar Tree Stores Recalls Electric Balloon Pumps Due to Burn Hazard",
+    "recall_date": "2026-10-01",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-01",
+    "report_date_label": "CPSC last publish date",
+    "company": "Dollar Tree Stores, Inc. (\"Dollar Tree\") of Chesapeake, Virginia",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "Electric Balloon Pumps"
+    ],
+    "products": [
+      {
+        "name": "Electric Balloon Pumps",
+        "description": null,
+        "model": null,
+        "type": "Powered Pumps",
+        "units": "About 360,500"
+      }
+    ],
+    "description": "The recalled electric balloon pump is a high-pressure pump that has two operation modes, continuous and touch-on. It is made of plastic and comes in pink with a blue handle and features two nozzles. The pump's model number, 406198, is printed on the silver rating label located on the bottom of the product and on the packaging.",
+    "hazards": [
+      "The recalled electric balloon pumps can overheat, posing a burn hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled electric balloon pumps immediately and return it to any Dollar Tree store to receive a full refund. Consumers who purchased the electric balloon pump online should contact the firm to receive a pre-paid shipping label to return the recalled product to receive a full refund."
+    ],
+    "injuries": [
+      "The firm received three reports of overheating, including one report of flames inside the unit and one report of the unit exploding.  No injuries have been reported."
+    ],
+    "consumer_contact": "Dollar Tree Stores, Inc at 877-530-8733 between 7 a.m. and 11 p.m. ET Monday through Sunday, email at ddirect@dollartree.com or on-line at https://www.dollartree.com/product-recalls or https://www.dollartree.com and click on \"Recall Information\" at the bottom of the page.",
+    "retailers": [
+      "Sold At:\nDollar Tree stores nationwide and online at dollartree.com, and doordash.com between August 2025 and July 2026 for about $17."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "Dollar Tree Stores, Inc. (\"Dollar Tree\") of Chesapeake, Virginia"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/dollartree1.png",
+        "caption": "Recalled electric balloon pump (in packaging)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/dollartree2.png",
+        "caption": "Recalled electric balloon pump"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/dollartree3.png",
+        "caption": "Silver rating label on bottom of the product showing model number (406198)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

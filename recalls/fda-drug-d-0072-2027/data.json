@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0072-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0072-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99890",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0072-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0072-2027",
+    "slug": "fda-drug-d-0072-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0072-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99890",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0072-2027",
+    "event_id": "99890",
+    "title": "Dexmedetomidine HCl in 0.9% Sodium Chloride Injection, 400 mcg/100 mL (4mcg/mL), Rx Only, 10x100 mL Single-Dose Vials per carton, Manufactured for: Endo USA, Malvern, PA 19355, Carton: NDC 42023-187-10. Vial NDC:  42023-187-01",
+    "recall_date": "2026-10-07",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-10-07",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-09-18",
+    "classification_date": "2026-10-21",
+    "company": "Par Health USA, LLC",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "DEXMEDETOMIDINE HYDROCHLORIDE"
+    ],
+    "generic_names": [
+      "DEXMEDETOMIDINE HYDROCHLORIDE"
+    ],
+    "product_names": [
+      "Dexmedetomidine HCl in 0.9% Sodium Chloride Injection, 400 mcg/100 mL (4mcg/mL), Rx Only, 10x100 mL Single-Dose Vials per carton, Manufactured for: Endo USA, Malvern, PA 19355, Carton: NDC 42023-187-10. Vial NDC:  42023-187-01"
+    ],
+    "products": [
+      {
+        "name": "Dexmedetomidine HCl in 0.9% Sodium Chloride Injection, 400 mcg/100 mL (4mcg/mL), Rx Only, 10x100 mL Single-Dose Vials per carton, Manufactured for: Endo USA, Malvern, PA 19355, Carton: NDC 42023-187-10. Vial NDC:  42023-187-01",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "773 10x100ml vials per carton"
+      }
+    ],
+    "description": "Dexmedetomidine HCl in 0.9% Sodium Chloride Injection, 400 mcg/100 mL (4mcg/mL), Rx Only, 10x100 mL Single-Dose Vials per carton, Manufactured for: Endo USA, Malvern, PA 19355, Carton: NDC 42023-187-10. Vial NDC:  42023-187-01",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Par Health USA, LLC"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class I",
+    "status": "Ongoing",
+    "reason": "Presence of Particulate Matter: the particulate was identified as cellulose or stopper material",
+    "code_info": "Lot #: 87558, Exp: 02/28/2027; 88802, Exp: 04/30/2027.",
+    "more_code_info": null,
+    "quantity": "773 10x100ml vials per carton",
+    "distribution": "Nationwide in the  U.S.A",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Press Release",
+    "firm_location": "870 Parkdale Rd, Rochester, MI, 48307-1740, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

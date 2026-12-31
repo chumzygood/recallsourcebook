@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27006/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27006/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/LLK-Trading-Recalls-Mochi-Malrang-Mystery-Dumpling-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27006",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27006",
+    "slug": "cpsc-27006",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27006",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/LLK-Trading-Recalls-Mochi-Malrang-Mystery-Dumpling-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27006",
+    "event_id": "11011",
+    "title": "LLK Trading Recalls Mochi Malrang Mystery Dumpling Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
+    "recall_date": "2026-10-01",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-01",
+    "report_date_label": "CPSC last publish date",
+    "company": "LLK Trading Inc., of Vernon, California",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "Mochi Malrang Mystery Dumpling Toys"
+    ],
+    "products": [
+      {
+        "name": "Mochi Malrang Mystery Dumpling Toys",
+        "description": null,
+        "model": null,
+        "type": "Squeeze or Squeaker Toys",
+        "units": "About 480"
+      }
+    ],
+    "description": "This recall involves Mochi Malrang Mystery Dumpling Toys. The mystery dumpling toys are a translucent red color, containing glitter and water beads. The toys have a cartoon face and are packaged in a tan plastic container shaped like a bamboo steamer. The phrases \"SOFT and SQUISHY\" and \"MOCHI MALRANG\" are visible on the front of the removable package labeling. There are no markings on the product, other than the cartoon face.",
+    "hazards": [
+      "The mystery dumpling toys violate the mandatory safety standard for toys because the water beads inside the dumplings expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child's body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child."
+    ],
+    "remedies": [
+      "Consumers should stop using the mystery dumpling toys immediately and contact LLK Trading for a full refund. Consumers will be asked to write \"RECALLED\" in permanent marker on the squeezy dumpling and its tan plastic container, throw them away, and email a photo of the items in the trash to llktradinginc@gmail.com."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "LLK Trading by email at llktradinginc@gmail.com.",
+    "retailers": [
+      "Sold At:\nEasy Wholesale in San Jose, California in July 2026 for about $10."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "LLK Trading Inc., of Vernon, California"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LLK1.png",
+        "caption": "Recalled Mochi Malrang Mystery Dumpling Toy packaging"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LLK2.png",
+        "caption": "Recalled Mochi Malrang Mystery Dumpling Toy and tan plastic container"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0195-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0195-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100408",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0195-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0195-2027",
+    "slug": "fda-drug-d-0195-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0195-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100408",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0195-2027",
+    "event_id": "100408",
+    "title": "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11",
+    "recall_date": "2026-12-02",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-12-02",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-11-16",
+    "classification_date": "2026-11-24",
+    "company": "American Health Packaging",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "OXYCODONE HYDROCHLORIDE"
+    ],
+    "generic_names": [
+      "OXYCODONE HYDROCHLORIDE"
+    ],
+    "product_names": [
+      "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11"
+    ],
+    "products": [
+      {
+        "name": "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "24067 cartons"
+      }
+    ],
+    "description": "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "American Health Packaging"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.",
+    "code_info": "Lot #: 1032815, Exp. Date 06/30/2028",
+    "more_code_info": null,
+    "quantity": "24067 cartons",
+    "distribution": "Nationwide in the USA.",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "2550 John Glenn Ave Ste A, Columbus, OH, 43217-1188, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

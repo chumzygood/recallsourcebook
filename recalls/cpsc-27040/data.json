@@ -1,0 +1,95 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27040/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27040/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Costway-Recalls-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Fall-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27040",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27040",
+    "slug": "cpsc-27040",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27040",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Costway-Recalls-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Fall-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27040",
+    "event_id": "11030",
+    "title": "Costway Recalls Convertible High Chairs Due to Risk of Serious Injury or Death from Entrapment and Fall Hazards; Violate Mandatory Standard for High Chairs",
+    "recall_date": "2026-10-22",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-22",
+    "report_date_label": "CPSC last publish date",
+    "company": "Goplus Corporation, dba Costway, of Fontana, California",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Costway Convertible High Chairs"
+    ],
+    "products": [
+      {
+        "name": "Costway Convertible High Chairs",
+        "description": null,
+        "model": null,
+        "type": "High Chairs",
+        "units": "About 3,332"
+      }
+    ],
+    "description": "This recall involves Costway high chairs designed to convert into a table and chair set. They were available in several color combinations, including purple and white, red and white, blue and white, and brown and white. There is no tracking information located on the products.",
+    "hazards": [
+      "The convertible high chairs violate the mandatory safety standard for high chairs because they do not contain a passive restraint system and a child can slip through the opening between the feeding tray and seat and become entrapped or fall, posing a risk of serious injury or death."
+    ],
+    "remedies": [
+      "Consumers should immediately stop using the recalled high chairs and contact Costway for a free replacement high chair. Consumers will be asked to provide a receipt or a photo of the product and will receive a prepaid label to return the recalled product to Costway. Upon receipt of the recalled product, Costway will ship a replacement high chair free of charge."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Costway toll-free at 844-242-1885 from 9 a.m. to 5 p.m. PT Monday through Friday, email at recall@costway.com, or online at or www.costway.com and click on \"Recall\" at the bottom of the page for more information.",
+    "retailers": [
+      "Sold At:\nWalmart and Target stores nationwide and online at Costway.com from May 2023 through July 2026 for between $84 and $100.",
+      "Goplus Corporation, dba Costway, of Fontana, California"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Costway1.jpg",
+        "caption": "Recalled Costway High Chair (brown and white)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Costway2.jpg",
+        "caption": "Recalled Costway High Chair (purple and white)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Costway3.jpg",
+        "caption": "Recalled Costway High Chair (blue and white)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Costway4.jpg",
+        "caption": "Recalled Costway High Chair (red and white)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

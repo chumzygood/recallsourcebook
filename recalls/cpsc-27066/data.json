@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27066/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27066/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Arlopu-Recalls-Slide-Playsets-Due-to-Risk-of-Serious-Injury-and-Death-from-Head-and-Neck-Entrapment-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27066",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27066",
+    "slug": "cpsc-27066",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27066",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Arlopu-Recalls-Slide-Playsets-Due-to-Risk-of-Serious-Injury-and-Death-from-Head-and-Neck-Entrapment-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27066",
+    "event_id": "11045",
+    "title": "Arlopu Recalls Slide Playsets Due to Risk of Serious Injury and Death from Head and Neck Entrapment Hazards",
+    "recall_date": "2026-11-05",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-05",
+    "report_date_label": "CPSC last publish date",
+    "company": "SHENZHENSHIMINGXIAOSHANGMAOYOUXIANGONGSI dba Arlopu, of China",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Arlopu Slide Playsets"
+    ],
+    "products": [
+      {
+        "name": "Arlopu Slide Playsets",
+        "description": null,
+        "model": null,
+        "type": "Slides or Sliding Boards",
+        "units": "About 10,318"
+      }
+    ],
+    "description": "This recall involves Arlopu Slide Playsets with model numbers KT-CS17 and LY-31. The plastic playsets are designed for indoor or outdoor use and contain multiple activity components, including a slide and a basketball hoop. The playsets are available in tan, red, blue, yellow, gray and green. Model number KT-CS17 is printed on a label located on the underside of the elevated platform of the playset.  Model LY-31 is printed on a label located on the upper back panel behind the slide of the playset.",
+    "hazards": [
+      "The recalled products contain multiple openings where a child’s torso can fit through the opening, but a child’s head cannot, posing a risk of serious injury and death due to head and neck entrapment hazards. Additionally, the basketball nets on the recalled products with model number KT-CS17 can come unhooked from the rim, forming a loop large enough for a child’s head, posing entanglement and strangulation hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the Arlopu Slide Playsets immediately and store them away from children. Contact Arlopu for a free repair kit, which includes redesigned panels, basketball hoops and installation instructions. Consumers will be asked to provide a photo of the product showing the model number to arlopu_support@163.com. Upon receipt of the photo, the firm will mail the free repair kit directly to consumers. Once the repair has been completed, consumers should write “RECALLED” with permanent marker on the removed components and dispose of the removed components."
+    ],
+    "injuries": [
+      "Arlopu has received one report of an entrapment incident involving these playsets, resulting in abrasions on a child’s neck."
+    ],
+    "consumer_contact": "Arlopu toll-free at 800-657-9218 from 9 a.m. to 5:30 p.m. ET Monday through Friday, email at arlopu_support@163.com or online at https://arlopu.com/ and click on “Recall Information” at the top of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com and Walmart.com from April 2023 through August 2026 for between $90 and $130."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "SHENZHENSHIMINGXIAOSHANGMAOYOUXIANGONGSI dba Arlopu, of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/RecalledArlopuSlidePlaysetModelKT_CS17.png",
+        "caption": "Recalled Arlopu Slide Playset, Model KT-CS17"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/RecalledArlopuSlidePlaysetModelLY_31.png",
+        "caption": "Recalled Arlopu Slide Playset, Model LY-31"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

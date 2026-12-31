@@ -1,0 +1,94 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27014/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27014/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Agrish-Reannounces-and-Expands-Recall-of-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-Additional-Units-Added",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27014",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27014",
+    "slug": "cpsc-27014",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27014",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Agrish-Reannounces-and-Expands-Recall-of-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-Additional-Units-Added",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27014",
+    "event_id": "11008",
+    "title": "Agrish Reannounces and Expands Recall of Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; Additional Units Added",
+    "recall_date": "2026-10-01",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-01",
+    "report_date_label": "CPSC last publish date",
+    "company": "Zhongshan Lebo Medical Co., Ltd., of China",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "Agrish Adult Portable Bed Rails, models 12014, AG-12011 and 12016"
+    ],
+    "products": [
+      {
+        "name": "Agrish Adult Portable Bed Rails, models 12014, AG-12011 and 12016",
+        "description": null,
+        "model": null,
+        "type": "Adult Bed Rails",
+        "units": "About 35,083 units (About 5,000 of these bed rails were previously recalled in January 2026)"
+      }
+    ],
+    "description": "This recall involves Agrish-branded adult portable bed rails, models AG-12011, 12014 and 12016, for use on adult beds. The model numbers are printed in the owner's manual and labeled on the bed rail's metal post. The recalled bed rails have white tubing with rounded gray foam rubber handle grips. Each model has multiple batch numbers and manufacture dates listed on the unit and the instruction manual. Recalled Bed Rails: Model Numbers Size 12014 About 11 inches wide and 39 inches in height AG-12011 12016 About 37 inches wide and 45 inches in height",
+    "hazards": [
+      "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. The bed rails do not meet structural stability or retention strap requirements, posing a fall hazard. Additionally, the bed rails' push pins and push pin holes are incorrectly sized, posing a laceration hazard."
+    ],
+    "remedies": [
+      "Consumers should immediately stop using the recalled adult portable bed rails and contact Agrish Direct for a full refund. Consumers will be asked to go to http://www.agrish.online/recall to register for the recall and receive instructions on how to dispose of the recalled bed rail."
+    ],
+    "injuries": [
+      "The firm has received one report of a consumer fall involving an Agrish adult bed rail with model number AG-12011."
+    ],
+    "consumer_contact": "Agrish Direct at email at agrish.us@outlook.com, or online at http://www.agrish.online/recall or www.agrish.online and click \"More\" then \"Recall\" at the top of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from April 2025 through May 2026 for between $50 and $80."
+    ],
+    "manufacturers": [
+      "Zhongshan Lebo Medical Co., Ltd., of China"
+    ],
+    "importers": [
+      "Shenzhen Yunshangqinyang E-commerce Ltd., dba Agrish Direct, of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Agrish1.jpg",
+        "caption": "Recalled Agrish Adult Portable Bed Rail Model Number 12014"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Agrish2.jpg",
+        "caption": "Recalled Agrish Adult Portable Bed Rail Model Number AG-12011"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Agrish3.gif",
+        "caption": "Recalled Agrish Adult Portable Bed Rail Model Number 12016"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

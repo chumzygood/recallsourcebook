@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-event-100372-phytonadione-injectable-emulsion-usp-10-/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-event-100372-phytonadione-injectable-emulsion-usp-10-/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100372",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A100372&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-event-100372-phytonadione-injectable-emulsion-usp-10-",
+    "slug": "fda-drug-event-100372-phytonadione-injectable-emulsion-usp-10-",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A100372&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100372",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "N/A",
+    "event_id": "100372",
+    "title": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407.  NDC Outer Carton: 68462-758-25;  NDC Tray: 68462-758-05; NDC Ampul: 68462-758-01",
+    "recall_date": "2026-12-09",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-12-09",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-11-13",
+    "classification_date": null,
+    "company": "GLENMARK PHARMACEUTICALS INC",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "PHYTONADIONE"
+    ],
+    "generic_names": [
+      "PHYTONADIONE"
+    ],
+    "product_names": [
+      "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407.  NDC Outer Carton: 68462-758-25;  NDC Tray: 68462-758-05; NDC Ampul: 68462-758-01"
+    ],
+    "products": [
+      {
+        "name": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407.  NDC Outer Carton: 68462-758-25;  NDC Tray: 68462-758-05; NDC Ampul: 68462-758-01",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "1,677 carton packs (25 ampules each)"
+      }
+    ],
+    "description": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407.  NDC Outer Carton: 68462-758-25;  NDC Tray: 68462-758-05; NDC Ampul: 68462-758-01",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "GLENMARK PHARMACEUTICALS INC"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Not Yet Classified",
+    "status": "Ongoing",
+    "reason": "Defective Container: Glass ampul shatters when being opened.",
+    "code_info": "Lot #: G2710017 and G2710018, Ex. Date November 2027",
+    "more_code_info": null,
+    "quantity": "1,677 carton packs (25 ampules each)",
+    "distribution": "Nationwide in the USA.",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "N/A",
+    "firm_location": "619 River Dr Ste 400-A, N/A, Elmwood Park, NJ, 07407-1317, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

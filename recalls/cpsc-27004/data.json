@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27004/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27004/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Gazelle-USA-Recalls-Urban-Arrow-Cargo-Electric-Bikes-Due-to-Fall-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27004",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27004",
+    "slug": "cpsc-27004",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27004",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Gazelle-USA-Recalls-Urban-Arrow-Cargo-Electric-Bikes-Due-to-Fall-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27004",
+    "event_id": "11002",
+    "title": "Gazelle USA Recalls Urban Arrow Cargo Electric Bikes Due to Fall Hazard",
+    "recall_date": "2026-10-01",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-01",
+    "report_date_label": "CPSC last publish date",
+    "company": "Gazelle USA LLC, of Santa Cruz, California",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Urban Arrow Cargo Electric Bikes"
+    ],
+    "products": [
+      {
+        "name": "Urban Arrow Cargo Electric Bikes",
+        "description": null,
+        "model": null,
+        "type": "Electric power-assisted pedal bikes (excl offroad/minibikes)",
+        "units": "About 1,032 (In addition, about 134 were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves Urban Arrow cargo electric bikes with model descriptions Urban Arrow Family (in Black and White), Urban Arrow Shorty (in Black and White), Urban Arrow Cargo L/XL (in Black and White) and Urban Arrow Tender 1000/1500 (in White). The frame of the bicycle is made of aluminum with a reinforced foam (EPP) cargo box. \"Urban Arrow\" is printed on the bottom of the cargo box. The seat posts on the recalled bicycles have two silver bolts.",
+    "hazards": [
+      "The front bolt in the seat post clamping mechanism can break, causing the seat to become loose, posing a fall hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled bicycles immediately and contact Gazelle USA to receive a free replacement seat post and saddle that consumers can either install themselves with no special tools or take to an Urban Arrow dealer to be installed at no charge. Consumers will be asked to fill out a recall registration form at https://forms.gle/1Nir9NrR7aJcpwRk8. Consumers can locate their nearest dealer at https://urbanarrow.com/dealers."
+    ],
+    "injuries": [
+      "The firm has received nine reports of damage or wear to the saddle-seat post connection. No injuries have been reported."
+    ],
+    "consumer_contact": "Gazelle USA, toll-free at 800-838-5388 from 9 a.m. to 5 p.m. PT Monday through Friday, email at recall.na@urbanarrow.com or online at https://urbanarrow.com/en-na/recall or https://urbanarrow.com/en-na and click on \"Product Recalls\" at the bottom of the page for more information.",
+    "retailers": [
+      "Sold At:\nSpecialty bike stores nationwide from 2016 through 2022 for about $9,000."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Gazelle USA LLC, of Santa Cruz, California"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "Netherlands"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/urban1.gif",
+        "caption": "Recalled Urban Arrow Cargo Electric Bikes"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/urban2.png",
+        "caption": "Recalled Seat Post with two silver bolts"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/urban3.png",
+        "caption": "Replacement Seat Post"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

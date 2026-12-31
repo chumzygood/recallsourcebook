@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0870-2026/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0870-2026/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99909",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0870-2026%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0870-2026",
+    "slug": "fda-drug-d-0870-2026",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0870-2026%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99909",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0870-2026",
+    "event_id": "99909",
+    "title": "Clear Eyes Redness Relief, Lubricant/Redness Reliever Eye Drops (glycerin 0.25%, naphazoline hydrochloride 0.012%) , 0.5 fl oz (15mL) per dropper bottle, STERILE, Dist. by Medtech Products Inc., Tarrytown, NY 10591.  NDC: 67172-797-15",
+    "recall_date": "2026-09-30",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-09-30",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-09-15",
+    "classification_date": "2026-09-23",
+    "company": "Insight Pharmaceuticals LLC, a Prestige Consumer Healthcare company",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "CLEAR EYES REDNESS RELIEF"
+    ],
+    "generic_names": [
+      "NAPHAZOLINE HYDROCHLORIDE AND GLYCERIN"
+    ],
+    "product_names": [
+      "Clear Eyes Redness Relief, Lubricant/Redness Reliever Eye Drops (glycerin 0.25%, naphazoline hydrochloride 0.012%) , 0.5 fl oz (15mL) per dropper bottle, STERILE, Dist. by Medtech Products Inc., Tarrytown, NY 10591.  NDC: 67172-797-15"
+    ],
+    "products": [
+      {
+        "name": "Clear Eyes Redness Relief, Lubricant/Redness Reliever Eye Drops (glycerin 0.25%, naphazoline hydrochloride 0.012%) , 0.5 fl oz (15mL) per dropper bottle, STERILE, Dist. by Medtech Products Inc., Tarrytown, NY 10591.  NDC: 67172-797-15",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "2,356,248 bottles"
+      }
+    ],
+    "description": "Clear Eyes Redness Relief, Lubricant/Redness Reliever Eye Drops (glycerin 0.25%, naphazoline hydrochloride 0.012%) , 0.5 fl oz (15mL) per dropper bottle, STERILE, Dist. by Medtech Products Inc., Tarrytown, NY 10591.  NDC: 67172-797-15",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Prestige Brands Holdings, Inc."
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Lack of Assurance of Sterility",
+    "code_info": "Lot #: RL25G02, RL25G03, RL25G04, Exp. Date Jul-27; RL25H02, RL25H03, RL25H04, Exp. Date Aug-27; RL25K01, RL25K02, RL25K03, RL25K04, Exp. Date Sep-27; RL25M01, RL25M02, RL25M03, RL25M04, Exp. Date Oct-27; RL25N01, RL25N02, RL25N04, Exp. Date Nov-27.",
+    "more_code_info": null,
+    "quantity": "2,356,248 bottles",
+    "distribution": "Nationwide in the USA.",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "660 White Plains Rd Ste 250, Tarrytown, NY, 10591-5171, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

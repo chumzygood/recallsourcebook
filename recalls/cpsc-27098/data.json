@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27098/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27098/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Cipton-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27098",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27098",
+    "slug": "cpsc-27098",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27098",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Cipton-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27098",
+    "event_id": "11064",
+    "title": "Cipton Recalls Bicycle Helmets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+    "recall_date": "2026-11-19",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-19",
+    "report_date_label": "CPSC last publish date",
+    "company": "Hardline Group, dba Cipton, of Brooklyn, New York",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "Cipton Bike Helmets"
+    ],
+    "products": [
+      {
+        "name": "Cipton Bike Helmets",
+        "description": null,
+        "model": null,
+        "type": "Headgear or Helmets",
+        "units": "16,730"
+      }
+    ],
+    "description": "This recall involves Cipton-branded bicycle helmets. They were sold in white and in youth size small (S), fitting a head circumference of about 19.7 to 21.3 inches. The helmets have black padding, black straps, black buckle and a built-in, multi-colored LED light strip. Model “CPSK300CC” is printed on a label on the inside of the helmet.",
+    "hazards": [
+      "The recalled helmets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with the impact attenuation, positional stability and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury."
+    ],
+    "remedies": [
+      "Consumers should stop using the helmets immediately and contact Cipton for a full refund. Consumers will be asked to destroy the helmet by cutting the straps and writing in permanent marker “Recalled” on the helmet and send a photo of the destroyed helmet to Reply@customersupport123.com. Consumers should then dispose of the recalled product. \n\n\nNote: Do not throw this defective lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or in used battery recycling boxes found at various retail and home improvement stores. Defective lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this defective lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact it ahead of time and ask whether it accepts defective lithium-ion batteries. If it does not, contact your municipality for further guidance."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Cipton at 888-588-1629 from 9 a.m. to 5 p.m. ET Monday through Friday, email at Reply@customersupport123.com, or online at Southerntelecom.com/recall-2026-11-19 or Southerntelecom.com and click “Recall” at the top of the page for more information.",
+    "retailers": [
+      "Sold At:\nDicks Sporting Goods and JC Penny nationwide and online at Dickssportinggoods.com from April 2024 through May 2026 for about $35."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "Hardline Group, dba Cipton, of Brooklyn, New York"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Cipton1.jpg",
+        "caption": "Recalled Cipton Helmet"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Cipton2.jpg",
+        "caption": "The recalled Cipton helmet has a built-in multi-colored LED strip"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Cipton3.jpg",
+        "caption": "Model \"CPSK300CC\" is printed on a label inside the recalled Cipton helmets"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

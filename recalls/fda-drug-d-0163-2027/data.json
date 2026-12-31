@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0163-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0163-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99934",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0163-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0163-2027",
+    "slug": "fda-drug-d-0163-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0163-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99934",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0163-2027",
+    "event_id": "99934",
+    "title": "Acetaminophen, Extra Strength, 500mg Caplets, 500-count bottle, Distributed by: Amazon.com Services LLC, 410 Terry Avenue N., Seattle, WA 98109, Made in India, NDC 72288-692-50. UPC 1 95515 04890 3",
+    "recall_date": "2026-10-07",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-10-07",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-09-18",
+    "classification_date": "2026-11-03",
+    "company": "Aurobindo Pharma USA Inc",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "AMAZON BASIC CARE ACETAMINOPHEN"
+    ],
+    "generic_names": [
+      "ACETAMINOPHEN"
+    ],
+    "product_names": [
+      "Acetaminophen, Extra Strength, 500mg Caplets, 500-count bottle, Distributed by: Amazon.com Services LLC, 410 Terry Avenue N., Seattle, WA 98109, Made in India, NDC 72288-692-50. UPC 1 95515 04890 3"
+    ],
+    "products": [
+      {
+        "name": "Acetaminophen, Extra Strength, 500mg Caplets, 500-count bottle, Distributed by: Amazon.com Services LLC, 410 Terry Avenue N., Seattle, WA 98109, Made in India, NDC 72288-692-50. UPC 1 95515 04890 3",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "90,456 500-count bottles"
+      }
+    ],
+    "description": "Acetaminophen, Extra Strength, 500mg Caplets, 500-count bottle, Distributed by: Amazon.com Services LLC, 410 Terry Avenue N., Seattle, WA 98109, Made in India, NDC 72288-692-50. UPC 1 95515 04890 3",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Amazon.com Services LLC"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Discoloration: consumer complaints received for discolored tablets",
+    "code_info": "Lot#:  ACD124036A, ACD124030A, Exp Date: 09/30/2027; ACD124042A, Exp Date: 10/31/2027; ACD124048B, Exp Date: 11/30/2027; ACD125010A, Exp Date: 02/29/2028.",
+    "more_code_info": null,
+    "quantity": "90,456 500-count bottles",
+    "distribution": "Nationwide in the USA.",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "279 Princeton Hightstown Rd, East Windsor, NJ, 08520-1401, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

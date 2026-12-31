@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27083/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27083/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27083",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27083",
+    "slug": "cpsc-27083",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27083",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27083",
+    "event_id": "11061",
+    "title": "SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets Due to Risk of Serious Injury or Death from Choking; Violate Mandatory Small Parts Ban",
+    "recall_date": "2026-11-12",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-12",
+    "report_date_label": "CPSC last publish date",
+    "company": "SHEIN Distribution Corporation, of Los Angeles, California",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Baby Rattle and Teether Toy Sets"
+    ],
+    "products": [
+      {
+        "name": "Baby Rattle and Teether Toy Sets",
+        "description": null,
+        "model": null,
+        "type": "Other Toys",
+        "units": "About 2,657"
+      }
+    ],
+    "description": "This recall involves Baby Rattle and Teether Toy Sets. The sets include seven toys in a variety of pastel colors and shapes. SKU “sk25070936134444119” is located on the upper right corner of a label on the product packaging.",
+    "hazards": [
+      "The recalled toy sets violate the small parts ban because they are intended for children under three years old and the purple and orange knobs can detach from the product, posing a deadly choking hazard to young children."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled toy sets immediately, take them away from children, and contact SHEIN for a refund. Consumers will be asked to affirm they disposed of the toy sets to receive a refund."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "SHEIN toll-free at 833-853-8668 from 9 a.m. to 6 p.m. PT Monday through Friday, by email at uscsteam@shein.com or online at https://us.shein.com/product-recalls/list or https://us.shein.com and click on “Product Recalls” at the bottom of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nUS.Shein.com from November 2025 through July 2026 for about $10"
+    ],
+    "manufacturers": [],
+    "importers": [
+      "SHEIN Distribution Corporation, of Los Angeles, California"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/SHEIN1.png",
+        "caption": "Recalled Baby Rattle and Teether Toy Set"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/SHEIN2_0.png",
+        "caption": "Recalled Baby Rattle and Teether Toy Set in Packaging"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/SHEIN3_0.png",
+        "caption": "Recalled Baby Rattle and Teether Toy Set Packaging with label"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

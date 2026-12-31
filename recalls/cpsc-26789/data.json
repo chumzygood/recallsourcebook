@@ -1,0 +1,87 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26789/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26789/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2026/5Color-Recalls-Childrens-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26789",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-26789",
+    "slug": "cpsc-26789",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26789",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2026/5Color-Recalls-Childrens-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "26789",
+    "event_id": "10992",
+    "title": "5Color Recalls Children’s Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+    "recall_date": "2026-09-24",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-09-24",
+    "report_date_label": "CPSC last publish date",
+    "company": "Hengqin Guangwei Consulting Co., Ltd., dba. 5Color, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "5Color Children’s Bike Helmet and Pads Sets"
+    ],
+    "products": [
+      {
+        "name": "5Color Children’s Bike Helmet and Pads Sets",
+        "description": null,
+        "model": null,
+        "type": "Helmets & Helmet Accessories",
+        "units": "About 324"
+      }
+    ],
+    "description": "This recall involves 5Color-branded bicycle helmet and pads sets. The sets consist of a pink helmet, knee and elbow pads. Only the size small helmets are included in this recall. The helmets are size small (S), fitting a head circumference of about 18 to 22 inches, and have black padding, black straps, a black and a black fit-adjusting knob at the back. “2026/03/20” are included in this recall. “Model No.: YD-001,” “Lot/Ref: YD-260320” and “Date 2026/03/20” are printed on a label on the inside of the helmet and on the product packaging.",
+    "hazards": [
+      "The helmets in the recalled sets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with the impact attenuation, retention system, positional stability, labeling and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury."
+    ],
+    "remedies": [
+      "Consumers should stop using the helmets immediately and contact 5Color for a full refund of the set. Consumers will be asked to destroy the recalled helmet by cutting the straps and email a photo of the destroyed helmet to FiveColorCS@163.com. Consumers should then dispose of the recalled helmet. Consumers may keep the protection pads."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "5Color toll free at 833-382-6461 from 9 a.m. to 2 p.m. CT Monday through Friday or email at FiveColorCS@163.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com in May 2026 for between $25 and $26.",
+      "Hengqin Guangwei Consulting Co., Ltd., dba. 5Color, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/5Color1.jpg",
+        "caption": "Recalled 5Color Helmet and Pads Set"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/5Color2.jpg",
+        "caption": "\"Model No.: YD-001,\" \"Lot/Ref: YD-260320\" and \"Date 2026/03/20\" are printed on a label inside of the Recalled 5Color helmet and on the set's packaging"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

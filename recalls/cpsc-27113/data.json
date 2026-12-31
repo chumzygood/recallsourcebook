@@ -1,0 +1,87 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27113/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27113/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27113",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27113",
+    "slug": "cpsc-27113",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27113",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27113",
+    "event_id": "11083",
+    "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+    "recall_date": "2026-12-03",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-03",
+    "report_date_label": "CPSC last publish date",
+    "company": "Wuhan Youchen'an Network Technology Co., Ltd. dba Yucenan, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers"
+    ],
+    "products": [
+      {
+        "name": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+        "description": null,
+        "model": null,
+        "type": "Hair Dryers",
+        "units": "About 1,000"
+      }
+    ],
+    "description": "This recall involves Sonew One Step Hair Dryer and Styler, model number XR-8801. The hair dryers are black hot air dryer paddle brushes with pink brush bristles. There are three heat settings on the hair dryers. XRUI and the model name XR-8801 are printed on the top of the product packaging.",
+    "hazards": [
+      "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of death or serious injury from electrocution or shock if the hair dryers fall into water while plugged in."
+    ],
+    "remedies": [
+      "Consumers should unplug and stop using the recalled hair dryers immediately and contact Yucenan to receive a full refund. Consumers will be asked to cut the power cord and provide a photo of the destroyed product to SonewRecall@outlook.com."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Yucenan by email at SonewRecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from September 2026 to October 2026 for about $30.",
+      "Wuhan Youchen'an Network Technology Co., Ltd. dba Yucenan, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Sonew1.png?VersionId=OIoPDobwhGCBiVriz_Eq6tAh28vv16Vt",
+        "caption": "Recalled Sonew Hair Dryer and Styler"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Sonew2.png?VersionId=EKbqoTjtw0tiBvtHKSJz56uaOQHynKB0",
+        "caption": "Recalled Sonew Hairdryer Packaging"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27045/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27045/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Fashion-Brand-Apparel-Recalls-QZH-DUAO-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27045",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27045",
+    "slug": "cpsc-27045",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27045",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Fashion-Brand-Apparel-Recalls-QZH-DUAO-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27045",
+    "event_id": "11039",
+    "title": "Fashion Brand Apparel Recalls QZH.DUAO Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear",
+    "recall_date": "2026-10-29",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-29",
+    "report_date_label": "CPSC last publish date",
+    "company": "Xingtai Yunchuang Commerce and Trade Ltd., dba Fashion Brand Apparel Co., of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "QZH.DUAO Children’s Pajama Sets"
+    ],
+    "products": [
+      {
+        "name": "QZH.DUAO Children’s Pajama Sets",
+        "description": null,
+        "model": null,
+        "type": "Nightwear",
+        "units": "About 300"
+      }
+    ],
+    "description": "This recall involves QZH.DUAO pajama sets. The pajama sets consist of short-sleeve tops and matching pants. They were sold in Pink Bow, Pink, Black, Light Blue, Purple, Mint Green, Hot Pink, Pink Bowknot, Blue Bowknot, Pink Strawberry and Pink Bow Flower and in sizes 4-5T through 13-14 years.",
+    "hazards": [
+      "The recalled children’s pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious burn injuries."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled pajama sets immediately and contact Fashion Brand Apparel for a full refund. Consumers will be asked to cut the pajamas in half and email a photo of the destroyed pajama set to qzh.duaoproductrecall@outlook.com to receive the refund. Consumers should then dispose of the destroyed product."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Fashion Brand Apparel at qzh.duaoproductrecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from February 2026 through July 2026 for about $23.",
+      "Xingtai Yunchuang Commerce and Trade Ltd., dba Fashion Brand Apparel Co., of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/QZHDUAO1.png",
+        "caption": "Recalled QZH.DUAO Children's Pajama Sets - Pink Bow"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/QZHDUAO2.png",
+        "caption": "Recalled QZH.DUAO Children's Pajama Sets – Mint Green"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/QZHDUAO3.png",
+        "caption": "Recalled QZH.DUAO Children's Pajama Sets - Blue Bowknot"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

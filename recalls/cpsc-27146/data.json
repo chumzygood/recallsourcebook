@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27146/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27146/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/NIOIIKIT-Recalls-Rocking-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27146",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27146",
+    "slug": "cpsc-27146",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27146",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/NIOIIKIT-Recalls-Rocking-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27146",
+    "event_id": "11111",
+    "title": "NIOIIKIT Recalls Rocking Chairs Due to Risk of Serious Injury or Death from Fall Hazard",
+    "recall_date": "2026-12-17",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-17",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shenzhenyixingchendianzishangwuyouxiangongsi dba NIOIIKIT of China",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "NIOIIKIT Rocking Chairs"
+    ],
+    "products": [
+      {
+        "name": "NIOIIKIT Rocking Chairs",
+        "description": null,
+        "model": null,
+        "type": "Rocking Chair",
+        "units": "About 4,471"
+      }
+    ],
+    "description": "This recall involves NIOIIKIT rocking chairs model number: RC-01, SKU: CZRC-001FN. The chairs come in black, dark gray, green, ivory, khaki, light blue, light gray, olive green, orange, pink and yellow. The rocking chairs have an upholstered seat and back with a black metal frame connecting the seat to two wooden rocking feet. The model number is located on the outer packaging on the chair. If the outer packaging has already been discarded, consumers can check if their chair is included in this recall by looking for the product label on the chair. Any chair without a product label is included in the recall.",
+    "hazards": [
+      "The chairs can collapse during use, posing a risk of serious injury or death from a fall."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled rocking chairs immediately, dispose of them and contact NIOIIKIT for a full refund."
+    ],
+    "injuries": [
+      "Twenty-seven reports of the rocking chairs collapsing while in use. Four injuries have been reported including contusions to the head."
+    ],
+    "consumer_contact": "NIOIIKIT at NIOIIKIT-chair-recall@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from July 2025 through November 2025 for between $100 and $230."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Shenzhenyixingchendianzishangwuyouxiangongsi dba NIOIIKIT of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/NIOIIKIT1.jpg?VersionId=oSuJ0wi8jJy9yVlbqKhbbCYjDbwhLmAZ",
+        "caption": "Recalled NIOIIKIT Rocking Chairs (Black, Ivory, Khaki and Light Blue)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/NIOIIKIT2.jpg?VersionId=ne6jF46r8mziRNANHCAYe21jDAEio5cS",
+        "caption": "Recalled NIOIIKIT Rocking Chairs (Light Gray, Olive Green, Orange and Pink)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/NIOIIKIT3.jpg?VersionId=d5wsDRD38Qd44rksfRYLx_BEy0JTI7z8",
+        "caption": "Recalled NIOIIKIT Rocking Chairs (Label)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

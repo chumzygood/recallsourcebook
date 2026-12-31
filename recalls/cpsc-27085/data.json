@@ -1,0 +1,91 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27085/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27085/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Kakgold-Recalls-4WD-Remote-Controlled-Car-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27085",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27085",
+    "slug": "cpsc-27085",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27085",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Kakgold-Recalls-4WD-Remote-Controlled-Car-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27085",
+    "event_id": "11057",
+    "title": "Kakgold Recalls 4WD Remote-Controlled Car Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+    "recall_date": "2026-11-12",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-12",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shenzhenshi Juteng Lechuang Technology Co., Ltd., dba Kakgold, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Kakgold 4WD Stunt Vehicle Toys"
+    ],
+    "products": [
+      {
+        "name": "Kakgold 4WD Stunt Vehicle Toys",
+        "description": null,
+        "model": null,
+        "type": "Toy Vehicles, Not Specified",
+        "units": "About 294"
+      }
+    ],
+    "description": "This recall involves the Kakgold 4WD stunt vehicles with a remote-control containing button cell and lithium-ion batteries. The toy car has a lime green and blue body, a black chassis and four black wheels with lime green trim and diagonal rollers. The vehicle body features checkered patterns, an “X” design and the words “PRO” and “RACING.” A white hang tag attached to the vehicle body displays “Do Not Twist the Shaft” in red lettering and illustrations marked with red crosses.",
+    "hazards": [
+      "The recalled remote-controlled cars violate the mandatory standard for toys because they contain button cell and lithium-ion batteries in the remote control that can be easily accessed by children, posing a deadly ingestion hazard to children. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death"
+    ],
+    "remedies": [
+      "Consumers should stop using the remote-controlled car toys immediately and contact Kakgold for information on how to receive a full refund. Consumers will be asked to write “RECALLED” on the product and email a photograph showing the product being properly disposed of in the trash to kakrecall@outlook.com.\n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Kakgold by email at kakrecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from July 2026 throughSeptember 2026 for between $34 and $50.",
+      "Shenzhenshi Juteng Lechuang Technology Co., Ltd., dba Kakgold, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Kakgold1.jpg",
+        "caption": "Recalled Kakgold 4WD Stunt Vehicle Toy – packaging front"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Kakgold2.jpg",
+        "caption": "Remote-control containing button cell and lithium-ion batteries"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Kakgold3.jpg",
+        "caption": "Recalled Kakgold 4WD Stunt Vehicle Toy – top view with hang tag"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

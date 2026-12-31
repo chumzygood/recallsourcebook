@@ -1,0 +1,91 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27121/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27121/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27121",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27121",
+    "slug": "cpsc-27121",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27121",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27121",
+    "event_id": "11094",
+    "title": "Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards",
+    "recall_date": "2026-12-10",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-10",
+    "report_date_label": "CPSC last publish date",
+    "company": "Quince, of San Francisco, California",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Electric Stainless-Steel Salt and Pepper Mills"
+    ],
+    "products": [
+      {
+        "name": "Electric Stainless-Steel Salt and Pepper Mills",
+        "description": null,
+        "model": null,
+        "type": "Kitchen Gadgets, Not Elsewhere Classified",
+        "units": "About 9,235"
+      }
+    ],
+    "description": "This recall involves Quince electric, stainless steel salt and pepper mills. The mills were sold individually and in sets of two, measure about 8.42 inches high and about 2.16 inches in diameter and are powered by AAA batteries. The mills have a clear oval-shaped window on the front and a copper-colored grind-adjusting button on the top. “S” or “P” is printed on the top of the mills and “Quince” is printed on the box packaging.",
+    "hazards": [
+      "The recalled electric salt and pepper mills can overheat while in use, posing risk of serious injury from burn and fire hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the mills immediately and contact Quince for a full refund to the original form of payment. Consumers will be asked to write “RECALL” in permanent marker on the front of the mills, to disassemble them and upload a photo of the marked mills in the trash to http://www.Quince.com/recalls."
+    ],
+    "injuries": [
+      "Quince has received 18 reports of the mills overheating. No injuries have been reported."
+    ],
+    "consumer_contact": "Quince at 888-658-8875 from 9 a.m. to 5 p.m. ET Monday through Friday, or email at recalls@quince.com at http://quince.com/recalls or at http://quince.com by clicking on “Product Recall” at the bottom of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nQuince.com from January 2025 through October 2026 for between $35 and $60.",
+      "Quince, of San Francisco, California"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Quince1.png?VersionId=TVYDnXrrjDYEud4PXu1ry25AYhXXzIca",
+        "caption": "Recalled Quince Electric Stainless-Steel Salt and Pepper Mills"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Quince2.png?VersionId=2WV8nqnA0hTXwdGwfzurinZOUK_t4wqX",
+        "caption": "“S” or “P” is printed on the top of the recalled Salt and Pepper Mills."
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Quince3.png?VersionId=tvnKs.EbDg8EPDmEpqvZVZ9Ag83MgBh_",
+        "caption": "“Quince” is printed on the box packaging of the recalled stainless-steel Salt and Pepper Mills"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

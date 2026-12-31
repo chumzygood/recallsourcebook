@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26793/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26793/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2026/Xinan-Home-Recalls-WinxMatrs-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26793",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-26793",
+    "slug": "cpsc-26793",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26793",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2026/Xinan-Home-Recalls-WinxMatrs-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "26793",
+    "event_id": "10994",
+    "title": "Xinan Home Recalls WinxMatrs Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+    "recall_date": "2026-09-24",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-09-24",
+    "report_date_label": "CPSC last publish date",
+    "company": "Huizhou Xiqijun Trading Co., Ltd, dba Xinan Home, of China",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "WinxMatrs Mattresses"
+    ],
+    "products": [
+      {
+        "name": "WinxMatrs Mattresses",
+        "description": null,
+        "model": null,
+        "type": "Mattresses, Not Otherwise Specified",
+        "units": "About 792"
+      }
+    ],
+    "description": "This recall involves WinxMatrs-branded mattresses. The black mattresses are 10 inches thick and were sold in a twin size. They were sold compressed in a box. The size and the brand are printed on the mattress’ sewn-in labels.",
+    "hazards": [
+      "The recalled mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled mattresses immediately and contact Xinan Home for a full refund. Consumers will be asked to destroy the mattress by writing in permanent marker “RECALLED,” on the top surface of the mattress and on the mattress label and send photos of the marked mattress and of the label showing Xinan Home to WinxMatrsMattressRecall@outlook.com."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Xinan Home by email at WinxMatrsMattressRecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from August 2025 through November 2025 for about $120."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Huizhou Xiqijun Trading Co., Ltd, dba Xinan Home, of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Xinan1.png",
+        "caption": "Recalled WinxMatrs Mattress"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Xinan2.png",
+        "caption": "\"WinxMatrs\" is printed on a sewn-in label on the side of the recalled mattress"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Xinan3.png",
+        "caption": "The size is printed on the sewn-in label of the recalled WinxMatrs mattress"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

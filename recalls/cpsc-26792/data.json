@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26792/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26792/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2026/NEWDERY-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-Sold-on-Amazon",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26792",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-26792",
+    "slug": "cpsc-26792",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26792",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2026/NEWDERY-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-Sold-on-Amazon",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "26792",
+    "event_id": "11000",
+    "title": "NEWDERY Power Banks Recalled Due to Fire and Burn Hazards; Risk of Serious Injury; Sold on Amazon",
+    "recall_date": "2026-09-24",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-09-24",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shenzhen Xinkewangda Electronics Co., Ltd., d/b/a NEWDERY, of China",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "NEWDERY power banks"
+    ],
+    "products": [
+      {
+        "name": "NEWDERY power banks",
+        "description": null,
+        "model": null,
+        "type": "Adapter/Power Supply/Charger/Battery",
+        "units": "About 21,380"
+      }
+    ],
+    "description": "This recall involves NEWDERY power banks with model number ZHX-PB22. The power banks are black with yellow cables. The brand name “NEWDERY” is engraved on the front and the model number “ZHX-PB22” is printed on the back.",
+    "hazards": [
+      "The lithium-ion battery in the power banks can explode or ignite, posing fire and burn hazards to consumers."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled power banks immediately and contact NEWDERY for instructions on how to receive a full refund. To receive a refund, consumers will be required to submit a photo of their recalled power bank showing the model number, serial number and the word “recalled” and the consumer’s last name written on the power bank in permanent marker. Consumers will also be required to confirm disposal of the power bank in accordance with applicable laws and regulations before receiving a refund. \n\nNote: Do not throw this lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or in used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact it ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+    ],
+    "injuries": [
+      "NEWDERY has received nine reports of the recalled power banks exploding and igniting, including one report of a serious fire resulting in $2 million in property damage and one report of a burn injury."
+    ],
+    "consumer_contact": "NEWDERY toll-free at 888-256-6673 from 11 a.m. to 7 p.m. ET Monday through Friday, email at support@newdery.com or online at https://www.newdery.com/pages/newdery-power-bank-recalls or go to www.newdery.com and click on “Recall” at the top of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from October 2023 to November 2024 for between $27 and $50."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Shenzhen Xinkewangda Electronics Co., Ltd., d/b/a NEWDERY, of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/NEWDERY1.png",
+        "caption": "Recalled NEWDERY power bank (front)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/NEWDERY2.png",
+        "caption": "Recalled NEWDERY power bank (back)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27116/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27116/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27116",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27116",
+    "slug": "cpsc-27116",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27116",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27116",
+    "event_id": "11080",
+    "title": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards",
+    "recall_date": "2026-12-03",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-03",
+    "report_date_label": "CPSC last publish date",
+    "company": "Fantasia Trading LLC, of Ontario, Canada",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "AnkerWork S500 Portable Conference Speakers"
+    ],
+    "products": [
+      {
+        "name": "AnkerWork S500 Portable Conference Speakers",
+        "description": null,
+        "model": null,
+        "type": "Speakers",
+        "units": "About 14,000"
+      }
+    ],
+    "description": "This recall involves AnkerWork S500 Portable Conference Speakers. The portable conference speakers have a rounded, low-profile design, featuring a black upper surface with a speaker grille, metallic-silver side housing, and four front control buttons. Each unit bears a unique serial number (\"SN\"), and the Model number A3305 printed on the back of the product. Only products with model number A3305 are included in this recall.",
+    "hazards": [
+      "The recalled speakers’ lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled AnkerWork S500 Portable Conference Speakers immediately and contact Fantasia Trading to receive a full cash refund of the original purchase price via PayPal.  Consumers may alternatively receive a gift card in the amount of $249.99, approximately $30 more than the original purchase price, that can be used for the purchase of any Anker, Soundcore or Eufy products. Consumers will need to submit a photo of their recalled speaker showing the model number, serial number and the word “Recalled” written on the speaker in permanent marker.  Consumers will be asked to dispose of the speaker in accordance with applicable laws and regulations before receiving a refund or gift card.   \n \nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+    ],
+    "injuries": [
+      "The firm has received 14 reports of the speakers overheating. No injuries have been reported."
+    ],
+    "consumer_contact": "Fantasia Trading at 800-988-7973 from 9 a.m. to 6 p.m. ET Monday through Friday, email at support@soundcore.com  or online at https://www.soundcore.com/recall3305 or www.soundcore.com and click on “A3305 Conference Speaker Recall” for more information.",
+    "retailers": [
+      "Sold At:\nOnline at Amazon.com, walmart.com, ebay.com, as well as through a limited number of smaller third-party distributors and retailers from December 2022 through August 2024 for about $220."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Fantasia Trading LLC, of Ontario, Canada"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Fantasia1.png?VersionId=_eXKNOZTWNyf9B26hf5ldf15Y2fTrfqy",
+        "caption": "Recalled AnkerWork Portable Conference Speakers"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Fantasia2.jpg?VersionId=1LMFZ0UJQwHYECmAo1Rz.0ltWooHv.vR",
+        "caption": "Recalled AnkerWork S500 Portable Conference Speakers (model name and serial number location)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

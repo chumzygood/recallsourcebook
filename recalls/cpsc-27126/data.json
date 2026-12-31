@@ -1,0 +1,100 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27126/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27126/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27126",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27126",
+    "slug": "cpsc-27126",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27126",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27126",
+    "event_id": "11098",
+    "title": "Trek Bicycle Recalls Marlin Bicycles Due to Risk of Serious Injury from Fall Hazard",
+    "recall_date": "2026-12-10",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-10",
+    "report_date_label": "CPSC last publish date",
+    "company": "Trek Bicycle Corporation, of Waterloo, Wisconsin",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "2026 and 2027 Trek-branded Marlin 4, 5, 6, and 7 Bicycles"
+    ],
+    "products": [
+      {
+        "name": "2026 and 2027 Trek-branded Marlin 4, 5, 6, and 7 Bicycles",
+        "description": null,
+        "model": null,
+        "type": "Bicycles & Accessories",
+        "units": "About 8,730 (In addition, about 1,055 were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves certain model year 2026 and 2027 Trek Marlin 4, 5, 6, and 7 bicycles. The bicycles come in multiple colors. “Trek” is printed on the downtube and “Marlin” is printed on the top tube of the bicycles. To determine if your bicycle is included in this recall, enter the bicycle serial number in the look-up tool at www.trekbikes.com/us/en_US/marlin-recall-inquiry/. The bicycle’s serial number begins with WTU and is located on the bottom bracket near the crankset, underneath the bicycle and between the pedals.",
+    "hazards": [
+      "A crack can form in the head tube of the recalled bicycles, which can allow the fork to separate from the bicycle frame, posing a risk of serious injury from a fall hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled bicycle immediately and bring it to an authorized Trek dealer for a free replacement bicycle of similar value to the original bicycle purchased. Consumers can locate their nearest dealer at https://www.trekbikes.com/us/en_US/store-finder/."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Trek toll-free at 800-373-4594 from 8 a.m. to 6 p.m. CT Monday through Friday, online at https://www.trekbikes.com/us/en_US/recalls or https://www.trekbikes.com/us/en_US/ and click on “Recalls” at the bottom of the page for more information.",
+    "retailers": [
+      "Sold At:\nTrek stores and Trek authorized retailers nationwide and online from June 2026 through October 2026 for between $600 and $1,400."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Trek Bicycle Corporation, of Waterloo, Wisconsin"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "Cambodia"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Trek1.gif?VersionId=20iqswoKDxHzNFy4qYO1cRCtgvqMbvI.",
+        "caption": "Location of Serial Numbers on Recalled Bikes"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Trek2_0.jpg?VersionId=nS9ZiGo6t_ZhLxG7uSxK._HNx5aa1mpS",
+        "caption": "Recalled Trek Marlin 4"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Trek3.gif?VersionId=p1rmAPpyZaatjF4Q6M7_fDt.mdfPzE7e",
+        "caption": "Recalled Trek Marlin 5"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Trek4.gif?VersionId=ywtI4kwtYrXEX4TcFqzq.wRKqIYBakfS",
+        "caption": "Recalled Trek Marlin 6"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Trek5.jpg?VersionId=AMoguLrSIlvlE.T2rd8FQOh3tbcMS9lk",
+        "caption": "Recalled Trek Marlin 7"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

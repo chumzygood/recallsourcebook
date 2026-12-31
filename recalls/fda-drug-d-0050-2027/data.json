@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0050-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0050-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100049",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0050-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0050-2027",
+    "slug": "fda-drug-d-0050-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0050-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100049",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0050-2027",
+    "event_id": "100049",
+    "title": "Heparin Sodium Injection, USP, 5,000 USP Units/mL, 1mL Multi dose vial x 25 vials per carton, Distributed by: Hepalink USA Inc., Langhome, PA 19047-1885.  Carton NDC: NDC 81952-111-06, Vial NDC: 81952-111-01",
+    "recall_date": "2026-10-28",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-10-28",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-10-01",
+    "classification_date": "2026-10-16",
+    "company": "Shenzhen Techdow Pharmaceutical Co., Ltd.",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "HEPARIN SODIUM"
+    ],
+    "generic_names": [
+      "HEPARIN SODIUM"
+    ],
+    "product_names": [
+      "Heparin Sodium Injection, USP, 5,000 USP Units/mL, 1mL Multi dose vial x 25 vials per carton, Distributed by: Hepalink USA Inc., Langhome, PA 19047-1885.  Carton NDC: NDC 81952-111-06, Vial NDC: 81952-111-01"
+    ],
+    "products": [
+      {
+        "name": "Heparin Sodium Injection, USP, 5,000 USP Units/mL, 1mL Multi dose vial x 25 vials per carton, Distributed by: Hepalink USA Inc., Langhome, PA 19047-1885.  Carton NDC: NDC 81952-111-06, Vial NDC: 81952-111-01",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "251,000 1 mL multidose vials"
+      }
+    ],
+    "description": "Heparin Sodium Injection, USP, 5,000 USP Units/mL, 1mL Multi dose vial x 25 vials per carton, Distributed by: Hepalink USA Inc., Langhome, PA 19047-1885.  Carton NDC: NDC 81952-111-06, Vial NDC: 81952-111-01",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Hepalink USA Inc."
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Lack of Assurance of Sterility",
+    "code_info": "Lot# CU03232A, Exp 1/31/2028",
+    "more_code_info": null,
+    "quantity": "251,000 1 mL multidose vials",
+    "distribution": "Nationwide in the USA.",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "19 Gaoxinzhongyi Road, Nanshan District, Shenzhen, N/A, China",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

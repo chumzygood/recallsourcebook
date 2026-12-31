@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0074-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0074-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100128",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0074-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0074-2027",
+    "slug": "fda-drug-d-0074-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0074-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100128",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0074-2027",
+    "event_id": "100128",
+    "title": "Abiraterone Acetate Tablets USP 500 mg, 60-count bottles, Rx only, Distributed by: Glenmark Pharmaceuticals USA, Elmwood Park, NJ 07407, NDC 68462-882-60",
+    "recall_date": "2026-11-04",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-11-04",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-10-09",
+    "classification_date": "2026-10-23",
+    "company": "Glenmark Pharmaceuticals Inc., USA",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "ABIRATERONE ACETATE"
+    ],
+    "generic_names": [
+      "ABIRATERONE ACETATE"
+    ],
+    "product_names": [
+      "Abiraterone Acetate Tablets USP 500 mg, 60-count bottles, Rx only, Distributed by: Glenmark Pharmaceuticals USA, Elmwood Park, NJ 07407, NDC 68462-882-60"
+    ],
+    "products": [
+      {
+        "name": "Abiraterone Acetate Tablets USP 500 mg, 60-count bottles, Rx only, Distributed by: Glenmark Pharmaceuticals USA, Elmwood Park, NJ 07407, NDC 68462-882-60",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "1296 bottles"
+      }
+    ],
+    "description": "Abiraterone Acetate Tablets USP 500 mg, 60-count bottles, Rx only, Distributed by: Glenmark Pharmaceuticals USA, Elmwood Park, NJ 07407, NDC 68462-882-60",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Glenmark Pharmaceuticals Inc., USA"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Labeling: Not Elsewhere Classified",
+    "code_info": "Lot #: 13250135, Exp. Date 11/2027",
+    "more_code_info": null,
+    "quantity": "1296 bottles",
+    "distribution": "Nationwide within the United States",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": null,
+    "firm_location": "619 River Dr, Elmwood Park, NJ, 07407-1317, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

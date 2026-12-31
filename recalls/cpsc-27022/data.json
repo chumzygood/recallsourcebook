@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27022/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27022/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/The-Conqueror-Recalls-Avengers-Medals-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Magnets",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27022",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27022",
+    "slug": "cpsc-27022",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27022",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/The-Conqueror-Recalls-Avengers-Medals-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Magnets",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27022",
+    "event_id": "11019",
+    "title": "The Conqueror Recalls Avengers Medals Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Magnets",
+    "recall_date": "2026-10-08",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-08",
+    "report_date_label": "CPSC last publish date",
+    "company": "Actionary Limited, dba The Conqueror, of New Zealand",
+    "company_note": "CPSC distributor field",
+    "brands": [],
+    "product_names": [
+      "Avengers Infinity Gauntlet Medals"
+    ],
+    "products": [
+      {
+        "name": "Avengers Infinity Gauntlet Medals",
+        "description": null,
+        "model": null,
+        "type": "Other Toys",
+        "units": "About 476"
+      }
+    ],
+    "description": "This recall involves the Avengers Infinity Gauntlet medal. The medal is gold, with colorful gems on the front and comes in a black package marked \"Marvel Avengers\" with Marvel Avengers artwork. The medals are part of the Avengers virtual challenge series. To receive the medal, customers must have completed the Infinity Gauntlet virtual challenge on the Conqueror App.",
+    "hazards": [
+      "The recalled medals violate the mandatory safety standard for magnets because the high-powered magnets may detach, posing a deadly ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death."
+    ],
+    "remedies": [
+      "Consumers should stop using the Avengers Infinity Gauntlet Medal immediately and contact The Conqueror for instructions on receiving a full refund or a replacement medal. Consumers will be asked to cut the ribbon from the medal and write \"RECALLED\" in permanent marker on the medal and ribbon, throw the product away and email a photo of the disposed medal and ribbon to support@theconqueror.events."
+    ],
+    "injuries": [
+      "The firm has received three reports of the magnets detaching."
+    ],
+    "consumer_contact": "The Conqueror toll-free at 833-799-0368 from 9 a.m. to 5 p.m. ET Monday through Friday, by email at support@theconqueror.events, or online at www.theconqueror.events/recall-inf or www.theconqueror.events and click \"Recall\" at the bottom of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nwww.theconqueror.events and through The Conqueror App from March 2026 through May 2026 for about $50."
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [
+      "Actionary Limited, dba The Conqueror, of New Zealand"
+    ],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Conqueror1.png",
+        "caption": "Recalled Avengers Infinity Gauntlet Medal showing faulty magnet"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Conqueror2.png",
+        "caption": "Recalled Avengers Infinity Gauntlet Medal packaging"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

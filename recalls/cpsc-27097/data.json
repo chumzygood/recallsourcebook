@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27097/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27097/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27097",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27097",
+    "slug": "cpsc-27097",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27097",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27097",
+    "event_id": "11072",
+    "title": "Ororo Recalls Rechargeable Lithium-Ion Battery Packs Due to Risk of Serious Injury from Fire and Burn Hazards",
+    "recall_date": "2026-11-19",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-19",
+    "report_date_label": "CPSC last publish date",
+    "company": "Langis LLC, dba ororo, of Las Vegas, Nevada",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Ororo PD10K-Pro Rechargeable Lithium-Ion Battery Packs"
+    ],
+    "products": [
+      {
+        "name": "Ororo PD10K-Pro Rechargeable Lithium-Ion Battery Packs",
+        "description": null,
+        "model": null,
+        "type": "Battery Chargers",
+        "units": "About 269 (In addition, about 24 were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves ororo’s rechargeable lithium-ion battery packs, model PD10K-Pro. The black battery packs have a built-in USB-C cable and a digital display. “ororo” is written on the front of the battery pack. The model and a seven alphanumeric serial number starting with 67U, 685, 686 or 68A is printed on the back.",
+    "hazards": [
+      "The recalled lithium-ion battery packs can overheat, posing a risk of serious injury from fire and burn hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the battery packs immediately and contact ororo for a full refund. Consumers will be asked to go to Ororowear.com/pd10k-pro-recall to register and to receive disposal instructions. Once registered, consumers should dispose of the recalled battery packs in accordance with local and state regulations.  \n\nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+    ],
+    "injuries": [
+      "Ororo has received one report of the battery pack overheating. No injuries have been reported."
+    ],
+    "consumer_contact": "Ororo at 702-751-7639 between 9 a.m. to 6 p.m. ET, Monday through Friday, email at recall@ororowear.com, or online at Ororowear.com/pd10k-pro-recall or Ororowear.com and click on “Recall” for more information.",
+    "retailers": [
+      "Sold Online At:\nOrorowear.com and Amazon.com from September 2026 through October 2026 for about $109."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Langis LLC, dba ororo, of Las Vegas, Nevada"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Ororo1.gif",
+        "caption": "Recalled Ororo PD10K-Pro Rechargeable Lithium-ion Battery Pack"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Ororo2.gif",
+        "caption": "\"PD10K-Pro\" and a seven alphanumeric serial number starting with 67U, 685, 686 or 68A is printed on the back of the recalled Ororo battery packs"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

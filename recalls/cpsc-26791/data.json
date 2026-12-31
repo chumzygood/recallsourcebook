@@ -1,0 +1,90 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26791/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-26791/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2026/The-Blue-Cactus-Company-Reclining-Chair-Battery-Packs-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26791",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-26791",
+    "slug": "cpsc-26791",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26791",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2026/The-Blue-Cactus-Company-Reclining-Chair-Battery-Packs-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "26791",
+    "event_id": "10997",
+    "title": "The Blue Cactus Company Reclining Chair Battery Packs Recalled Due to Fire and Burn Hazards; Sold on Amazon",
+    "recall_date": "2026-09-24",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-09-24",
+    "report_date_label": "CPSC last publish date",
+    "company": "Go North Rocket 28 AB, of Sweden",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "The Blue Cactus Company 2500 mAh Battery Packs for Reclining Chairs"
+    ],
+    "products": [
+      {
+        "name": "The Blue Cactus Company 2500 mAh Battery Packs for Reclining Chairs",
+        "description": null,
+        "model": null,
+        "type": "Adapter/Power Supply/Charger/Battery",
+        "units": "About 51,000"
+      }
+    ],
+    "description": "This recall involves The Blue Cactus Company Reclining Chair 2500 mAh battery packs with model number RWX-RBP02.  The battery packs are black with the brand logo and brand name of \"The Blue Cactus Company\" imprinted on the front. The recalled battery packs can be identified by the model number RWX-RBP02 printed on the rear of the product and were designed to be used with various brands of reclining chairs. \n\nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or in used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact it ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+    "hazards": [
+      "The lithium-ion battery in the recalled battery packs can overheat, posing fire and burn hazards to consumers."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled battery packs immediately and contact The Blue Cactus Company for a replacement battery pack."
+    ],
+    "injuries": [],
+    "consumer_contact": "The Blue Cactus Company by email at recall@thebluecactuscompany.com or online at https://www.thebluecactuscompany.com/ and click on \"Important Recall Information\" to learn more.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from May 2023 through July 2026 for about $105."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Go North Rocket 28 AB, of Sweden"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/BlueCactus1.jpg",
+        "caption": "Front View of Recalled The Blue Cactus Company Battery Pack"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/BlueCactus2.jpg",
+        "caption": "Rear View of Recalled The Blue Cactus Company Battery Pack"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/BlueCactus3.png",
+        "caption": "Rear View of Recalled The Blue Cactus Company Battery Pack"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

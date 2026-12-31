@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0874-2026/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0874-2026/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99903",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0874-2026%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0874-2026",
+    "slug": "fda-drug-d-0874-2026",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0874-2026%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99903",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0874-2026",
+    "event_id": "99903",
+    "title": "FOCUS PI Hypromellose 0.7% Formula, 0.3 FL O (10 mL) per vial, STERILE, Manufactured for: Covalent Management, Inc., Manassas, VA 20109.  NDC: 82724-007-19",
+    "recall_date": "2026-10-07",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-10-07",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-09-17",
+    "classification_date": "2026-09-28",
+    "company": "Aurolab Trust",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "FOCUS PI"
+    ],
+    "generic_names": [
+      "HYPROMELLOSE EYE DROPS 0.7%"
+    ],
+    "product_names": [
+      "FOCUS PI Hypromellose 0.7% Formula, 0.3 FL O (10 mL) per vial, STERILE, Manufactured for: Covalent Management, Inc., Manassas, VA 20109.  NDC: 82724-007-19"
+    ],
+    "products": [
+      {
+        "name": "FOCUS PI Hypromellose 0.7% Formula, 0.3 FL O (10 mL) per vial, STERILE, Manufactured for: Covalent Management, Inc., Manassas, VA 20109.  NDC: 82724-007-19",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "25,220 bottles"
+      }
+    ],
+    "description": "FOCUS PI Hypromellose 0.7% Formula, 0.3 FL O (10 mL) per vial, STERILE, Manufactured for: Covalent Management, Inc., Manassas, VA 20109.  NDC: 82724-007-19",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "COVALENT MEDICAL"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Lack of Assurance of Sterility",
+    "code_info": "Batch# 6B093FI, Exp. 04/01/28; Batch# 6F511F1, Exp. 05/15/28",
+    "more_code_info": null,
+    "quantity": "25,220 bottles",
+    "distribution": "VA",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "1 Sivagangai Main Road, Madurai, N/A, India",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

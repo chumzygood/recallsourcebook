@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0113-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0113-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100172",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0113-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0113-2027",
+    "slug": "fda-drug-d-0113-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0113-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100172",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0113-2027",
+    "event_id": "100172",
+    "title": "Atorvastatin Calcium Tablets, USP, 40mg, 1000 tablets per bottle, Rx only, Manufactured by: MSL Laboratories Private Limited, Telangana - 509228, India; Distributed by: Novadoz Pharmaceuticals LLC, Piscataway, NJ 08854-3714.  NDC: 72205-024-99",
+    "recall_date": "2026-11-04",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-11-04",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-10-21",
+    "classification_date": "2026-10-29",
+    "company": "MSN Laboratories Private Limited (Formulations Division, Unit-II)",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "ATORVASTATIN CALCIUM"
+    ],
+    "generic_names": [
+      "ATORVASTATIN CALCIUM"
+    ],
+    "product_names": [
+      "Atorvastatin Calcium Tablets, USP, 40mg, 1000 tablets per bottle, Rx only, Manufactured by: MSL Laboratories Private Limited, Telangana - 509228, India; Distributed by: Novadoz Pharmaceuticals LLC, Piscataway, NJ 08854-3714.  NDC: 72205-024-99"
+    ],
+    "products": [
+      {
+        "name": "Atorvastatin Calcium Tablets, USP, 40mg, 1000 tablets per bottle, Rx only, Manufactured by: MSL Laboratories Private Limited, Telangana - 509228, India; Distributed by: Novadoz Pharmaceuticals LLC, Piscataway, NJ 08854-3714.  NDC: 72205-024-99",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "13,296 1,000-count bottles"
+      }
+    ],
+    "description": "Atorvastatin Calcium Tablets, USP, 40mg, 1000 tablets per bottle, Rx only, Manufactured by: MSL Laboratories Private Limited, Telangana - 509228, India; Distributed by: Novadoz Pharmaceuticals LLC, Piscataway, NJ 08854-3714.  NDC: 72205-024-99",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Novadoz Pharmaceuticals LLC"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Presence of Foreign Tablets/Capsules",
+    "code_info": "Lot: DRF09618A, Exp 08-31-2029, DRG02110A, Exp 01-31-2030.",
+    "more_code_info": null,
+    "quantity": "13,296 1,000-count bottles",
+    "distribution": "Nationwide in the USA.",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "Survey # 1277, 1319-1324, Nandigama (Village & Mandal), Rangareddy District, N/A, India",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

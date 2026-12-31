@@ -1,0 +1,89 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27016/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27016/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/DR-Power-Equipment-Recalls-Pilot-and-Premier-Trimmer-Mowers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27016",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27016",
+    "slug": "cpsc-27016",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27016",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/DR-Power-Equipment-Recalls-Pilot-and-Premier-Trimmer-Mowers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27016",
+    "event_id": "11018",
+    "title": "DR Power Equipment Recalls Pilot and Premier Trimmer Mowers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "recall_date": "2026-10-08",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-08",
+    "report_date_label": "CPSC last publish date",
+    "company": "Generac Power Systems Inc., of Waukesha, Wisconsin",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "DR Power Equipment Pilot and Premier Trimmer Mowers"
+    ],
+    "products": [
+      {
+        "name": "DR Power Equipment Pilot and Premier Trimmer Mowers",
+        "description": null,
+        "model": null,
+        "type": "Lawn Mowers, Not Specified",
+        "units": "About 42,860 (In addition, about 340 were sold in Canada)"
+      }
+    ],
+    "description": "This recall involves DR Power Equipment Pilot and Premier walk-behind trimmer mowers. The trimmer mowers are orange and black and have the DR Power logo on the top of the motor and on the top of the frame above the cutter head. The trimmer mowers are labeled \"Premier\" or \"Pro\" on the side of the frame. The model numbers are printed on a label located on the side of the product's frame. Recalled model numbers and product description, which include all serial numbers, are listed below. Model Number Product Description Serial Number Range T4X1076DMN DR TRIMMER PILOT 7.6 FPT DR MS All T4X1076DMNR DR TRIMMER PILOT 7.6 FPT DR MS RECON All T4X1076DMNSD DR TRIMMER PILOT 7.6 FPT DR MS SD All T4X1176DMN DR TRIMMER PILOT 7.6 FPT DR MS All T4X1176DMN-1 DR TRIMMER PILOT 7.6 FPT DR MS All T4X1176DMNR DR TRIMMER PILOT 7.6 FPT DR MS RECON All TR43076DMN DR TRIMMER PREMIER 7.6 FPT DR MS All TR43076DMNR DR TRIMMER PREMIER 7.6 FPT DR MS RECON All",
+    "hazards": [
+      "Grass and debris can accumulate in the trimmer mowers and ignite, posing a risk of serious injury or death from fire and burn hazards."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled trimmer mowers immediately and contact DR Power Equipment for a free repair kit. If consumers have concerns about installing the repair kit, contact DR Power Equipment to schedule a free repair installation from an authorized dealer."
+    ],
+    "injuries": [
+      "The firm has received 19 reports of incidents involving the trimmer mowers catching fire, including two reports of minor injuries such as blisters on hands and feet."
+    ],
+    "consumer_contact": "DR Power Equipment toll-free at 800-854-3194 from 8:30 a.m. to 5 p.m. ET Monday through Friday, email at recall@drpower.com or online at http://drpower.com/recalls or www.drpower.com and click \"Product Recalls\" at the bottom of the page for more information.",
+    "retailers": [
+      "Sold At:\nAce, TSC, Bomgaars, other home improvement, hardware and independent power equipment stores nationwide and online at drpower.com from November 2022 through July 2026 for between $380 to $550."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Generac Power Systems Inc., of Waukesha, Wisconsin"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "United State",
+      "Vietnam"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/DR1.png",
+        "caption": "Recalled DR Power Pilot Trimmer Mower - model T4X1076DMN"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/DR2.png",
+        "caption": "Recalled DR Power Premier Trimmer Mower - model TR43076DMN"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

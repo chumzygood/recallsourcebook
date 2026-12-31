@@ -1,0 +1,84 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27145/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27145/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27145",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27145",
+    "slug": "cpsc-27145",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27145",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27145",
+    "event_id": "11105",
+    "title": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+    "recall_date": "2026-12-17",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-17",
+    "report_date_label": "CPSC last publish date",
+    "company": "Guangzhou Lichengbei Battery Technology Co., Ltd., dba LiCB, of China",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "LiCB Lithium CR1225 Button Cell and CR1632 Coin 3V Batteries"
+    ],
+    "products": [
+      {
+        "name": "LiCB Lithium CR1225 Button Cell and CR1632 Coin 3V Batteries",
+        "description": null,
+        "model": null,
+        "type": "Adapter/Power Supply/Charger/Battery",
+        "units": "About 107,701 (including about 94,000 that were previously recalled on May 14, 2026)"
+      }
+    ],
+    "description": "This recall involves LiCB-branded lithium button cell and coin batteries. The 3V batteries are silver. The CR1225 batteries were sold in a single pack of five batteries and the CR1632 batteries were sold as two packs, each with five batteries. The brand name, “LiCB” and either “CR1225” or “CR1632” are embossed on the battery and printed on the product packaging.",
+    "hazards": [
+      "The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death."
+    ],
+    "remedies": [
+      "Consumers should stop using the batteries immediately, place them in an area that children cannot access and contact LiCB for a full refund. Consumers should dispose of the batteries according to local hazardous waste guidelines.   \n\n\nNote: Button cell and coin batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "LiCB by email at LiCBCoinBatteryrecall@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from May 2026 through September 2026 for between $4 and $7."
+    ],
+    "manufacturers": [
+      "Guangzhou Lichengbei Battery Technology Co., Ltd., dba LiCB, of China"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/LiCB1.png?VersionId=Wo5pqzI9qtpj8BS0UJSjmu8R9VW9cCjP",
+        "caption": "Recalled LiCB CR1225 and CR1632 3V Batteries"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

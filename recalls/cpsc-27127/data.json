@@ -1,0 +1,95 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27127/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27127/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27127",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27127",
+    "slug": "cpsc-27127",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27127",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27127",
+    "event_id": "11091",
+    "title": "Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+    "recall_date": "2026-12-10",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-10",
+    "report_date_label": "CPSC last publish date",
+    "company": "Wuhan Minfan E-commerce Co., Ltd., dba Min Deal, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets"
+    ],
+    "products": [
+      {
+        "name": "Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+        "description": null,
+        "model": null,
+        "type": "Headgear or Helmets",
+        "units": "About 268"
+      }
+    ],
+    "description": "This recall involves FIODAY-branded bicycle helmet and pads sets. The sets consist of a helmet, knee pads, and elbow pads. Only the bicycle helmets are subject to this recall. The helmets were sold in white with pink flowers and in blue with dinosaurs, and in size small (S), fitting a head circumference of about 17 to 19.7 inches. The helmets have black padding, black straps, a black and red buckle and a red and black fit-adjusting knob at the back. The size is printed on sticker inside the helmet, and “X004YJZYW3” or “X004YK9TTV” is printed on the product packaging.",
+    "hazards": [
+      "The bicycle helmets in the recalled sets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with impact attenuation, positional stability, labeling and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury."
+    ],
+    "remedies": [
+      "Consumers should stop using the helmets immediately and contact Min Deal for a full refund. Consumers will be asked to destroy the helmet by cutting the straps and send a photo of the destroyed helmet to FIODAYrecall@outlook.com. Consumers should then dispose of the recalled product. Consumers can continue using the knee and elbow pads."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Min Deal by email FIODAYrecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com in August 2026 for between $25 and $30.",
+      "Wuhan Minfan E-commerce Co., Ltd., dba Min Deal, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Min1.png?VersionId=SrDH4HBXb9a4j_z6SrVJTdWDlYid60WQ",
+        "caption": "Recalled FIODAY children’s bicycle helmet - white with pink flowers"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Min2.png?VersionId=_LhcUXP8kXdc221.FuabByLf7LCDOF5v",
+        "caption": "Recalled FIODAY children’s bicycle helmet - blue with dinosaurs"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Min3.jpg?VersionId=CqDRYy3zZm9bpdZ3zBUSW6nz40gipTYY",
+        "caption": "Size “S” is printed on a sticker inside the recalled FIODAY children’s bicycle helmet."
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Min4.png?VersionId=iqPYhLAKhE674r.6KVKstMmDBg4QR9Kv",
+        "caption": "X004YJZYW3 or X004YK9TTV is printed on a label of the recalled FIODAY children’s bicycle helmet packaging."
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

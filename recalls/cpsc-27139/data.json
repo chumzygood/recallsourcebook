@@ -1,0 +1,83 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27139/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27139/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27139",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27139",
+    "slug": "cpsc-27139",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27139",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27139",
+    "event_id": "11112",
+    "title": "BAYUE-AC Recalls Roll-up Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+    "recall_date": "2026-12-17",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-17",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shanxi Yugao E-Commerce Co., Ltd., dba BAYUE-AC, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Bayue Roll-up Bamboo Blinds"
+    ],
+    "products": [
+      {
+        "name": "Bayue Roll-up Bamboo Blinds",
+        "description": null,
+        "model": null,
+        "type": "Blinds, Shades & Cords",
+        "units": "About 890"
+      }
+    ],
+    "description": "This recall involves Bayue Roll-Up Bamboo Blinds, model ZL-26721-12. The blinds were sold in coffee, natural, maroon, carbonized and black and in sizes ranging from 28 to 65 inches wide and 40 to 63 inches high. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail, and cords used to raise and lower the blinds. The blinds do not have any labels.",
+    "hazards": [
+      "The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings"
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled blinds immediately and contact BAYUE-AC for a full refund. Consumers will be asked to destroy the blinds by cutting the cords and writing “RECALLED” on the blinds’ headrail in permanent marker. A photo of the destroyed product should be sent to bayueproductrecall@163.com. Consumers should then dispose of the product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "BAYUE-AC by email at bayueproductrecall@163.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from February 2024 through October 2026 for between $20 and $35.",
+      "Shanxi Yugao E-Commerce Co., Ltd., dba BAYUE-AC, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/BAYUE-AC1.jpg?VersionId=UTpFRW5N8GW_Ixf.FK5lcptqM8L_PzWD",
+        "caption": "Recalled Bayue Roll-up Bamboo Blind"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

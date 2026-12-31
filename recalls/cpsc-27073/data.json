@@ -1,0 +1,86 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27073/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27073/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-BMX-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Federal-Requirements-for-Bicycles",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27073",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27073",
+    "slug": "cpsc-27073",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27073",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-BMX-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Federal-Requirements-for-Bicycles",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27073",
+    "event_id": "11056",
+    "title": "Sanven Technology Recalls Vevor BMX Bicycles Due to Risk of Serious Injury or Death from Crash Hazard; Violate Federal Requirements for Bicycles",
+    "recall_date": "2026-11-05",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-05",
+    "report_date_label": "CPSC last publish date",
+    "company": "Sanven Technology Ltd., Rancho Cucamonga, California.",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Vevor BMX Bicycles"
+    ],
+    "products": [
+      {
+        "name": "Vevor BMX Bicycles",
+        "description": null,
+        "model": null,
+        "type": "Minibikes or Trail Bikes",
+        "units": "About 1,950"
+      }
+    ],
+    "description": "This recall involves Vevor-branded 20-inch and 24-inch BMX bicycles, models SS24001 and SS24002. The model numbers are printed on the product packaging.  The bicycles were sold in black. The Vevor logo is printed across the downtube of the frame on the bikes.",
+    "hazards": [
+      "The bicycles violate the mandatory safety regulation for bicycles, because they are not equipped with a chain guard. Loose clothing can get entrapped in the chain drive, posing a risk of serious injury or deadly crash hazard. In addition, the bicycles do not comply with the labeling requirements."
+    ],
+    "remedies": [
+      "Consumers should stop using the BMX bicycles immediately and contact Sanven Technology for a free repair kit. Consumers will be shipped free chain guards, with detailed installation tutorials and provided with after-sales support (such as customer service email) to help solve any issues arising during self-installation."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Sanven Technology by email at recalling@vevor.com, or online at https://www.vevor.com/pages/Vevor-BMX-Bicycles-Recall or www.vevor.com and click “Recall” at the top of the page for more information.",
+    "retailers": [
+      "Vevorstores nationwide and online at www.vevor.com from October 2024 through April 2026 for between $152 and $188."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Sanven Technology Ltd., Rancho Cucamonga, California."
+    ],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Sanven1.jpg",
+        "caption": "Recalled VEVOR BMX Bike, 24-Inch Wheel Freestyle Bike"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Sanven2.jpg",
+        "caption": "Recalled VEVOR BMX Bike, 20-Inch Wheel Freestyle Bike"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

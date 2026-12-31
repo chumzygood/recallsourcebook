@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0201-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0201-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100396",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0201-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0201-2027",
+    "slug": "fda-drug-d-0201-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0201-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100396",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0201-2027",
+    "event_id": "100396",
+    "title": "Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2%), Net Wt 4.2 OZ (119 g),  Dist: Kobayashi Consumer Products, LCC, PO Box 1191, Dayton, GA 30722, (119) NDC 52389-752-02.",
+    "recall_date": "2026-12-16",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-12-16",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-11-12",
+    "classification_date": "2026-12-07",
+    "company": "Kobayashi America Manufacturing, LLC",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "PSORIASIN"
+    ],
+    "generic_names": [
+      "COAL TAR"
+    ],
+    "product_names": [
+      "Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2%), Net Wt 4.2 OZ (119 g),  Dist: Kobayashi Consumer Products, LCC, PO Box 1191, Dayton, GA 30722, (119) NDC 52389-752-02."
+    ],
+    "products": [
+      {
+        "name": "Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2%), Net Wt 4.2 OZ (119 g),  Dist: Kobayashi Consumer Products, LCC, PO Box 1191, Dayton, GA 30722, (119) NDC 52389-752-02.",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "136656 units"
+      }
+    ],
+    "description": "Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2%), Net Wt 4.2 OZ (119 g),  Dist: Kobayashi Consumer Products, LCC, PO Box 1191, Dayton, GA 30722, (119) NDC 52389-752-02.",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Kobayashi Healthcare International, Inc."
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "cGMP regulations",
+    "code_info": "Lot#: 066E5, 068E5, Exp 4/30/2027; 149G5, Exp 6/30/2027; 080L5, Exp 10/31/2027; 081L5, Exp 11/30/2027; 205M5, 206M5, Exp 12/31/2027; 100A6, Exp 2/29/2028; 051F6, 243E6, 108F6, Exp 5/31/2028",
+    "more_code_info": null,
+    "quantity": "136656 units",
+    "distribution": "USA Nationwide",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "245 Kraft Dr, Dalton, GA, 30721-1502, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

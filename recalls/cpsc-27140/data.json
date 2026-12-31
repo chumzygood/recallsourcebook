@@ -1,0 +1,96 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27140/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27140/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Bashert-Recalls-Greaton-Treaton-and-Nutan-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27140",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27140",
+    "slug": "cpsc-27140",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27140",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Bashert-Recalls-Greaton-Treaton-and-Nutan-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27140",
+    "event_id": "11103",
+    "title": "Bashert Recalls Greaton, Treaton and Nutan Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+    "recall_date": "2026-12-17",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-17",
+    "report_date_label": "CPSC last publish date",
+    "company": "Bashert of the USA Inc., dba Bashert, of Brooklyn, New York",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "Bashert’s Greaton, Treaton and Nutan Mattresses"
+    ],
+    "products": [
+      {
+        "name": "Bashert’s Greaton, Treaton and Nutan Mattresses",
+        "description": null,
+        "model": null,
+        "type": "Nonbaby Mattresses",
+        "units": "About 135"
+      }
+    ],
+    "description": "This recall involves Bashert’s Greaton, Treaton and Nutan mattresses. The mattresses are blue, gray or white and between 4-inchesand 9-inches thick. They were sold compressed in a box in six different sizes: full XL (80 inches by 54 inches), queen (80 inches by 60 inches) California king (84 inches by 72 inches), and three non-standard sizes (72 inches by 36 inches, 75 inches by 30 inches and 80 inches by 34 inches.) “Prototype ID 914382” is printed on a sewn-in white, side mattress label.",
+    "hazards": [
+      "The mattresses violate the mandatory flammability standard for mattresses, posing a risk of serious injury or death from fire."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled mattresses immediately and contact Bashert for a full refund. Consumers will be asked to destroy the mattress by writing in permanent marker “RECALLED,” on the mattress’ top surface and send a photo of the marked mattress to BashertMattressRecall@gmail.com. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Bashert at 800-209-3217 from 10 a.m. to 4 p.m. ET Monday through Thursday, email at BashertMattressRecall@gmail.com or online at https://continentalsleep.com/pages/recall or https://continentalsleep.com/ and click “Recall Information” at the bottom of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from July 2025 through May 2026 for between $94 and $192."
+    ],
+    "manufacturers": [
+      "Bashert of the USA Inc., dba Bashert, of Brooklyn, New York"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "U.S."
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Bashert1.png?VersionId=n8K2FWAP63zxvXnQHe5SpwrBRjghYoXE",
+        "caption": "Recalled Treaton or Nutan Mattress"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Bashert2.png?VersionId=ZX._.zmVJnpNhyP_goBCwJtyRtlQjYKt",
+        "caption": "Recalled Greaton Mattress"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Bashert3.png?VersionId=j2CacTxBaDkZMi5eLLXZITXbnZpmnMSB",
+        "caption": "Recalled Treaton Mattress"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Bashert4.png?VersionId=czGjgdLMPLvakAY1Cisw2T5DB3Nukm1H",
+        "caption": "“Prototype ID 914382” is printed on a sewn-in label of the Greaton, Treaton and Nutan recalled mattresses."
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

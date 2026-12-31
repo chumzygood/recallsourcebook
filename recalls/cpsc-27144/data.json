@@ -1,0 +1,84 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27144/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27144/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Guangdong-Global-Lihua-Technology-Group-Recalls-Anrli-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27144",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27144",
+    "slug": "cpsc-27144",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27144",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Guangdong-Global-Lihua-Technology-Group-Recalls-Anrli-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27144",
+    "event_id": "11109",
+    "title": "Guangdong Global Lihua Technology Group Recalls Anrli Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+    "recall_date": "2026-12-17",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-17",
+    "report_date_label": "CPSC last publish date",
+    "company": "Guangdonghuanqiulihuakejijingsi (Guangdong Global Lihua Technology Group Co., Ltd.), of China",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Anrli Youth All-Terrain Vehicles (ATVs)"
+    ],
+    "products": [
+      {
+        "name": "Anrli Youth All-Terrain Vehicles (ATVs)",
+        "description": null,
+        "model": null,
+        "type": "All Terrain Vehicles (ATVs)",
+        "units": "About 224"
+      }
+    ],
+    "description": "This recall involves Anrli Youth 36V 500W Electric All-Terrain Vehicles (ATVs), sold under Wayfair SKU ARCI1106. The youth ATVs come in black, red and blue. The youth ATVs do not have any distinguishing labels.",
+    "hazards": [
+      "The recalled youth ATVs violate the federal mandatory ATV safety standard posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard.  \n\n\nAdditionally, the youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety, and include free rider training, dissemination of safety information, age recommendations and other safety measures."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled youth ATVs immediately and contact Guangdong Global Lihua Technology Group for a full refund. Consumers will be asked to call 917-216-4138 or contact wylewa@163.com to register for the recall and receive instructions on how to return the recalled ATVs, which includes free ATV pick up and transportation."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Guangdong Global Lihua Technology Group at 917-216-4138 from 9 a.m. to 5 p.m. ET Monday through Friday or email wylewa@163.com.",
+    "retailers": [
+      "Sold Online At:\nWayfair.com from July 2025 through May 2026 for about $570."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Guangdonghuanqiulihuakejijingsi (Guangdong Global Lihua Technology Group Co., Ltd.), of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Guangdong1.jpg?VersionId=_jEyDZflYVmS2kxXXpvYHBrJW8T4GhKa",
+        "caption": "Recalled Anrli Youth ATV, SKU ARCI1106 (red)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

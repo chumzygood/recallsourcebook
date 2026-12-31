@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0185-2027/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0185-2027/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100208",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0185-2027%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0185-2027",
+    "slug": "fda-drug-d-0185-2027",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0185-2027%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100208",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0185-2027",
+    "event_id": "100208",
+    "title": "Famotidine Injection, 200 mg per 50 mL (4 mg per mL), 1 x 50 mL Multi-Dose Vial, For Intravenous Use, Rx only, Sterile, Mfd. for SAGENT Pharmaceuticals, Schaumburg, IL 60173.  NDC: 25021-756-50",
+    "recall_date": "2026-11-11",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-11-11",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-10-22",
+    "classification_date": "2026-11-17",
+    "company": "Sagent Pharmaceuticals",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "FAMOTIDINE"
+    ],
+    "generic_names": [
+      "FAMOTIDINE"
+    ],
+    "product_names": [
+      "Famotidine Injection, 200 mg per 50 mL (4 mg per mL), 1 x 50 mL Multi-Dose Vial, For Intravenous Use, Rx only, Sterile, Mfd. for SAGENT Pharmaceuticals, Schaumburg, IL 60173.  NDC: 25021-756-50"
+    ],
+    "products": [
+      {
+        "name": "Famotidine Injection, 200 mg per 50 mL (4 mg per mL), 1 x 50 mL Multi-Dose Vial, For Intravenous Use, Rx only, Sterile, Mfd. for SAGENT Pharmaceuticals, Schaumburg, IL 60173.  NDC: 25021-756-50",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "1,720 vials"
+      }
+    ],
+    "description": "Famotidine Injection, 200 mg per 50 mL (4 mg per mL), 1 x 50 mL Multi-Dose Vial, For Intravenous Use, Rx only, Sterile, Mfd. for SAGENT Pharmaceuticals, Schaumburg, IL 60173.  NDC: 25021-756-50",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Sagent Pharmaceuticals"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Presence of Particulate Matter",
+    "code_info": "Lot#  E243A001; Exp. 02/28/2027",
+    "more_code_info": null,
+    "quantity": "1,720 vials",
+    "distribution": "US Nationwide",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "1515 E Woodfield Rd Ste 1100, Schaumburg, IL, 60173-6067, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

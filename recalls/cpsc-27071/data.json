@@ -1,0 +1,83 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27071/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27071/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Kikea-Store-Recalls-X-VESOLJE-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27071",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27071",
+    "slug": "cpsc-27071",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27071",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Kikea-Store-Recalls-X-VESOLJE-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27071",
+    "event_id": "11047",
+    "title": "Kikea Store Recalls X-VESOLJE Nursing Pillows Due to Risk of Serious Injury or Death from Suffocation; Violate Mandatory Standards for Nursing Pillows",
+    "recall_date": "2026-11-05",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-05",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shenzhen Yiyi Jiajia Trading Co., Ltd., doing business asKikea Store, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "X-VESOLJE Nursing Pillows"
+    ],
+    "products": [
+      {
+        "name": "X-VESOLJE Nursing Pillows",
+        "description": null,
+        "model": null,
+        "type": "Infant Bedding- Blankets, Pads, Pillows, Sheets, Etc",
+        "units": "About 19,596"
+      }
+    ],
+    "description": "This recall involves X-VESOLJE Nursing Pillows, model number NP001. The nursing pillows are C-shaped and sold in white with leaves pattern, dark brown with multicolored feather pattern and multicolored puzzle piece pattern. There are no markings or labels on the product.",
+    "hazards": [
+      "The recalled nursing pillows violate the mandatory safety standards for nursing pillows because they can obstruct an infant’s breathing, posing a serious risk of injury or death from suffocation."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled nursing pillows immediately and contact Kikea Store for a full refund. Consumers will be asked to cut the pillow in half after confirming the recalled pillow with the firm and send a photo of the destroyed pillow to zsally929@gmail.com. Consumers should then dispose of the product."
+    ],
+    "injuries": [
+      "None reported."
+    ],
+    "consumer_contact": "Kikea Store by email at zsally929@gmail.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from April 2025 through June 2026 for between $24 and $34.",
+      "Shenzhen Yiyi Jiajia Trading Co., Ltd., doing business asKikea Store, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Kikea1.png",
+        "caption": "Recalled X-VESOLJE Nursing Pillow – in white with leaves pattern, dark brown with multicolored feather pattern and multicolored puzzle piece pattern"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

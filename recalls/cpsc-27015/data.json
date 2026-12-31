@@ -1,0 +1,96 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27015/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27015/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Giant-Bicycle-Recalls-LED-Light-Keys-Included-with-SureLock-Bike-Lock-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27015",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27015",
+    "slug": "cpsc-27015",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27015",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Giant-Bicycle-Recalls-LED-Light-Keys-Included-with-SureLock-Bike-Lock-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27015",
+    "event_id": "11021",
+    "title": "Giant Bicycle Recalls LED-Light Keys Included with SureLock Bike Lock Sets Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Button Cell Batteries",
+    "recall_date": "2026-10-08",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-08",
+    "report_date_label": "CPSC last publish date",
+    "company": "Giant Bicycle, Inc., of Newbury Park, California",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "LED-light bike lock keys"
+    ],
+    "products": [
+      {
+        "name": "LED-light bike lock keys",
+        "description": null,
+        "model": null,
+        "type": "Locks (Combination/Key)",
+        "units": "About 3,630 (In addition, 1,395 in Canada)"
+      }
+    ],
+    "description": "This recall involves Giant Bicycle-branded black-and-white LED-light bike lock keys that were included as part of a pre-keyed SureLock bicycle lock set that includes a bike lock and two-or-four keys without an LED-light (depending on the model). Only LED-light bike lock keys manufactured after March 2023 are included in this recall. The list of affected serial numbers is included in the table below. Serial numbers are located on the underside of the bike lock, as shown in the last picture above. Name Serial number From To SURELOCK PROTECTOR 1 DT 00000 2303 00000 2607 SURELOCK PROTECTOR 1 STD 00001 2303 00001 2607 SURELOCK PROTECTOR 1 LS 00002 2303 00002 2607 SURELOCK FLEX KEY COIL 15 00010 2303 00010 2607 SURELOCK FLEX KEY COIL 12 00011 2303 00011 2607 SURELOCK FLEX KEY 15 00013 2303 00013 2607 SURELOCK FLEX KEY 12 00014 2303 00014 2607 GIANT SURELOCK FLEX KEY COIL 12 00065 2303 00065 2607 GIANT SURELOCK FLEX KEY COIL 15 00066 2303 00066 2607",
+    "hazards": [
+      "The LED-light key that was included with certain SureLock Bicycle Lock sets violates the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard.  Additionally, the packaging and product do not have the warnings required under Reese's Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled LED-light key that was included with certain SureLock Bicycle Lock sets immediately and contact Giant Bicycle for a $5 refund. Consumers will be asked to bring the LED key to an authorized Giant retailer to participate in the recall and receive the refund. When returning the LED-light key to a retailer, consumers will be required to bring either the complete bicycle lock purchase or a picture of the serial number on the bicycle lock in order to verify the serial number is in the scope of the recall. Consumers may continue to use the bicycle lock and non-LED-light keys included with the SureLock Bicycle Lock sets. Note: Button and Coin cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Giant Bicycle at 866 458-2555 from 8 a.m. to 5 p.m. PT Monday through Friday, email at Recall@GiantBicycle.com, or online at https://www.giant-bicycles.com/us/recall-information or https://www.giant-bicycles.com/ and click \"Recall Information\" at the bottom of the page for more information.",
+    "retailers": [
+      "Sold At:\nGiant Bicycle authorized stores nationwide and online at https://www.giant-bicycles.com/us from March 2023 through August 2026 for between $25 and $65."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Giant Bicycle, Inc., of Newbury Park, California"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/giant2.jpg",
+        "caption": "Recalled LED-Light Key"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/giant3.png",
+        "caption": "Recalled LED-Light Key with Accessible Button-Cell Battery"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/giant4.png",
+        "caption": "Recalled LED-Light Key with Accessible Button-Cell Battery"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/inline-images/image_74.png",
+        "caption": "Location of serial number on the underside of the bike lock"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

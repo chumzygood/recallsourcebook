@@ -1,0 +1,96 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27059/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27059/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Yinklev-Recalls-Jocoevol-6-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27059",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27059",
+    "slug": "cpsc-27059",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27059",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Yinklev-Recalls-Jocoevol-6-Drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27059",
+    "event_id": "11042",
+    "title": "Yinklev Recalls Jocoevol 6-Drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units",
+    "recall_date": "2026-10-29",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-10-29",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shenzhen City Yiping Technology Co., Ltd., dba Yinklev, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Jocoevol 6-Drawer Dressers"
+    ],
+    "products": [
+      {
+        "name": "Jocoevol 6-Drawer Dressers",
+        "description": null,
+        "model": null,
+        "type": "Desks, Dressers, Chests, Bureaus, or Buffets",
+        "units": "About 32,791"
+      }
+    ],
+    "description": "This recall involves Jocoevol 6-Drawer Dressers. The recalled dressers come in black, pink, brown and white colorways. The dressers have six drawers and are made from engineered wood. They are 47.2 inches wide, 15.3 inches long, 32.3 inches tall, and weigh 97 pounds. The dressers have the model number “C-0633” printed on a label inside the top left drawer.",
+    "hazards": [
+      "The recalled dressers are unstable if they are not anchored to the wall, posing tip-over and entrapment hazards that can result in risks of serious injuries or death to children. The dressers violate the mandatory safety standards as required by the STURDY Act."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled dressers immediately if they are not anchored to the wall, place them in an area that children cannot access and contact Yinklev for a full refund. \nConsumers will be asked to write in permanent marker “RECALLED” on the dresser and send a photo of the marked dresser to Jocoevoldresserrecall@outlook.com. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "Amazon.com from December 2024 through July 2026 for about $160."
+    ],
+    "consumer_contact": "Yinklev by email at Jocoevoldresserrecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from December 2024 through July 2026 for about $160.",
+      "Shenzhen City Yiping Technology Co., Ltd., dba Yinklev, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China",
+      "Vietnam"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Yinklev1.png",
+        "caption": "Recalled Jocoevol 6-Drawer Dresser (front)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Yinklev2.png",
+        "caption": "Recalled Jocoevol 6-Drawer Dresser (side)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Yinklev3.png",
+        "caption": "Recalled Jocoevol 6-Drawer Dresser (back)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/Yinklev4.png",
+        "caption": "Recalled Jocoevol 6-Drawer Dressers label showing the model number \"C-0633\""
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

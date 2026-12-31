@@ -1,0 +1,79 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0859-2026/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0859-2026/data.json",
+  "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99712",
+  "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0859-2026%22&limit=1",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "fda-drug-D-0859-2026",
+    "slug": "fda-drug-d-0859-2026",
+    "category": "drugs",
+    "category_label": "Drugs",
+    "agency": "U.S. Food and Drug Administration",
+    "agency_short": "FDA",
+    "source_dataset": "openFDA drug enforcement API",
+    "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0859-2026%22&limit=1",
+    "official_notice_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99712",
+    "official_notice_label": "Official FDA enforcement report for this recall event",
+    "recall_number": "D-0859-2026",
+    "event_id": "99712",
+    "title": "Reliable-1 Laboratories Lubricating Tears, Sterile, 0.5 FL OZ (15 mL) bottles, Distributed by: Reliable-1 Laboratories LLC, Valley Stream, NY, 11580, www.reliable1labs.com, NDC 69618-076-55.",
+    "recall_date": "2026-09-30",
+    "recall_date_label": "FDA enforcement report date",
+    "report_date": "2026-09-30",
+    "report_date_label": "FDA enforcement report date",
+    "initiation_date": "2026-08-20",
+    "classification_date": "2026-09-21",
+    "company": "Sterling Pharmaceutical Services LLC",
+    "company_note": "FDA recalling firm",
+    "brands": [
+      "LUBRICATING TEARS"
+    ],
+    "generic_names": [
+      "CARBOXYMETHYLCELLULOSE SODIUM 0.5% SOLUTION"
+    ],
+    "product_names": [
+      "Reliable-1 Laboratories Lubricating Tears, Sterile, 0.5 FL OZ (15 mL) bottles, Distributed by: Reliable-1 Laboratories LLC, Valley Stream, NY, 11580, www.reliable1labs.com, NDC 69618-076-55."
+    ],
+    "products": [
+      {
+        "name": "Reliable-1 Laboratories Lubricating Tears, Sterile, 0.5 FL OZ (15 mL) bottles, Distributed by: Reliable-1 Laboratories LLC, Valley Stream, NY, 11580, www.reliable1labs.com, NDC 69618-076-55.",
+        "description": null,
+        "model": null,
+        "type": "Drugs",
+        "units": "47616 bottles"
+      }
+    ],
+    "description": "Reliable-1 Laboratories Lubricating Tears, Sterile, 0.5 FL OZ (15 mL) bottles, Distributed by: Reliable-1 Laboratories LLC, Valley Stream, NY, 11580, www.reliable1labs.com, NDC 69618-076-55.",
+    "hazards": [],
+    "remedies": [],
+    "injuries": [],
+    "consumer_contact": null,
+    "retailers": [],
+    "manufacturers": [
+      "Reliable 1 Laboritories LLC"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [],
+    "classification": "Class II",
+    "status": "Ongoing",
+    "reason": "Lack of Assurance of Sterility",
+    "code_info": "Lot # 3171, Expiration Date 09/30/2026.  Lot # 3174, Expiration Date 10/31/2026;  Lot #3275, Expiration Date, 06/30/2027; Lot #3304, Expiration date 07/31/2027.",
+    "more_code_info": null,
+    "quantity": "47616 bottles",
+    "distribution": "USA Nationwide",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "initial_firm_notification": "Letter",
+    "firm_location": "109 S 2nd St, Dupo, IL, 62239-1351, United States",
+    "product_type": "Drugs",
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

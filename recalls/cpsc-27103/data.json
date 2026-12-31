@@ -1,0 +1,87 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27103/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27103/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27103",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2026-12-31",
+  "recall": {
+    "id": "cpsc-27103",
+    "slug": "cpsc-27103",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27103",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27103",
+    "event_id": "11073",
+    "title": "Justforjoyful Recalls Farm Animals Refrigerator Magnets Due to Risk of Serious Injury from Lead and Phthalate Exposure; Violate Federal Lead Content and Phthalates Bans",
+    "recall_date": "2026-11-25",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-11-25",
+    "report_date_label": "CPSC last publish date",
+    "company": "Shenzhen Jijia Trading Co., Ltd., dba Justforjoyful, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Justforjoyful Farm Animals Refrigerator Magnets"
+    ],
+    "products": [
+      {
+        "name": "Justforjoyful Farm Animals Refrigerator Magnets",
+        "description": null,
+        "model": null,
+        "type": "Magnets",
+        "units": "About 1,300"
+      }
+    ],
+    "description": "This recall includes Justforjoyful Refrigerator Magnets with 24 pieces, model JJ0212. The rubber magnets are available in various colors and depict farm animals, farm-related figures and farm children. The model number JJ0212 is printed on the outer polybag packaging. Each magnet features a fully magnetic backing.",
+    "hazards": [
+      "The refrigerator magnets contain levels of lead that exceed the federal lead content ban and levels of phthalates that exceed the federal phthalates ban. Lead and phthalates are toxic if ingested by young children and can cause adverse health issues."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled Refrigerator Magnets immediately and contact Justforjoyful for refund. Consumers will be asked to send photos of the refrigerator magnets in a sealed bag marked “RECALLED” to JustforJoyful@outlook.com and then dispose of the magnets in accordance with their local waste disposal requirements."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Justforjoyful by email at JustforJoyful@outlook.com",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from September 2024 through July 2025 for about $17.",
+      "Shenzhen Jijia Trading Co., Ltd., dba Justforjoyful, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://cpsc.gov/s3fs-public/Justforjoyful1.jpg?VersionId=BvRrSNB8VSRu0XyXwK1ousTsp.oAlgjy",
+        "caption": "Recalled Justforjoyful Refrigerator Magnets-Full assortment of farm‑animal themed magnet designs"
+      },
+      {
+        "url": "https://cpsc.gov/s3fs-public/Justforjoyful2.png?VersionId=8bo3t_envbUGUkoGJt5DT27Hq7dngC.o",
+        "caption": "Recalled Justforjoyful Refrigerator Magnets-product view of farm-animal themed refrigerator magnets with model JJ0212"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2026-12-31",
+    "first_seen": "2026-12-23",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}
