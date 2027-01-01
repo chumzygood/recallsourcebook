@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recall data API: static JSON, CSV, and RSS endpoints — RecallSourcebook</title>
+  <meta name="description" content="Free, read-only GET endpoints for 635 recent U.S. CPSC and FDA recalls: full JSON dataset, per-recall JSON, CSV, RSS feeds, and quality reports, described in OpenAPI 3.1.">
+  <link rel="canonical" href="https://chumzygood.github.io/recallsourcebook/api/">
+  <link rel="alternate" type="application/rss+xml" title="RecallSourcebook recent recalls" href="https://chumzygood.github.io/recallsourcebook/feed.xml">
+  <meta property="og:title" content="Recall data API: static JSON, CSV, and RSS endpoints — RecallSourcebook">
+  <meta property="og:description" content="Free, read-only GET endpoints for 635 recent U.S. CPSC and FDA recalls: full JSON dataset, per-recall JSON, CSV, RSS feeds, and quality reports, described in OpenAPI 3.1.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chumzygood.github.io/recallsourcebook/api/">
+  <link rel="icon" href="/recallsourcebook/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/recallsourcebook/assets/styles.css">
+  <link rel="service-desc" type="application/openapi+json" href="https://chumzygood.github.io/recallsourcebook/openapi.json">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chumzygood.github.io/recallsourcebook/"},{"@type":"ListItem","position":2,"name":"Recall data API","item":"https://chumzygood.github.io/recallsourcebook/api/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Recall data API","url":"https://chumzygood.github.io/recallsourcebook/api/","description":"Free, read-only GET endpoints for 635 recent U.S. CPSC and FDA recalls: full JSON dataset, per-recall JSON, CSV, RSS feeds, and quality reports, described in OpenAPI 3.1.","dateModified":"2027-01-01","isPartOf":{"@type":"WebSite","name":"RecallSourcebook","url":"https://chumzygood.github.io/recallsourcebook/"},"about":{"@type":"Dataset","name":"RecallSourcebook U.S. recall directory data","url":"https://chumzygood.github.io/recallsourcebook/data/recalls.json","license":"https://www.usa.gov/government-works"}}</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/recallsourcebook/">RecallSourcebook</a>
+      <nav class="nav" aria-label="Primary"><a href="/recallsourcebook/">Home</a><a href="/recallsourcebook/recalls/">Recalls</a><a href="/recallsourcebook/new/">New</a><a href="/recallsourcebook/search/">Search</a><a href="/recallsourcebook/saved/">Saved</a><a href="/recallsourcebook/companies/">Companies</a><a href="/recallsourcebook/recall-basics/">Basics</a><a href="/recallsourcebook/about/">About</a></nav>
+    </div>
+  </header>
+  <div class="banner">
+    <div class="wrap">
+      <p>Unofficial directory. Confirm every detail on the official agency notice before you act. RecallSourcebook is not a government website.</p>
+    </div>
+  </div>
+<main id="content">
+    <div class="wrap">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/recallsourcebook/">Home</a></li><li aria-current="page">Recall data API</li></ol></nav>
+<h1>Recall data API</h1>
+<p class="lede">RecallSourcebook publishes its recall data as static files. Use HTTP GET; no key, account, or query parameters are needed. The files are refreshed about once a day (data last checked January 1, 2027). Confirm every recall detail on the official agency notice linked in each record.</p>
+<p>Machine-readable description: <a href="/recallsourcebook/openapi.json" type="application/json">openapi.json</a> (OpenAPI 3.1). It lists every endpoint below with JSON schemas built from the real fields. The home page links to it with <code>rel="service-desc"</code>.</p>
+<h2>Endpoints</h2>
+<div class="table-scroll"><table class="api-table"><thead><tr><th>Path</th><th>Format</th><th>Contents</th><th>Example</th></tr></thead><tbody><tr><td><code>/recallsourcebook/data/recalls.json</code></td><td>JSON</td><td>All 635 recalls with counts and the coverage window</td><td><a href="/recallsourcebook/data/recalls.json">https://chumzygood.github.io/recallsourcebook/data/recalls.json</a></td></tr><tr><td><code>/recallsourcebook/data/summary.json</code></td><td>JSON</td><td>Counts by source, category, FDA class, and state; key endpoints</td><td><a href="/recallsourcebook/data/summary.json">https://chumzygood.github.io/recallsourcebook/data/summary.json</a></td></tr><tr><td><code>/recallsourcebook/data/recalls.csv</code></td><td>CSV</td><td>One row per recall for spreadsheets</td><td><a href="/recallsourcebook/data/recalls.csv">https://chumzygood.github.io/recallsourcebook/data/recalls.csv</a></td></tr><tr><td><code>/recallsourcebook/recalls/{slug}/data.json</code></td><td>JSON</td><td>One recall with its official source links</td><td><a href="/recallsourcebook/recalls/cpsc-27159/data.json">https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27159/data.json</a></td></tr><tr><td><code>/recallsourcebook/data/search-index.json</code></td><td>JSON</td><td>Compact search fields, including the CPSC remedy type</td><td><a href="/recallsourcebook/data/search-index.json">https://chumzygood.github.io/recallsourcebook/data/search-index.json</a></td></tr><tr><td><code>/recallsourcebook/data/watchlist-index.json</code></td><td>JSON</td><td>Title, company, brand, and product names for watchlist matching</td><td><a href="/recallsourcebook/data/watchlist-index.json">https://chumzygood.github.io/recallsourcebook/data/watchlist-index.json</a></td></tr><tr><td><code>/recallsourcebook/data/source-link-check.json</code></td><td>JSON</td><td>Dated check of every official source URL</td><td><a href="/recallsourcebook/data/source-link-check.json">https://chumzygood.github.io/recallsourcebook/data/source-link-check.json</a></td></tr><tr><td><code>/recallsourcebook/data/text-quality-check.json</code></td><td>JSON</td><td>Dated text quality audit of the dataset</td><td><a href="/recallsourcebook/data/text-quality-check.json">https://chumzygood.github.io/recallsourcebook/data/text-quality-check.json</a></td></tr><tr><td><code>/recallsourcebook/feed.xml</code></td><td>RSS</td><td>Recent recalls, all sources</td><td><a href="/recallsourcebook/feed.xml">https://chumzygood.github.io/recallsourcebook/feed.xml</a></td></tr><tr><td><code>/recallsourcebook/feeds/{feed}.xml</code></td><td>RSS</td><td>By category or FDA Class I: class-i, consumer-products, drugs, food</td><td><a href="/recallsourcebook/feeds/class-i.xml">https://chumzygood.github.io/recallsourcebook/feeds/class-i.xml</a></td></tr><tr><td><code>/recallsourcebook/feeds/hazard/{hazard}.xml</code></td><td>RSS</td><td>By hazard: listeria, salmonella, undeclared-allergens</td><td><a href="/recallsourcebook/feeds/hazard/listeria.xml">https://chumzygood.github.io/recallsourcebook/feeds/hazard/listeria.xml</a></td></tr><tr><td><code>/recallsourcebook/feeds/company/{company}.xml</code></td><td>RSS</td><td>By company (68 companies with two or more recalls)</td><td><a href="/recallsourcebook/feeds/company/a-p-creations.xml">https://chumzygood.github.io/recallsourcebook/feeds/company/a-p-creations.xml</a></td></tr></tbody></table></div>
+<h2>Notes</h2>
+<ul><li>CPSC dates are CPSC recall dates. FDA dates are FDA enforcement report dates.</li><li>Each record keeps the official notice URL (<code>official_notice_url</code>) and the source dataset URL (<code>source_dataset_url</code>).</li><li>The CPSC remedy type in the search index is derived from the copied remedy text (<a href="/recallsourcebook/about/#remedy-types">rules</a>). It is not part of the source record.</li><li>Also available: <a href="/recallsourcebook/llms.txt">llms.txt</a> and <a href="/recallsourcebook/llms-full.txt">llms-full.txt</a> for AI assistants, and the <a href="/recallsourcebook/sitemap.xml">sitemap</a>.</li><li>The recall records come from U.S. government sources and are U.S. government public data. <a href="https://www.usa.gov/government-works">About government works</a>.</li><li>Found a data problem? <a href="https://github.com/chumzygood/recallsourcebook/issues">Open a public GitHub issue</a>.</li></ul>
+<section class="signup" aria-labelledby="signup-heading">
+    <h2 id="signup-heading">Get U.S. recall updates</h2>
+    <p>Sign up for RecallSourcebook updates covering CPSC consumer product and FDA food and drug recalls, with direct links to official agency notices. Prefer RSS? Subscribe via the <a href="/recallsourcebook/feed.xml">RSS feed</a>.</p>
+    <form data-signup-form action="https://app.kit.com/forms/10279348/subscriptions" method="post">
+      <label for="email">Email</label>
+      <input id="email" name="email_address" type="email" autocomplete="email" required>
+      <label class="opt-in" for="recall-updates-opt-in">
+        <input id="recall-updates-opt-in" name="recall_updates_opt_in" type="checkbox" value="yes" required>
+        Yes, sign me up for RecallSourcebook recall updates. I can unsubscribe at any time.
+      </label>
+      <p class="form-note">Submitting sends your email to Kit for RecallSourcebook recall updates. You can unsubscribe from any update email. RecallSourcebook does not keep a separate copy of the address.</p>
+      <button type="submit">Sign up</button>
+    </form>
+    <p class="notice" data-signup-note hidden></p>
+  </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>RecallSourcebook copies recall facts from public CPSC and FDA sources and links to each official notice. It does not replace those notices.</p>
+      <p><a href="/recallsourcebook/recalls/">All recalls</a> · <a href="/recallsourcebook/new/">New since yesterday</a> · <a href="/recallsourcebook/search/">Search</a> · <a href="/recallsourcebook/saved/">Saved searches</a> · <a href="/recallsourcebook/category/consumer-products/">Consumer products</a> · <a href="/recallsourcebook/category/food/">Food</a> · <a href="/recallsourcebook/category/drugs/">Drugs</a> · <a href="/recallsourcebook/companies/">Companies</a></p>
+      <p><a href="/recallsourcebook/recall-basics/">Recall basics</a> · <a href="/recallsourcebook/about/">About the data</a> · <a href="/recallsourcebook/feed.xml">Recall feed</a> · <a href="/recallsourcebook/llms.txt">llms.txt</a> · <a href="/recallsourcebook/llms-full.txt">llms-full.txt</a> · <a href="/recallsourcebook/data/recalls.json">Source data file</a> · <a href="/recallsourcebook/#signup">Recall updates signup</a></p>
+    </div>
+  </footer>
+  <script src="/recallsourcebook/assets/app.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a393852365ff4c94a3afc70847bae98d"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

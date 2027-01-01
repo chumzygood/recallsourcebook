@@ -22,6 +22,17 @@ RecallSourcebook is an unofficial directory. It is not a government website and 
 - Official source link check (2026-12-31): https://chumzygood.github.io/recallsourcebook/data/source-link-check.json
 [//]: # (rsb-dec31-noon:end)
 
+[//]: # (rsb-jan01-noon:start)
+## Children's products, remedy types, watchlist, and data API
+
+- Children's product recalls (40 CPSC recalls): https://chumzygood.github.io/recallsourcebook/kids/ — rule: A CPSC recall is included when the product part of the official recall title (the words after the company name and before "Due to") or the CPSC product type names a children's product: toy, infant, baby, toddler, child or children's, kid or kids', youth, crib, bassinet, high chair, stroller, play yard, playpen, teether or teething, pacifier, nursery, juvenile, bouncer, car seat, rattle, or bib. It is also included when the title says the product violates a federal standard for toys, children's sleepwear, play yards, cribs, bassinets, high chairs, strollers, or infant or baby products. A recall is excluded when its product title or product type says "adult" (for example, adult portable bed rails). Company names and hazard phrases such as "child poisoning" do not count. One record was excluded after manual review because the product is not for children.
+- Remedy type: CPSC recall pages, listing cards, and search show a remedy type (Refund, Replace, Repair, Dispose/Stop using, Other, Not stated) derived only from the copied CPSC remedy text with fixed keyword rules (https://chumzygood.github.io/recallsourcebook/about/#remedy-types). FDA records have no remedy field and show none. Search filter example: https://chumzygood.github.io/recallsourcebook/search/?remedy=Refund
+- Product watchlist (browser-only, localStorage): https://chumzygood.github.io/recallsourcebook/saved/#watchlist ; recall pages have a Watch this company button.
+- OpenAPI 3.1 description of the static GET endpoints: https://chumzygood.github.io/recallsourcebook/openapi.json ; guide with example URLs: https://chumzygood.github.io/recallsourcebook/api/
+- Watchlist index (title, company, brands, product names): https://chumzygood.github.io/recallsourcebook/data/watchlist-index.json
+- Text quality check (2027-01-01): https://chumzygood.github.io/recallsourcebook/data/text-quality-check.json
+[//]: # (rsb-jan01-noon:end)
+
 ## Entity names
 
 - Site: RecallSourcebook

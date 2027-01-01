@@ -1,0 +1,1878 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "RecallSourcebook static recall data",
+    "version": "2027-01-01",
+    "summary": "Static, read-only JSON, CSV, and RSS files for recent U.S. CPSC and FDA recalls.",
+    "description": "RecallSourcebook is an unofficial directory of recent U.S. product recalls copied from public CPSC and FDA sources. Every endpoint is a static file on GitHub Pages: HTTP GET only, no authentication, no query parameters, refreshed about once a day. Confirm every detail on the official agency notice linked in each record. Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+    "license": {
+      "name": "U.S. government works (recall records from CPSC and FDA)",
+      "url": "https://www.usa.gov/government-works"
+    },
+    "contact": {
+      "name": "RecallSourcebook data problems",
+      "url": "https://github.com/chumzygood/recallsourcebook/issues"
+    }
+  },
+  "externalDocs": {
+    "description": "Human-readable guide with example URLs",
+    "url": "https://chumzygood.github.io/recallsourcebook/api/"
+  },
+  "servers": [
+    {
+      "url": "https://chumzygood.github.io/recallsourcebook",
+      "description": "GitHub Pages"
+    }
+  ],
+  "tags": [
+    {
+      "name": "data",
+      "description": "JSON and CSV data files"
+    },
+    {
+      "name": "feeds",
+      "description": "RSS 2.0 feeds"
+    },
+    {
+      "name": "quality",
+      "description": "Dated data-quality reports"
+    }
+  ],
+  "paths": {
+    "/data/recalls.json": {
+      "get": {
+        "operationId": "getRecalls",
+        "summary": "All recalls",
+        "description": "Full dataset: 635 recalls as of 2027-01-01, with counts and the coverage window.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecallsFile"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/summary.json": {
+      "get": {
+        "operationId": "getSummary",
+        "summary": "Dataset summary",
+        "description": "Counts by source, category, FDA class, and top states, plus key endpoints and the newest high-severity recalls.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Summary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/recalls.csv": {
+      "get": {
+        "operationId": "getRecallsCsv",
+        "summary": "All recalls as CSV",
+        "description": "One row per recall. Columns: id, source, category, recall_number, date, date_type, title, company, fda_firm_state, classification, status, reason_or_hazard, last_checked, official_source_url, recallsourcebook_url.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/recalls/{slug}/data.json": {
+      "get": {
+        "operationId": "getRecall",
+        "summary": "One recall",
+        "description": "One recall record with its page URL and official source links.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecallPage"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file exists for that path parameter."
+          }
+        },
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "description": "Recall slug, as in the recall page URL /recalls/{slug}/.",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "example": "cpsc-27159"
+          }
+        ]
+      }
+    },
+    "/data/search-index.json": {
+      "get": {
+        "operationId": "getSearchIndex",
+        "summary": "Search index",
+        "description": "Compact per-recall fields used by the site search, including the derived CPSC remedy type.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SearchIndex"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/watchlist-index.json": {
+      "get": {
+        "operationId": "getWatchlistIndex",
+        "summary": "Watchlist index",
+        "description": "Slim per-recall title, company, brand, and product names used by the browser-only product watchlist.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WatchlistIndex"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/source-link-check.json": {
+      "get": {
+        "operationId": "getSourceLinkCheck",
+        "summary": "Official source link check",
+        "description": "Dated HTTP reachability check of every official notice and source dataset URL.",
+        "tags": [
+          "quality"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SourceLinkCheck"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/text-quality-check.json": {
+      "get": {
+        "operationId": "getTextQualityCheck",
+        "summary": "Text quality check",
+        "description": "Dated audit of display text in data/recalls.json: HTML entities, mojibake, whitespace, empty list items, and duplicate IDs or slugs.",
+        "tags": [
+          "quality"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TextQualityCheck"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feed.xml": {
+      "get": {
+        "operationId": "getFeed",
+        "summary": "Recent recalls feed",
+        "description": "RSS 2.0 feed of recent recalls across all sources.",
+        "tags": [
+          "feeds"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/rss+xml": {
+                "schema": {
+                  "type": "string",
+                  "description": "RSS 2.0 XML document."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feeds/{feed}.xml": {
+      "get": {
+        "operationId": "getCategoryFeed",
+        "summary": "Feeds by category or FDA class",
+        "description": "RSS 2.0 feeds by category, plus FDA Class I.",
+        "tags": [
+          "feeds"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/rss+xml": {
+                "schema": {
+                  "type": "string",
+                  "description": "RSS 2.0 XML document."
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file exists for that path parameter."
+          }
+        },
+        "parameters": [
+          {
+            "name": "feed",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "class-i",
+                "consumer-products",
+                "drugs",
+                "food"
+              ]
+            },
+            "example": "class-i"
+          }
+        ]
+      }
+    },
+    "/feeds/hazard/{hazard}.xml": {
+      "get": {
+        "operationId": "getHazardFeed",
+        "summary": "Feeds by hazard",
+        "description": "RSS 2.0 feeds for hazard pages.",
+        "tags": [
+          "feeds"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/rss+xml": {
+                "schema": {
+                  "type": "string",
+                  "description": "RSS 2.0 XML document."
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file exists for that path parameter."
+          }
+        },
+        "parameters": [
+          {
+            "name": "hazard",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "listeria",
+                "salmonella",
+                "undeclared-allergens"
+              ]
+            },
+            "example": "listeria"
+          }
+        ]
+      }
+    },
+    "/feeds/company/{company}.xml": {
+      "get": {
+        "operationId": "getCompanyFeed",
+        "summary": "Feeds by company",
+        "description": "RSS 2.0 feeds for 68 companies with two or more recalls. The slug matches the company page /company/{company}/.",
+        "tags": [
+          "feeds"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/rss+xml": {
+                "schema": {
+                  "type": "string",
+                  "description": "RSS 2.0 XML document."
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No file exists for that path parameter."
+          }
+        },
+        "parameters": [
+          {
+            "name": "company",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "example": "a-p-creations"
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Recall": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "category_label": {
+            "type": "string"
+          },
+          "agency": {
+            "type": "string"
+          },
+          "agency_short": {
+            "type": "string"
+          },
+          "source_dataset": {
+            "type": "string"
+          },
+          "source_dataset_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "official_notice_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "official_notice_label": {
+            "type": "string"
+          },
+          "recall_number": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "event_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "recall_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "recall_date_label": {
+            "type": "string"
+          },
+          "report_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "report_date_label": {
+            "type": "string"
+          },
+          "company": {
+            "type": "string"
+          },
+          "company_note": {
+            "type": "string"
+          },
+          "brands": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "product_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "products": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "null"
+                },
+                "model": {
+                  "type": "null"
+                },
+                "type": {
+                  "type": "string"
+                },
+                "units": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "description",
+                "model",
+                "type",
+                "units"
+              ]
+            }
+          },
+          "description": {
+            "type": "string"
+          },
+          "hazards": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "remedies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "injuries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "consumer_contact": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "retailers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "manufacturers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "importers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "distributors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "manufacturer_countries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "upcs": {
+            "type": "array",
+            "items": {}
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "caption": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "url",
+                "caption"
+              ]
+            }
+          },
+          "classification": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "status": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "reason": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "code_info": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "quantity": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "distribution": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "voluntary_mandated": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "firm_location": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "last_checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "search_text": {
+            "type": "string"
+          },
+          "first_seen": {
+            "type": "string",
+            "format": "date"
+          },
+          "first_seen_label": {
+            "type": "string"
+          },
+          "initiation_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "classification_date": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date"
+          },
+          "generic_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "more_code_info": {
+            "type": "null"
+          },
+          "initial_firm_notification": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "product_type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "category",
+          "category_label",
+          "agency",
+          "agency_short",
+          "source_dataset",
+          "source_dataset_url",
+          "official_notice_url",
+          "official_notice_label",
+          "recall_number",
+          "event_id",
+          "title",
+          "recall_date",
+          "recall_date_label",
+          "report_date",
+          "report_date_label",
+          "company",
+          "company_note",
+          "brands",
+          "product_names",
+          "products",
+          "description",
+          "hazards",
+          "remedies",
+          "injuries",
+          "consumer_contact",
+          "retailers",
+          "manufacturers",
+          "importers",
+          "distributors",
+          "manufacturer_countries",
+          "upcs",
+          "images",
+          "classification",
+          "status",
+          "reason",
+          "code_info",
+          "quantity",
+          "distribution",
+          "voluntary_mandated",
+          "firm_location",
+          "last_checked",
+          "search_text",
+          "first_seen",
+          "first_seen_label"
+        ],
+        "description": "One recall record as stored by RecallSourcebook. Values are copied from the cited CPSC or FDA source record; fields not in a source are null or empty."
+      },
+      "RecallsFile": {
+        "type": "object",
+        "properties": {
+          "site": {
+            "type": "string"
+          },
+          "generated_at": {
+            "type": "string"
+          },
+          "last_checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "window_start": {
+            "type": "string",
+            "format": "date"
+          },
+          "window_end": {
+            "type": "string",
+            "format": "date"
+          },
+          "disclaimer": {
+            "type": "string"
+          },
+          "counts": {
+            "type": "object",
+            "properties": {
+              "total": {
+                "type": "integer"
+              },
+              "consumer_products": {
+                "type": "integer"
+              },
+              "food": {
+                "type": "integer"
+              },
+              "drugs": {
+                "type": "integer"
+              },
+              "cpsc": {
+                "type": "integer"
+              },
+              "fda": {
+                "type": "integer"
+              },
+              "skipped": {
+                "type": "object",
+                "properties": {
+                  "cpsc": {
+                    "type": "integer"
+                  },
+                  "food": {
+                    "type": "integer"
+                  },
+                  "drug": {
+                    "type": "integer"
+                  },
+                  "rss": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "cpsc",
+                  "food",
+                  "drug",
+                  "rss"
+                ]
+              }
+            },
+            "required": [
+              "total",
+              "consumer_products",
+              "food",
+              "drugs",
+              "cpsc",
+              "fda",
+              "skipped"
+            ]
+          },
+          "recalls": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Recall"
+            }
+          }
+        },
+        "required": [
+          "site",
+          "generated_at",
+          "last_checked",
+          "window_start",
+          "window_end",
+          "disclaimer",
+          "counts",
+          "recalls"
+        ]
+      },
+      "RecallPage": {
+        "type": "object",
+        "properties": {
+          "site": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "json_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "official_notice_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source_dataset_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "dataset_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "disclaimer": {
+            "type": "string"
+          },
+          "directory_last_checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "recall": {
+            "$ref": "#/components/schemas/RecallWithoutSearchText",
+            "description": "The record from data/recalls.json without the internal search_text field."
+          }
+        },
+        "required": [
+          "site",
+          "url",
+          "json_url",
+          "official_notice_url",
+          "source_dataset_url",
+          "dataset_url",
+          "disclaimer",
+          "directory_last_checked",
+          "recall"
+        ]
+      },
+      "RecallWithoutSearchText": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "category_label": {
+            "type": "string"
+          },
+          "agency": {
+            "type": "string"
+          },
+          "agency_short": {
+            "type": "string"
+          },
+          "source_dataset": {
+            "type": "string"
+          },
+          "source_dataset_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "official_notice_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "official_notice_label": {
+            "type": "string"
+          },
+          "recall_number": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "event_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "recall_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "recall_date_label": {
+            "type": "string"
+          },
+          "report_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "report_date_label": {
+            "type": "string"
+          },
+          "company": {
+            "type": "string"
+          },
+          "company_note": {
+            "type": "string"
+          },
+          "brands": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "product_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "products": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "null"
+                },
+                "model": {
+                  "type": "null"
+                },
+                "type": {
+                  "type": "string"
+                },
+                "units": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "description",
+                "model",
+                "type",
+                "units"
+              ]
+            }
+          },
+          "description": {
+            "type": "string"
+          },
+          "hazards": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "remedies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "injuries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "consumer_contact": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "retailers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "manufacturers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "importers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "distributors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "manufacturer_countries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "upcs": {
+            "type": "array",
+            "items": {}
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "caption": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "url",
+                "caption"
+              ]
+            }
+          },
+          "classification": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "status": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "reason": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "code_info": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "quantity": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "distribution": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "voluntary_mandated": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "firm_location": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "last_checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "first_seen": {
+            "type": "string",
+            "format": "date"
+          },
+          "first_seen_label": {
+            "type": "string"
+          },
+          "initiation_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "classification_date": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date"
+          },
+          "generic_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "more_code_info": {
+            "type": "null"
+          },
+          "initial_firm_notification": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "product_type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "category",
+          "category_label",
+          "agency",
+          "agency_short",
+          "source_dataset",
+          "source_dataset_url",
+          "official_notice_url",
+          "official_notice_label",
+          "recall_number",
+          "event_id",
+          "title",
+          "recall_date",
+          "recall_date_label",
+          "report_date",
+          "report_date_label",
+          "company",
+          "company_note",
+          "brands",
+          "product_names",
+          "products",
+          "description",
+          "hazards",
+          "remedies",
+          "injuries",
+          "consumer_contact",
+          "retailers",
+          "manufacturers",
+          "importers",
+          "distributors",
+          "manufacturer_countries",
+          "upcs",
+          "images",
+          "classification",
+          "status",
+          "reason",
+          "code_info",
+          "quantity",
+          "distribution",
+          "voluntary_mandated",
+          "firm_location",
+          "last_checked",
+          "first_seen",
+          "first_seen_label"
+        ],
+        "description": "A recall record from data/recalls.json without the internal search_text field."
+      },
+      "Summary": {
+        "type": "object",
+        "properties": {
+          "site": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "disclaimer": {
+            "type": "string"
+          },
+          "last_checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "window_start": {
+            "type": "string",
+            "format": "date"
+          },
+          "window_end": {
+            "type": "string",
+            "format": "date"
+          },
+          "counts": {
+            "type": "object",
+            "properties": {
+              "total": {
+                "type": "integer"
+              },
+              "consumer_products": {
+                "type": "integer"
+              },
+              "food": {
+                "type": "integer"
+              },
+              "drugs": {
+                "type": "integer"
+              },
+              "cpsc": {
+                "type": "integer"
+              },
+              "fda": {
+                "type": "integer"
+              },
+              "skipped": {
+                "type": "object",
+                "properties": {
+                  "cpsc": {
+                    "type": "integer"
+                  },
+                  "food": {
+                    "type": "integer"
+                  },
+                  "drug": {
+                    "type": "integer"
+                  },
+                  "rss": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "cpsc",
+                  "food",
+                  "drug",
+                  "rss"
+                ]
+              },
+              "fda_by_class": {
+                "type": "object",
+                "properties": {
+                  "Class II": {
+                    "type": "integer"
+                  },
+                  "Class III": {
+                    "type": "integer"
+                  },
+                  "Class I": {
+                    "type": "integer"
+                  },
+                  "Not Yet Classified": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "Class II",
+                  "Class III",
+                  "Class I",
+                  "Not Yet Classified"
+                ]
+              }
+            },
+            "required": [
+              "total",
+              "consumer_products",
+              "food",
+              "drugs",
+              "cpsc",
+              "fda",
+              "skipped",
+              "fda_by_class"
+            ]
+          },
+          "top_states": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string"
+                },
+                "count": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "state",
+                "count"
+              ]
+            }
+          },
+          "endpoints": {
+            "type": "object",
+            "properties": {
+              "class_i_hub": {
+                "type": "string",
+                "format": "uri"
+              },
+              "class_i_feed": {
+                "type": "string",
+                "format": "uri"
+              },
+              "main_feed": {
+                "type": "string",
+                "format": "uri"
+              },
+              "full_data": {
+                "type": "string",
+                "format": "uri"
+              },
+              "llms_txt": {
+                "type": "string",
+                "format": "uri"
+              },
+              "llms_full_txt": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "class_i_hub",
+              "class_i_feed",
+              "main_feed",
+              "full_data",
+              "llms_txt",
+              "llms_full_txt"
+            ]
+          },
+          "latest_high_severity_recalls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "agency_short": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "classification": {
+                  "type": "null"
+                },
+                "recall_date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "company": {
+                  "type": "string"
+                },
+                "official_notice_url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "directory_url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "required": [
+                "id",
+                "title",
+                "agency_short",
+                "category",
+                "classification",
+                "recall_date",
+                "company",
+                "official_notice_url",
+                "directory_url"
+              ]
+            }
+          },
+          "license": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "url",
+              "note"
+            ]
+          },
+          "isAccessibleForFree": {
+            "type": "boolean"
+          },
+          "creator": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "name",
+              "url"
+            ]
+          },
+          "publisher": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "name",
+              "url"
+            ]
+          }
+        },
+        "required": [
+          "site",
+          "url",
+          "disclaimer",
+          "last_checked",
+          "window_start",
+          "window_end",
+          "counts",
+          "top_states",
+          "endpoints",
+          "latest_high_severity_recalls",
+          "license",
+          "isAccessibleForFree",
+          "creator",
+          "publisher"
+        ]
+      },
+      "SearchIndex": {
+        "type": "object",
+        "properties": {
+          "last_checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "recalls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "slug": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "company": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "category_label": {
+                  "type": "string"
+                },
+                "agency_short": {
+                  "type": "string"
+                },
+                "recall_date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "first_seen": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "classification": {
+                  "type": "string"
+                },
+                "state": {
+                  "type": "string"
+                },
+                "search": {
+                  "type": "string"
+                },
+                "remedy": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "slug",
+                "title",
+                "company",
+                "category",
+                "category_label",
+                "agency_short",
+                "recall_date",
+                "first_seen",
+                "classification",
+                "state",
+                "search"
+              ]
+            }
+          }
+        },
+        "required": [
+          "last_checked",
+          "recalls"
+        ]
+      },
+      "WatchlistIndex": {
+        "type": "object",
+        "properties": {
+          "site": {
+            "type": "string"
+          },
+          "last_checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "description": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "format": "uri"
+          },
+          "recalls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "company": {
+                  "type": "string"
+                },
+                "watch_company": {
+                  "type": "string"
+                },
+                "brands": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "products": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "agency_short": {
+                  "type": "string"
+                },
+                "category_label": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "first_seen": {
+                  "type": "string",
+                  "format": "date"
+                }
+              },
+              "required": [
+                "slug",
+                "title",
+                "company",
+                "watch_company",
+                "brands",
+                "products",
+                "agency_short",
+                "category_label",
+                "date",
+                "first_seen"
+              ]
+            }
+          }
+        },
+        "required": [
+          "site",
+          "last_checked",
+          "description",
+          "source",
+          "recalls"
+        ]
+      },
+      "SourceLinkCheck": {
+        "type": "object",
+        "properties": {
+          "checked_at": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "records": {
+            "type": "integer"
+          },
+          "references": {
+            "type": "integer"
+          },
+          "unique_urls": {
+            "type": "integer"
+          },
+          "checked_urls": {
+            "type": "integer"
+          },
+          "successful_urls": {
+            "type": "integer"
+          },
+          "unchecked_urls": {
+            "type": "array",
+            "items": {}
+          },
+          "results": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "method": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "integer"
+                },
+                "final_url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "error": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "url",
+                "method",
+                "status",
+                "final_url",
+                "error"
+              ]
+            }
+          },
+          "summary": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "description": "Count of URLs by host and HTTP status."
+          }
+        },
+        "required": [
+          "checked_at",
+          "scope",
+          "note",
+          "records",
+          "references",
+          "unique_urls",
+          "checked_urls",
+          "successful_urls",
+          "unchecked_urls",
+          "results",
+          "summary"
+        ]
+      },
+      "TextQualityCheck": {
+        "type": "object",
+        "properties": {
+          "checked_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "data_last_checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "dataset": {
+            "type": "string",
+            "format": "uri"
+          },
+          "records": {
+            "type": "integer"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "object",
+            "properties": {
+              "records_with_any_flag": {
+                "type": "integer"
+              },
+              "records_flagged_by_broad_regex": {
+                "type": "integer"
+              },
+              "broad_regex": {
+                "type": "string"
+              },
+              "broad_regex_note": {
+                "type": "string"
+              },
+              "html_entities_records": {
+                "type": "integer"
+              },
+              "mojibake_records": {
+                "type": "integer"
+              },
+              "empty_string_array_item_records": {
+                "type": "integer"
+              },
+              "duplicate_ids": {
+                "type": "integer"
+              },
+              "duplicate_slugs": {
+                "type": "integer"
+              },
+              "duplicate_ids_ignoring_case": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "records_with_any_flag",
+              "records_flagged_by_broad_regex",
+              "broad_regex",
+              "broad_regex_note",
+              "html_entities_records",
+              "mojibake_records",
+              "empty_string_array_item_records",
+              "duplicate_ids",
+              "duplicate_slugs",
+              "duplicate_ids_ignoring_case"
+            ]
+          },
+          "checks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "check": {
+                  "type": "string"
+                },
+                "records": {
+                  "type": "integer"
+                },
+                "values_by_field": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "integer"
+                  }
+                },
+                "examples": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "field": {
+                        "type": "string"
+                      },
+                      "excerpt": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "field",
+                      "excerpt"
+                    ]
+                  }
+                },
+                "action": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "check",
+                "records",
+                "values_by_field",
+                "examples",
+                "action"
+              ]
+            }
+          },
+          "rendered_output": {
+            "type": "object",
+            "properties": {
+              "html_pages_checked": {
+                "type": "integer"
+              },
+              "double_encoded_entities": {
+                "type": "integer"
+              },
+              "title_or_meta_whitespace_issues_remaining": {
+                "type": "integer"
+              },
+              "records_with_doubled_whitespace_in_title_or_company": {
+                "type": "integer"
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "html_pages_checked",
+              "double_encoded_entities",
+              "title_or_meta_whitespace_issues_remaining",
+              "records_with_doubled_whitespace_in_title_or_company",
+              "note"
+            ]
+          },
+          "morning_refresh_note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "checked_on",
+          "data_last_checked",
+          "dataset",
+          "records",
+          "scope",
+          "summary",
+          "checks",
+          "rendered_output",
+          "morning_refresh_note"
+        ]
+      }
+    }
+  }
+}

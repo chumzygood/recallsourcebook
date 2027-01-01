@@ -33,7 +33,7 @@
       
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/recallsourcebook/">Home</a></li><li aria-current="page">Search</li></ol></nav>
 <h1>Search recalls</h1>
-<p class="lede">Search covers all 627 recalls in this directory, including lot and code text copied from the official source. Filter by category, FDA recall class, or state, and sort by date. You can save a search in this browser. No account is required.</p><!-- rsb-dec31-listing-hazards:start --><p>Browse recalls by hazard or reason: <a href="/recallsourcebook/hazards/e-coli/">E. coli recalls</a> (21) · <a href="/recallsourcebook/hazards/lead/">Lead recalls</a> (7) · <a href="/recallsourcebook/hazards/choking/">Choking hazard recalls</a> (16) · <a href="/recallsourcebook/hazards/fire-and-burn/">Fire and burn hazard recalls</a> (54) · <a href="/recallsourcebook/hazards/drug-cgmp-sterility/">Drug CGMP and sterility recalls</a> (127) · <a href="/recallsourcebook/hazards/">All hazards</a></p><!-- rsb-dec31-listing-hazards:end -->
+<p class="lede">Search covers all 635 recalls in this directory, including lot and code text copied from the official source. Filter by category, FDA recall class, or state, and sort by date. You can save a search in this browser. No account is required.</p><!-- rsb-dec31-listing-hazards:start --><p>Browse recalls by hazard or reason: <a href="/recallsourcebook/hazards/e-coli/">E. coli recalls</a> (21) · <a href="/recallsourcebook/hazards/lead/">Lead recalls</a> (7) · <a href="/recallsourcebook/hazards/choking/">Choking hazard recalls</a> (16) · <a href="/recallsourcebook/hazards/fire-and-burn/">Fire and burn hazard recalls</a> (54) · <a href="/recallsourcebook/hazards/drug-cgmp-sterility/">Drug CGMP and sterility recalls</a> (127) · <a href="/recallsourcebook/hazards/">All hazards</a></p><!-- rsb-dec31-listing-hazards:end -->
 
 <form class="search-panel" data-search-app action="/recallsourcebook/search/" method="get" role="search">
   <div class="search-grid">
@@ -67,7 +67,8 @@
     </div>
   </div>
   <p class="form-note">FDA class uses the classification in the FDA enforcement record. CPSC records have no FDA class. State uses a U.S. state in the FDA firm location, or a U.S. state named at the end of the CPSC company field. Records without that state are left out of a state filter.</p>
-  <div class="search-actions">
+  <!-- rsb-jan01-remedy-filter:start --><div class="search-grid search-grid-filters"><div><label for="remedy">CPSC remedy type</label><select id="remedy" name="remedy"><option value="">All remedy types</option><option value="Refund">Refund (94)</option><option value="Replace">Replace (27)</option><option value="Repair">Repair (24)</option><option value="Dispose/Stop using">Dispose/Stop using (1)</option><option value="Other">Other (3)</option><option value="Not stated">Not stated (1)</option></select></div></div><p class="form-note">Remedy type is derived only from the copied CPSC remedy text. FDA records have no remedy field, so choosing a remedy type shows CPSC recalls only. <a href="/recallsourcebook/about/#remedy-types">How remedy types are assigned</a>.</p><!-- rsb-jan01-remedy-filter:end -->
+<div class="search-actions">
     <button type="button" class="secondary" data-save-search>Save this search</button>
   </div>
   <p class="form-note" data-search-status>Saved searches stay in this browser. They are not sent to RecallSourcebook.</p>

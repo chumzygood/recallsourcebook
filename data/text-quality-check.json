@@ -1,0 +1,219 @@
+{
+  "checked_on": "2027-01-01",
+  "data_last_checked": "2027-01-01",
+  "dataset": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "records": 635,
+  "scope": "Every string value in every record of data/recalls.json, including nested lists and product objects, except the internal search_text field. Rendered HTML pages were also checked.",
+  "summary": {
+    "records_with_any_flag": 357,
+    "records_flagged_by_broad_regex": 274,
+    "broad_regex": "\\s{2,}|&\\w+;|Â|â€",
+    "broad_regex_note": "The broad regex mostly flags doubled spaces and line breaks copied from the official source text, which do not show on rendered pages. The specific checks below separate real display problems from these false positives.",
+    "html_entities_records": 0,
+    "mojibake_records": 3,
+    "empty_string_array_item_records": 0,
+    "duplicate_ids": 0,
+    "duplicate_slugs": 0,
+    "duplicate_ids_ignoring_case": 0
+  },
+  "checks": [
+    {
+      "check": "html_entities",
+      "records": 0,
+      "values_by_field": {},
+      "examples": [],
+      "action": "None found in the data. Rendered pages were also checked for double-encoded entities such as &amp;amp;."
+    },
+    {
+      "check": "mojibake",
+      "records": 3,
+      "values_by_field": {
+        "description": 3,
+        "product_names[]": 3,
+        "products[].name": 3,
+        "reason": 1,
+        "title": 3
+      },
+      "examples": [
+        {
+          "id": "fda-drug-D-0008-2027",
+          "field": "title",
+          "excerpt": "1615 5; e) Clear Eyes   Redness Relief, Â¿ 2025 Dist. by Medtech Products Inc., Tarrytown, NY 10591, UPC 6 78112 25415 6"
+        },
+        {
+          "id": "fda-drug-D-0008-2027",
+          "field": "product_names[]",
+          "excerpt": "1615 5; e) Clear Eyes   Redness Relief, Â¿ 2025 Dist. by Medtech Products Inc., Tarrytown, NY 10591, UPC 6 78112 25415 6"
+        },
+        {
+          "id": "fda-drug-D-0008-2027",
+          "field": "products[].name",
+          "excerpt": "1615 5; e) Clear Eyes   Redness Relief, Â¿ 2025 Dist. by Medtech Products Inc., Tarrytown, NY 10591, UPC 6 78112 25415 6"
+        },
+        {
+          "id": "fda-drug-D-0008-2027",
+          "field": "description",
+          "excerpt": "1615 5; e) Clear Eyes   Redness Relief, Â¿ 2025 Dist. by Medtech Products Inc., Tarrytown, NY 10591, UPC 6 78112 25415 6"
+        },
+        {
+          "id": "fda-drug-D-0007-2027",
+          "field": "title",
+          "excerpt": "ydrozoline HCl 0.05%   Redness Reliever Â¿ Fast Acting Formula) Product size: 0.5 fl oz (15 mL); a) Best Choice, PROUDLY"
+        },
+        {
+          "id": "fda-drug-D-0007-2027",
+          "field": "product_names[]",
+          "excerpt": "ydrozoline HCl 0.05%   Redness Reliever Â¿ Fast Acting Formula) Product size: 0.5 fl oz (15 mL); a) Best Choice, PROUDLY"
+        },
+        {
+          "id": "fda-drug-D-0007-2027",
+          "field": "products[].name",
+          "excerpt": "ydrozoline HCl 0.05%   Redness Reliever Â¿ Fast Acting Formula) Product size: 0.5 fl oz (15 mL); a) Best Choice, PROUDLY"
+        },
+        {
+          "id": "fda-drug-D-0007-2027",
+          "field": "description",
+          "excerpt": "ydrozoline HCl 0.05%   Redness Reliever Â¿ Fast Acting Formula) Product size: 0.5 fl oz (15 mL); a) Best Choice, PROUDLY"
+        },
+        {
+          "id": "fda-food-H-1398-2026",
+          "field": "title",
+          "excerpt": "Salata Salad Kitchen JalapenÂ¿o Avocado Dressing.  Keep Refrigerated.   Packaged in the following sizes:  1.  12.5 fl. o"
+        },
+        {
+          "id": "fda-food-H-1398-2026",
+          "field": "product_names[]",
+          "excerpt": "Salata Salad Kitchen JalapenÂ¿o Avocado Dressing.  Keep Refrigerated.   Packaged in the following sizes:  1.  12.5 fl. o"
+        }
+      ],
+      "action": "Left as published by the source. The garbled sequence (for example \"Â¿\") cannot be turned back into the original character mechanically without guessing, so it is not changed."
+    },
+    {
+      "check": "doubled_spaces",
+      "records": 263,
+      "values_by_field": {
+        "code_info": 111,
+        "company": 2,
+        "consumer_contact": 10,
+        "description": 155,
+        "distribution": 10,
+        "hazards[]": 4,
+        "injuries[]": 2,
+        "product_names[]": 139,
+        "products[].name": 139,
+        "products[].units": 3,
+        "quantity": 3,
+        "reason": 7,
+        "remedies[]": 18,
+        "title": 139
+      },
+      "examples": [
+        {
+          "id": "cpsc-27167",
+          "field": "hazards[]",
+          "excerpt": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attach"
+        },
+        {
+          "id": "cpsc-27166",
+          "field": "description",
+          "excerpt": "This recall involves the Vevor Kids Wiggle Car, model HD-6003S.  The ride-on children’s toy is red and consists of tools"
+        },
+        {
+          "id": "cpsc-27159",
+          "field": "consumer_contact",
+          "excerpt": "Pearhead toll-free at 888-308-4928 from 9:30 a.m. to 6 p.m. ET Monday through Friday, email at service@pearhead.com  or "
+        }
+      ],
+      "action": "Not a visible problem in page text, because HTML collapses runs of spaces. Runs of whitespace were collapsed in rendered <title> and meta description text. Data files keep the source text unchanged."
+    },
+    {
+      "check": "leading_or_trailing_whitespace",
+      "records": 0,
+      "values_by_field": {},
+      "examples": [],
+      "action": "Rendered titles and meta descriptions are trimmed. Data files keep the source text unchanged."
+    },
+    {
+      "check": "tabs_or_line_breaks",
+      "records": 137,
+      "values_by_field": {
+        "consumer_contact": 2,
+        "description": 11,
+        "hazards[]": 3,
+        "product_names[]": 4,
+        "products[].name": 4,
+        "remedies[]": 24,
+        "retailers[]": 133,
+        "title": 4
+      },
+      "examples": [
+        {
+          "id": "cpsc-27167",
+          "field": "retailers[]",
+          "excerpt": "Sold Online At:\nAmazon.com from April 2026 through October 2026 for $70."
+        },
+        {
+          "id": "cpsc-27166",
+          "field": "retailers[]",
+          "excerpt": "Sold Online At:\nVevor.com and Amazon.com from December 2024 through June 2026 for about $43."
+        },
+        {
+          "id": "cpsc-27164",
+          "field": "consumer_contact",
+          "excerpt": "Jimonda by email at Jimonda-Pajamas-recall@outlook.com\n\nE-mail"
+        }
+      ],
+      "action": "Intentional line breaks in CPSC fields such as retailers (\"Sold Online At:\" followed by a new line) are part of the source text. No change."
+    },
+    {
+      "check": "nonbreaking_or_zero_width_spaces",
+      "records": 23,
+      "values_by_field": {
+        "consumer_contact": 1,
+        "description": 1,
+        "hazards[]": 15,
+        "remedies[]": 10
+      },
+      "examples": [
+        {
+          "id": "cpsc-27153",
+          "field": "remedies[]",
+          "excerpt": "Consumers should stop using the recalled hand warmers immediately and contact CLAM Outdoors for a full refund or a $50 s"
+        },
+        {
+          "id": "cpsc-27145",
+          "field": "hazards[]",
+          "excerpt": "The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels requi"
+        },
+        {
+          "id": "cpsc-27142",
+          "field": "remedies[]",
+          "excerpt": "Consumers should stop using the recalled toilets and adapters immediately, unplug them from all power sources and contac"
+        }
+      ],
+      "action": "Display as normal spaces. No change."
+    },
+    {
+      "check": "empty_string_array_items",
+      "records": 0,
+      "values_by_field": {},
+      "examples": [],
+      "action": "None found."
+    },
+    {
+      "check": "duplicate_ids_and_slugs",
+      "records": 0,
+      "values_by_field": {},
+      "examples": [],
+      "action": "None found."
+    }
+  ],
+  "rendered_output": {
+    "html_pages_checked": 1063,
+    "double_encoded_entities": 0,
+    "title_or_meta_whitespace_issues_remaining": 0,
+    "records_with_doubled_whitespace_in_title_or_company": 141,
+    "note": "Only mechanical whitespace normalization is applied to rendered <title> and meta tags. Meaning is never changed. data/recalls.json, data/recalls.csv, and recalls/<slug>/data.json are unchanged and consistent with each other."
+  },
+  "morning_refresh_note": "The morning refresh copies source text as published. Collapsing whitespace when it writes page titles and meta descriptions would make the rendered-output normalization above unnecessary."
+}

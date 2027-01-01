@@ -29,6 +29,7 @@
   var categoryInput = form.querySelector("[name='category']");
   var classInput = form.querySelector("[name='classification']");
   var stateInput = form.querySelector("[name='state']");
+  var remedyInput = form.querySelector("[name='remedy']"); /* rsb-jan01-remedy */
   var sortInput = form.querySelector("[name='sort']");
   var index = [];
   var page = 1;
@@ -38,6 +39,7 @@
   if (params.get("category")) categoryInput.value = params.get("category");
   if (classInput && params.get("classification")) classInput.value = params.get("classification");
   if (stateInput && params.get("state")) stateInput.value = params.get("state");
+  if (remedyInput && params.get("remedy")) remedyInput.value = params.get("remedy"); /* rsb-jan01-remedy */
   if (params.get("sort")) sortInput.value = params.get("sort");
 
   function normalize(value) {
@@ -73,7 +75,9 @@
     var matchesCategory = !category || item.category === category;
     var matchesClass = !classification || item.classification === classification;
     var matchesState = !state || item.state === state;
-    return matchesQuery && matchesCategory && matchesClass && matchesState;
+    var remedy = remedyInput ? remedyInput.value : ""; /* rsb-jan01-remedy */
+    var matchesRemedy = !remedy || (Array.isArray(item.remedy) && item.remedy.indexOf(remedy) !== -1); /* rsb-jan01-remedy */
+    return matchesQuery && matchesCategory && matchesClass && matchesState && matchesRemedy;
   }
 
   function card(item) {
@@ -83,7 +87,8 @@
       escapeHtml(item.category_label) +
       "</span><span>" +
       escapeHtml(item.agency_short) +
-      '</span><time datetime="' +
+      "</span>" + (Array.isArray(item.remedy) && item.remedy.length ? '<span class="remedy-badge">Remedy: ' + escapeHtml(item.remedy.join(" / ")) + "</span>" : "") + /* rsb-jan01-remedy */
+      '<time datetime="' +
       escapeHtml(item.recall_date) +
       '">' +
       escapeHtml(formatDate(item.recall_date)) +
@@ -122,7 +127,7 @@
     var category = categoryInput.value;
     var classification = classInput ? classInput.value : "";
     var state = stateInput ? stateInput.value : "";
-    var browsing = !query && !category && !classification && !state;
+    var browsing = !query && !category && !classification && !state && !(remedyInput && remedyInput.value); /* rsb-jan01-remedy */
     var visible = index.filter(matches);
     visible.sort(function (a, b) {
       if (a.recall_date === b.recall_date) return (a.id || "").localeCompare(b.id || "");
@@ -155,6 +160,7 @@
     if (categoryInput.value) next.set("category", categoryInput.value);
     if (classInput && classInput.value) next.set("classification", classInput.value);
     if (stateInput && stateInput.value) next.set("state", stateInput.value);
+    if (remedyInput && remedyInput.value) next.set("remedy", remedyInput.value); /* rsb-jan01-remedy */
     if (sort && sort !== "newest") next.set("sort", sort);
     var queryString = next.toString();
     window.history.replaceState({}, "", window.location.pathname + (queryString ? "?" + queryString : ""));
