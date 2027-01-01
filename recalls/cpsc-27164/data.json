@@ -1,0 +1,83 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27164/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27164/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27164",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2027-01-01",
+  "recall": {
+    "id": "cpsc-27164",
+    "slug": "cpsc-27164",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27164",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27164",
+    "event_id": "11122",
+    "title": "Jimonda Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear",
+    "recall_date": "2026-12-31",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-31",
+    "report_date_label": "CPSC last publish date",
+    "company": "Quan Zhou King Go Apparels Co., Ltd. dba Jimonda, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Jimonda Children’s Pajama Sets"
+    ],
+    "products": [
+      {
+        "name": "Jimonda Children’s Pajama Sets",
+        "description": null,
+        "model": null,
+        "type": "Nightwear",
+        "units": "About 2,195"
+      }
+    ],
+    "description": "This recall involves Jimonda-branded pajama sets. The long-sleeve top and matching pants pajamas were sold in pink, blue, green, brown and in sizes 7/8 through 12/13 years. “Jimonda” and the size are printed on the pajamas’ neck label.",
+    "hazards": [
+      "The recalled pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious injury or death to children from burns."
+    ],
+    "remedies": [
+      "Consumers should stop using the pajamas immediately and contact Jimonda for a full refund. Consumers will be asked to destroy the pajamas by cutting them in half and send a photo of the destroyed pajama set to Jimonda-Pajamas-recall@outlook.com. Consumers should then dispose of the destroyed product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Jimonda by email at Jimonda-Pajamas-recall@outlook.com\n\nE-mail",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from May 2026 through November 2026 for about $15.",
+      "Quan Zhou King Go Apparels Co., Ltd. dba Jimonda, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledJimondaChildrensPajamaSet.png?VersionId=NJssu4Am4B8x8CO9Y6mdSb4FVnJZ1XUo&itok=naARv_pz",
+        "caption": "Recalled Jimonda Children’s Pajama Set"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27159/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27159/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Pearhead-Recalls-Christmas-Themed-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27159",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2027-01-01",
+  "recall": {
+    "id": "cpsc-27159",
+    "slug": "cpsc-27159",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27159",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Pearhead-Recalls-Christmas-Themed-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27159",
+    "event_id": "11126",
+    "title": "Pearhead Recalls Christmas-Themed Teething Toys Due to Risk of Serious Injury or Death from Choking Hazard",
+    "recall_date": "2026-12-31",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-31",
+    "report_date_label": "CPSC last publish date",
+    "company": "Pearhead, Inc., of Brooklyn, New York",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Pearhead Reindeer and Santa Plush Teether Toys"
+    ],
+    "products": [
+      {
+        "name": "Pearhead Reindeer and Santa Plush Teether Toys",
+        "description": null,
+        "model": null,
+        "type": "Baby",
+        "units": "About 61,150"
+      }
+    ],
+    "description": "This recall involves Pearhead Christmas-themed teething toys. The teething toys are sold as a reindeer with model number 51318, and Santa with model number 51314. The model numbers are printed on the care tag sewn into the right side of the plush body and on the packaging card in the barcode section on the back. The reindeer teether has a tan and white body and a Santa hat, is holding a plush present, and has a white silicone bubble ring on one side. The Santa teether has a red velvet suit and a hat, holds a blue present, and has a white silicone bubble ring on one side.",
+    "hazards": [
+      "The white pom-pom attached to the hat of the teethers can detach, posing a risk of serious injury or death from a choking hazard to infants and young children."
+    ],
+    "remedies": [
+      "Consumers should stop using the teething toys immediately, take them away from children and contact Pearhead to receive a full refund in the form of a check by mail. Consumers will be asked to destroy the toy by cutting the plush body of the teether in half and sending a photo of the destroyed toy to service@pearhead.com. Consumers should then dispose of the destroyed product."
+    ],
+    "injuries": [
+      "The firm has received one report of the pom-pom detaching from the hat of the teether. No injuries have been reported."
+    ],
+    "consumer_contact": "Pearhead toll-free at 888-308-4928 from 9:30 a.m. to 6 p.m. ET Monday through Friday, email at service@pearhead.com  or online at https://www.pearhead.com/pages/santa-and-reindeer-teether-recall or www.pearhead.com and click on “Recall Information” at bottom of page for more details.",
+    "retailers": [
+      "Sold At:\nInstore at Target from September 2026 through December 2026 and online at Amazon.com from October 2026 through December 2026 for about $7."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Pearhead, Inc., of Brooklyn, New York"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledReindeerTeether.png?VersionId=9foc.AtUWs0FmSKUoUgA3CFMAzDjY582&itok=F4PIR6p8",
+        "caption": "Recalled Reindeer Teether"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSantaTeether.png?VersionId=ODKiDJM_i8r6X4ELEcdad0pcc1bRJBb2&itok=DoAS2RSo",
+        "caption": "Recalled Santa Teether"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

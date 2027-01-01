@@ -1,0 +1,87 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27166/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27166/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-Childrens-Ride-on-Toys-Due-to-Risk-of-Serious-Injury-from-Lead-Poisoning-Violate-Federal-Lead-Paint-Ban",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27166",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2027-01-01",
+  "recall": {
+    "id": "cpsc-27166",
+    "slug": "cpsc-27166",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27166",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-Childrens-Ride-on-Toys-Due-to-Risk-of-Serious-Injury-from-Lead-Poisoning-Violate-Federal-Lead-Paint-Ban",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27166",
+    "event_id": "11119",
+    "title": "Sanven Technology Recalls Vevor Children’s Ride-on Toys Due to Risk of Serious Injury from Lead Poisoning; Violate Federal Lead Paint Ban",
+    "recall_date": "2026-12-31",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-31",
+    "report_date_label": "CPSC last publish date",
+    "company": "Sanven Technology Ltd., dba Vevor, of Rancho Cucamonga, California",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Vevor Kid’s Wiggle Car Ride-on Toys"
+    ],
+    "products": [
+      {
+        "name": "Vevor Kid’s Wiggle Car Ride-on Toys",
+        "description": null,
+        "model": null,
+        "type": "Toy Cars",
+        "units": "About 2,900"
+      }
+    ],
+    "description": "This recall involves the Vevor Kids Wiggle Car, model HD-6003S.  The ride-on children’s toy is red and consists of tools, screws, PU wheels, a fabric seat, a footrest with red PVC plastic, an extension, a handlebar with red PVC plastic, a brake handle covered with black foam and a lengthened extension. The extension bar has the model number “HD-6003S” and a black and white sticker on it. The black and red seat is made of PVC and reads “WAVE ROLLER”. The retail box reads “VEVOR TOUGH TOOLS, HALF PRICE”.",
+    "hazards": [
+      "The recalled toys contain levels of lead that exceed the standard set in the federal lead paint ban. Lead is toxic if ingested by young children and can cause adverse health issues."
+    ],
+    "remedies": [
+      "Consumers should stop using the toys immediately and contact Vevor for a full refund. Consumers will be asked to destroy the toy by cutting the seat cushion in half and send a photo of the destroyed toy to recalling@vevor.com. Consumers will also be asked to dispose of the recalled product according to local and state regulations."
+    ],
+    "injuries": [
+      "None Reported"
+    ],
+    "consumer_contact": "Sanven Technology toll-free at 855-599-6320 from 9 a.m. to 5 p.m. PT Monday through Friday, email at recalling@vevor.com or online at https://www.vevor.com and click “Product Recall” at the top of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nVevor.com and Amazon.com from December 2024 through June 2026 for about $43.",
+      "Sanven Technology Ltd., dba Vevor, of Rancho Cucamonga, California"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledVevorKidsWiggleCarfrontview.png?VersionId=YHCI8oY9s0NTaNWMosaOo0D8Me671yjc&itok=So3TpclB",
+        "caption": "Recalled Vevor Kids Wiggle Car (front view)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledVevorKidsWiggleCarsideview.png?VersionId=JEPsbk3Q4DSnpwGH9Q3dYouWFRaNh5V_&itok=EOvblNXi",
+        "caption": "Recalled Vevor Kids Wiggle Car (side view)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

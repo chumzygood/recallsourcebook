@@ -6,7 +6,7 @@
   "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=26793",
   "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
   "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
-  "directory_last_checked": "2026-12-31",
+  "directory_last_checked": "2027-01-01",
   "recall": {
     "id": "cpsc-26793",
     "slug": "cpsc-26793",
@@ -85,7 +85,7 @@
     "distribution": null,
     "voluntary_mandated": null,
     "firm_location": null,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "first_seen": "2026-12-23",
     "first_seen_label": "Date RecallSourcebook first stored this entry"
   }

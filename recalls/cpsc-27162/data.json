@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27162/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27162/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Amazon-Recalls-Amazon-Essentials-Unisex-Kids-Garden-Clogs-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27162",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2027-01-01",
+  "recall": {
+    "id": "cpsc-27162",
+    "slug": "cpsc-27162",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27162",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Amazon-Recalls-Amazon-Essentials-Unisex-Kids-Garden-Clogs-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27162",
+    "event_id": "11124",
+    "title": "Amazon Recalls Amazon Essentials Unisex Kids’ Garden Clogs Due to Risk of Serious Injury or Death from Choking Hazard",
+    "recall_date": "2026-12-31",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-31",
+    "report_date_label": "CPSC last publish date",
+    "company": "Amazon.com Services LLC, of Seattle, Washington",
+    "company_note": "CPSC importer field",
+    "brands": [],
+    "product_names": [
+      "Amazon Essentials Unisex Kids’ Garden Clogs"
+    ],
+    "products": [
+      {
+        "name": "Amazon Essentials Unisex Kids’ Garden Clogs",
+        "description": null,
+        "model": null,
+        "type": "Shoes, Sandals & Boots",
+        "units": "About 5,633"
+      }
+    ],
+    "description": "This recall involves Amazon Essentials Unisex Kids’ Garden Clogs, model number AEUC32089F25. The clogs are made of plastic molded EVA with ventilation holes on the sides and plastic rivets attached to the strap. They were sold in infant sizes 0 to 6 months and toddler sizes 6.5 to 11 in nine colors: black, blue, lavender, navy, pink, red, red/white/navy multi, tan and white. The shoe size and the manufacturing lot code C25112524BNX are printed on the strap.",
+    "hazards": [
+      "The clogs’ strap rivets can detach, posing a risk of serious injury or death from a choking hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the clogs immediately and dispose of the heel strap and rivets that hold the strap onto the clogs. Consumers should visit “Recalls and Product Safety Alerts” at https://www.amazon.com/your-product-safety-alerts to confirm disposal of the strap and rivets to obtain a refund. Upon confirmation of disposal, consumers will be issued a full refund to a valid payment method in their Amazon wallet or an Amazon gift card. Consumers can continue to use the clogs once the strap and rivets have been removed."
+    ],
+    "injuries": [
+      "The firm has received two reports of the clogs breaking or the back portion detaching. No injuries have been reported."
+    ],
+    "consumer_contact": "Amazon toll-free at 888-280-4331 anytime or online at https://www.amazon.com/your-product-safety-alerts or www.amazon.com and click on “Product Recalls” at the bottom of the page for more information.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from April 2026 through October 2026 for between $12 and $25."
+    ],
+    "manufacturers": [],
+    "importers": [
+      "Amazon.com Services LLC, of Seattle, Washington"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "Vietnam"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledAmazonEssentialsUnisexKidsGardenClogsmodelnumberAEUC32089F25.png?VersionId=KdMWDADtKRFKNmg.w5bm0s.6o.w7l3Nx&itok=BrIttYYt",
+        "caption": "Recalled Amazon Essentials Unisex Kids’ Garden Clogs model number AEUC32089F25"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledAmazonEssentialsUnisexKidsGardenClogsSideView.png?VersionId=3bz21gBUt.C0LOuuKwXUOkqqko_QSqIa&itok=gfBe9cjf",
+        "caption": "Recalled Amazon Essentials Unisex Kids’ Garden Clogs Side View"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/ManufacturingLotCodeC25112524BNXprintedonthestrapoftheclog.png?VersionId=8rdxxPrnvG6bkiXdXicDHtvg1B5k8gA.&itok=wHtmMHaA",
+        "caption": "Manufacturing Lot Code C25112524BNX printed on the strap of the clog"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

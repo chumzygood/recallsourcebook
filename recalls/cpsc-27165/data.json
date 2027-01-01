@@ -1,0 +1,86 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27165/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27165/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Dongguan-Shi-Baodun-Recalls-CHAOZI0-Undertale-Flower-Plush-Toys-Due-to-Risk-of-Serious-Injury-from-Phthalate-Exposure-Violate-Federal-Phthalates-Ban",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27165",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2027-01-01",
+  "recall": {
+    "id": "cpsc-27165",
+    "slug": "cpsc-27165",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27165",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Dongguan-Shi-Baodun-Recalls-CHAOZI0-Undertale-Flower-Plush-Toys-Due-to-Risk-of-Serious-Injury-from-Phthalate-Exposure-Violate-Federal-Phthalates-Ban",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27165",
+    "event_id": "11120",
+    "title": "Dongguan Shi Baodun Recalls CHAOZI0 Undertale Flower Plush Toys Due to Risk of Serious Injury from Phthalate Exposure; Violate Federal Phthalates Ban",
+    "recall_date": "2026-12-31",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-31",
+    "report_date_label": "CPSC last publish date",
+    "company": "Yiwu KuRong E-Commerce Trading Co. Ltd., of China",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "CHAOZI0 Undertale Flower Plush Toys"
+    ],
+    "products": [
+      {
+        "name": "CHAOZI0 Undertale Flower Plush Toys",
+        "description": null,
+        "model": null,
+        "type": "Dolls, Plush Toys, and Action Figures",
+        "units": "About 522"
+      }
+    ],
+    "description": "This recall involves the CHAOZI0-branded Undertale Flower Plush Toys. The flower-shaped toys have yellow petals, a white face with a black mouth and black eyes, and a green stem. The toys have a clear plastic suction cup at the top.",
+    "hazards": [
+      "The suction cup in the recalled toys contains a regulated phthalate which violates the federal phthalates ban. Phthalates are toxic if ingested by young children and can cause adverse health effects."
+    ],
+    "remedies": [
+      "Consumers should stop using the toy immediately, take it away from children, and contact Dongguan Shi Baodun for a full refund. Consumers will be asked to destroy the plush toy and plastic suction cup by cutting them in half and send a photo of the destroyed product to xingpai0085@163.com. Consumers should then dispose of the destroyed product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Dongguan Shi Baodun Trading by email at xingpai0085@163.com",
+    "retailers": [
+      "Amazon.com from July 2026 through September 2026 for about $17."
+    ],
+    "manufacturers": [
+      "Yiwu KuRong E-Commerce Trading Co. Ltd., of China"
+    ],
+    "importers": [
+      "Dongguan Shi Baodun Trading Co., Ltd., of China"
+    ],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledCHAOZI0UndertaleFlowerPlushToy.png?VersionId=h8AYY__48BsaXZ.cZ_Mqj0IqqAmEBQjl&itok=4t06D0jI",
+        "caption": "Recalled CHAOZI0 Undertale Flower Plush Toy"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

@@ -1,31 +1,31 @@
 # RecallSourcebook high-severity recall summary
 
 RecallSourcebook is an unofficial directory. Confirm every detail on the official agency notice.
-Last checked: 2026-12-31
-Window: 2026-09-24 to 2026-12-31
+Last checked: 2027-01-01
+Window: 2026-09-24 to 2027-01-01
 [rsb-dec28:start]
 Hazard pages: https://chumzygood.github.io/recallsourcebook/hazards/listeria/ (19), https://chumzygood.github.io/recallsourcebook/hazards/salmonella/ (21), https://chumzygood.github.io/recallsourcebook/hazards/undeclared-allergens/ (104)
 License: The underlying recall records come from U.S. government sources (CPSC and FDA) and are U.S. government public data. See https://www.usa.gov/government-works.
 [rsb-dec28:end]
 [rsb-dec29-noon:start]
-Monthly archives: https://chumzygood.github.io/recallsourcebook/months/ — https://chumzygood.github.io/recallsourcebook/months/2026-12/ (135), https://chumzygood.github.io/recallsourcebook/months/2026-11/ (206), https://chumzygood.github.io/recallsourcebook/months/2026-10/ (250), https://chumzygood.github.io/recallsourcebook/months/2026-09/ (36)
+Monthly archives: https://chumzygood.github.io/recallsourcebook/months/ — https://chumzygood.github.io/recallsourcebook/months/2026-12/ (143), https://chumzygood.github.io/recallsourcebook/months/2026-11/ (206), https://chumzygood.github.io/recallsourcebook/months/2026-10/ (250), https://chumzygood.github.io/recallsourcebook/months/2026-09/ (36)
 Monthly archive date rules: CPSC recalls are grouped by CPSC recall date. FDA food and FDA drug recalls are grouped by FDA enforcement report date.
 Company RSS feeds: 68 companies with two or more recalls have RSS feeds at https://chumzygood.github.io/recallsourcebook/feeds/company/<company-slug>.xml, linked from each company page. Company index: https://chumzygood.github.io/recallsourcebook/companies/
 [rsb-dec29-noon:end]
 [rsb-dec30-noon:start]
-CSV download: https://chumzygood.github.io/recallsourcebook/data/recalls.csv — one row per recall (627), with key fields, the official source URL, and the RecallSourcebook URL.
+CSV download: https://chumzygood.github.io/recallsourcebook/data/recalls.csv — one row per recall (635), with key fields, the official source URL, and the RecallSourcebook URL.
 Data update log: https://chumzygood.github.io/recallsourcebook/updates/
 FDA recalls by recalling firm's state: https://chumzygood.github.io/recallsourcebook/states/
 Hazard RSS feeds: https://chumzygood.github.io/recallsourcebook/feeds/hazard/listeria.xml, https://chumzygood.github.io/recallsourcebook/feeds/hazard/salmonella.xml, https://chumzygood.github.io/recallsourcebook/feeds/hazard/undeclared-allergens.xml
 [rsb-dec30-noon:end]
 
 [rsb-dec31-noon:start]
-Per-recall JSON: https://chumzygood.github.io/recallsourcebook/recalls/<slug>/data.json — available for each of the 627 recalls. Use the slug from the recall page URL, which is lowercase. Example: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27154/data.json. Each recall page links to its JSON with rel="alternate" type="application/json". The recall object contains the stored fields from data/recalls.json except search_text; top-level fields identify the official notice and source dataset.
+Per-recall JSON: https://chumzygood.github.io/recallsourcebook/recalls/<slug>/data.json — available for each of the 635 recalls. Use the slug from the recall page URL, which is lowercase. Example: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27167/data.json. Each recall page links to its JSON with rel="alternate" type="application/json". The recall object contains the stored fields from data/recalls.json except search_text; top-level fields identify the official notice and source dataset.
 Additional hazard and recall-reason pages:
 E. coli recalls: https://chumzygood.github.io/recallsourcebook/hazards/e-coli/ (21 recalls). The FDA recall reason or CPSC hazard text mentions E. coli, E coli, or Escherichia coli.
-Lead recalls: https://chumzygood.github.io/recallsourcebook/hazards/lead/ (6 recalls). The FDA recall reason or CPSC hazard text contains the whole word "lead". Words such as "leading" are not included.
-Choking hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/choking/ (13 recalls). The FDA recall reason or CPSC hazard text mentions choking, choke, chokes, or choked. Recalls that mention only small parts without choking are not included.
-Fire and burn hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/fire-and-burn/ (53 recalls). The FDA recall reason or CPSC hazard text mentions fire, fires, burn, burns, burned, burning, or burnt. The product phrase "fat burner" is not treated as a burn hazard.
+Lead recalls: https://chumzygood.github.io/recallsourcebook/hazards/lead/ (7 recalls). The FDA recall reason or CPSC hazard text contains the whole word "lead". Words such as "leading" are not included.
+Choking hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/choking/ (16 recalls). The FDA recall reason or CPSC hazard text mentions choking, choke, chokes, or choked. Recalls that mention only small parts without choking are not included.
+Fire and burn hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/fire-and-burn/ (54 recalls). The FDA recall reason or CPSC hazard text mentions fire, fires, burn, burns, burned, burning, or burnt. The product phrase "fat burner" is not treated as a burn hazard.
 Drug CGMP and sterility recalls: https://chumzygood.github.io/recallsourcebook/hazards/drug-cgmp-sterility/ (127 recalls). The recall is an FDA drug recall, and its recall reason mentions CGMP, CGMPs, good manufacturing practice(s), sterile, sterility, or the source misspelling "steriliry".
 Official source link check (2026-12-31): https://chumzygood.github.io/recallsourcebook/data/source-link-check.json
 [rsb-dec31-noon:end]
@@ -1078,7 +1078,80 @@ Titles, dates, firms, classifications, reasons, and hazards below are copied fro
 - Official notice: https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99892
 - Directory page: https://chumzygood.github.io/recallsourcebook/recalls/fda-drug-d-0001-2027/
 
-## CPSC consumer product recalls (128)
+## CPSC consumer product recalls (136)
+
+### Sailer Tech Recalls Siebenschläfer Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails
+- ID: cpsc-27167
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-31 (CPSC recall date)
+- Company or firm: Zhongshan Yungu Daily Products Co., Ltd., of China
+- Hazard: The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation.  In addition, the bed rails do not bear the required hazard warning labels.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Sailer-Tech-Recalls-Siebenschlafer-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27167/
+
+### Sanven Technology Recalls Vevor Children’s Ride-on Toys Due to Risk of Serious Injury from Lead Poisoning; Violate Federal Lead Paint Ban
+- ID: cpsc-27166
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-31 (CPSC recall date)
+- Company or firm: Sanven Technology Ltd., dba Vevor, of Rancho Cucamonga, California
+- Hazard: The recalled toys contain levels of lead that exceed the standard set in the federal lead paint ban. Lead is toxic if ingested by young children and can cause adverse health issues.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-Childrens-Ride-on-Toys-Due-to-Risk-of-Serious-Injury-from-Lead-Poisoning-Violate-Federal-Lead-Paint-Ban
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27166/
+
+### Dongguan Shi Baodun Recalls CHAOZI0 Undertale Flower Plush Toys Due to Risk of Serious Injury from Phthalate Exposure; Violate Federal Phthalates Ban
+- ID: cpsc-27165
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-31 (CPSC recall date)
+- Company or firm: Yiwu KuRong E-Commerce Trading Co. Ltd., of China
+- Hazard: The suction cup in the recalled toys contains a regulated phthalate which violates the federal phthalates ban. Phthalates are toxic if ingested by young children and can cause adverse health effects.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Dongguan-Shi-Baodun-Recalls-CHAOZI0-Undertale-Flower-Plush-Toys-Due-to-Risk-of-Serious-Injury-from-Phthalate-Exposure-Violate-Federal-Phthalates-Ban
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27165/
+
+### Jimonda Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear
+- ID: cpsc-27164
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-31 (CPSC recall date)
+- Company or firm: Quan Zhou King Go Apparels Co., Ltd. dba Jimonda, of China
+- Hazard: The recalled pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious injury or death to children from burns.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27164/
+
+### Autex Direct Recalls Panta Adult Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails
+- ID: cpsc-27163
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-31 (CPSC recall date)
+- Company or firm: Nanling Jingsheng E-Commerce Co., Ltd., dba Autex Direct, of China
+- Hazard: The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. Also, the adult bed rails do not meet structural stability or retention strap requirements, posing entrapment hazards. In addition, the bed rails do not bear the required hazard warning labels.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Autex-Direct-Recalls-Panta-Adult-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27163/
+
+### Amazon Recalls Amazon Essentials Unisex Kids’ Garden Clogs Due to Risk of Serious Injury or Death from Choking Hazard
+- ID: cpsc-27162
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-31 (CPSC recall date)
+- Company or firm: Amazon.com Services LLC, of Seattle, Washington
+- Hazard: The clogs’ strap rivets can detach, posing a risk of serious injury or death from a choking hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Amazon-Recalls-Amazon-Essentials-Unisex-Kids-Garden-Clogs-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27162/
+
+### Majabike Recalls Montessori Baby Teething Toy Sets Due to Risk of Serious Injury or Death from Choking Hazard; Violate Mandatory Standard for Toys
+- ID: cpsc-27161
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-31 (CPSC recall date)
+- Company or firm: Jieyang Sanxuanyuan Trading Co. Ltd. (Jieyangshisanxuanyuanshangmaoyouxiangongsi), dba Majabike, of China.
+- Hazard: The recalled baby toy sets contain a pull string teething toy that violates the mandatory standard for toys because the silicone strings are narrower and longer than permitted. The silicone strings can reach the back of children’s throats and become lodged, posing a risk of respiratory distress and deadly choking hazard.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Majabike-Recalls-Montessori-Baby-Teething-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Mandatory-Standard-for-Toys
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27161/
+
+### Pearhead Recalls Christmas-Themed Teething Toys Due to Risk of Serious Injury or Death from Choking Hazard
+- ID: cpsc-27159
+- Agency: U.S. Consumer Product Safety Commission
+- Date: 2026-12-31 (CPSC recall date)
+- Company or firm: Pearhead, Inc., of Brooklyn, New York
+- Hazard: The white pom-pom attached to the hat of the teethers can detach, posing a risk of serious injury or death from a choking hazard to infants and young children.
+- Official notice: https://www.cpsc.gov/Recalls/2027/Pearhead-Recalls-Christmas-Themed-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard
+- Directory page: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27159/
+
 
 ### Propain Recalls Spindrift 5 AL Mountain Bicycles Due to Risk of Serious Injury or Death from Fall Hazard
 - ID: cpsc-27154

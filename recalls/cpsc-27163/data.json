@@ -1,0 +1,85 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27163/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27163/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Autex-Direct-Recalls-Panta-Adult-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27163",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2027-01-01",
+  "recall": {
+    "id": "cpsc-27163",
+    "slug": "cpsc-27163",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27163",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Autex-Direct-Recalls-Panta-Adult-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27163",
+    "event_id": "11123",
+    "title": "Autex Direct Recalls Panta Adult Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+    "recall_date": "2026-12-31",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-31",
+    "report_date_label": "CPSC last publish date",
+    "company": "Nanling Jingsheng E-Commerce Co., Ltd., dba Autex Direct, of China",
+    "company_note": "CPSC retailer field, used because manufacturer, importer, and distributor fields were empty",
+    "brands": [],
+    "product_names": [
+      "Panta Adult Portable Bed Rails"
+    ],
+    "products": [
+      {
+        "name": "Panta Adult Portable Bed Rails",
+        "description": null,
+        "model": null,
+        "type": "Adult Bed Rails",
+        "units": "About 3,500"
+      }
+    ],
+    "description": "This recall involves Panta-branded adult portable bed rails. The single-bar metal bed rails have rounded dark gray foam rubber handle grips and a black fabric storage pouch. The bed rails measure about 39.57 inches tall by 12.4 inches wide and weigh about 6 pounds. “Panta” is printed on the rail’s storage pouch. This recall involves bedrails with a single bar only.",
+    "hazards": [
+      "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. Also, the adult bed rails do not meet structural stability or retention strap requirements, posing entrapment hazards. In addition, the bed rails do not bear the required hazard warning labels."
+    ],
+    "remedies": [
+      "Consumers should stop using the bed rails immediately and contact Autex Direct for a full refund. Consumers will be asked to cut the rail’s black storage pouch, straps and foam padding, write in permanent marker “RECALLED” on the upper and lower bed rails, and send a photo of the marked rails to autexrecall@proton.me. Consumers should then dispose of the recalled product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Autex Direct by email at autexrecall@proton.me",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from July 2025 through June 2026 for between $39 and $43.",
+      "Nanling Jingsheng E-Commerce Co., Ltd., dba Autex Direct, of China"
+    ],
+    "manufacturers": [],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledPantaAdultPortableBedRail.png?VersionId=uaYr1p4q_T.e9BPDok2jq7dOb28Ocnp.&itok=gfrxL7Jf",
+        "caption": "Recalled Panta Adult Portable Bed Rail"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/Pantaisprintedonthestoragepouchoftherecalledadultportablebedrails.png?VersionId=bP7OcdT9_nNAAuIOoJEff2OnaDWVj8Hj&itok=Hu27cRFW",
+        "caption": "“Panta” is printed on the storage pouch of the recalled adult portable bed rails."
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

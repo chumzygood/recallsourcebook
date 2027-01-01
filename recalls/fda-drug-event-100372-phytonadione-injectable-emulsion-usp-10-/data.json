@@ -6,7 +6,7 @@
   "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=event_id%3A100372&limit=1",
   "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
   "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
-  "directory_last_checked": "2026-12-31",
+  "directory_last_checked": "2027-01-01",
   "recall": {
     "id": "fda-drug-event-100372-phytonadione-injectable-emulsion-usp-10-",
     "slug": "fda-drug-event-100372-phytonadione-injectable-emulsion-usp-10-",
@@ -72,7 +72,7 @@
     "initial_firm_notification": "N/A",
     "firm_location": "619 River Dr Ste 400-A, N/A, Elmwood Park, NJ, 07407-1317, United States",
     "product_type": "Drugs",
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "first_seen": "2026-12-23",
     "first_seen_label": "Date RecallSourcebook first stored this entry"
   }

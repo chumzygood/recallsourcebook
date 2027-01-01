@@ -1,0 +1,97 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27167/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27167/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Sailer-Tech-Recalls-Siebenschlafer-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27167",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2027-01-01",
+  "recall": {
+    "id": "cpsc-27167",
+    "slug": "cpsc-27167",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27167",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Sailer-Tech-Recalls-Siebenschlafer-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27167",
+    "event_id": "11121",
+    "title": "Sailer Tech Recalls Siebenschläfer Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+    "recall_date": "2026-12-31",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-31",
+    "report_date_label": "CPSC last publish date",
+    "company": "Zhongshan Yungu Daily Products Co., Ltd., of China",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "Siebenschläfer Adult Portable Bed Rails, model HC033"
+    ],
+    "products": [
+      {
+        "name": "Siebenschläfer Adult Portable Bed Rails, model HC033",
+        "description": null,
+        "model": null,
+        "type": "Bed Rails",
+        "units": "About 3,000"
+      }
+    ],
+    "description": "This recall involves Siebenschläfer-branded adult portable bed rails, model HC033, for use on adult beds. The recalled bed rails are made of alloy steel with rounded gray foam rubber handle grips. The bed rails measure 20.8 inches tall by 29 inches wide. The bed rails have the model number “HC033” printed on a label located on the side of the bed rail handle.",
+    "hazards": [
+      "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation.  In addition, the bed rails do not bear the required hazard warning labels."
+    ],
+    "remedies": [
+      "Consumers should stop using the recalled adult portable bed rails immediately and contact Sailer Tech to obtain a free replacement bed rail. Consumers will be asked to disassemble the recalled bed rail, cut the safety straps in half, and write “RECALLED” on the upper and lower metal rails with a permanent marker. Email photos showing the disassembled product, cut straps, and marked rails to Siebenschlaferrecall@outlook.com. Once verified, Sailer Tech will send a free replacement from its U.S. warehouse, and the recalled bed rail may be disposed of."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Sailer Tech email at Siebenschlaferrecall@outlook.com.",
+    "retailers": [
+      "Sold Online At:\nAmazon.com from April 2026 through October 2026 for $70.",
+      "Foshan Sailer Technology Co., Ltd., dba Sailer Tech, of China"
+    ],
+    "manufacturers": [
+      "Zhongshan Yungu Daily Products Co., Ltd., of China"
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSiebenschl%C3%A4ferAdultPortableBedRailsfront.png?VersionId=KqLO7OJWJp7LxWEHG5AvP9W58qU5v99x&itok=oNtElIqM",
+        "caption": "Recalled Siebenschläfer Adult Portable Bed Rails (front)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSiebenschl%C3%A4ferAdultPortableBedRailsside.png?VersionId=G5pbi.eTvuD9TCfkrYU84ayHpk7x_BXk&itok=nvnsW1cH",
+        "caption": "Recalled Siebenschläfer Adult Portable Bed Rails (side)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSiebenschl%C3%A4ferAdultPortableBedRailsback.png?VersionId=Oxljipg9_IqG.1R7Prr5W4og6FfMdntj&itok=qC9wZ8Zp",
+        "caption": "Recalled Siebenschläfer Adult Portable Bed Rails (back)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSiebenschl%C3%A4ferAdultPortableBedRailsModelNumberHC033.png?VersionId=pMXLNZcpykii5Oqg4MQsQ09xgFPbAtKR&itok=d5OVQMaO",
+        "caption": "Recalled Siebenschläfer Adult Portable Bed Rails label showing the model number HC033"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

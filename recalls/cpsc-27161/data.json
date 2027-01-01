@@ -1,0 +1,92 @@
+{
+  "site": "RecallSourcebook",
+  "url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27161/",
+  "json_url": "https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27161/data.json",
+  "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Majabike-Recalls-Montessori-Baby-Teething-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Mandatory-Standard-for-Toys",
+  "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27161",
+  "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
+  "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
+  "directory_last_checked": "2027-01-01",
+  "recall": {
+    "id": "cpsc-27161",
+    "slug": "cpsc-27161",
+    "category": "consumer-products",
+    "category_label": "Consumer products",
+    "agency": "U.S. Consumer Product Safety Commission",
+    "agency_short": "CPSC",
+    "source_dataset": "CPSC SaferProducts Recall API",
+    "source_dataset_url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=27161",
+    "official_notice_url": "https://www.cpsc.gov/Recalls/2027/Majabike-Recalls-Montessori-Baby-Teething-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Mandatory-Standard-for-Toys",
+    "official_notice_label": "Official CPSC recall notice",
+    "recall_number": "27161",
+    "event_id": "11125",
+    "title": "Majabike Recalls Montessori Baby Teething Toy Sets Due to Risk of Serious Injury or Death from Choking Hazard; Violate Mandatory Standard for Toys",
+    "recall_date": "2026-12-31",
+    "recall_date_label": "CPSC recall date",
+    "report_date": "2026-12-31",
+    "report_date_label": "CPSC last publish date",
+    "company": "Jieyang Sanxuanyuan Trading Co. Ltd. (Jieyangshisanxuanyuanshangmaoyouxiangongsi), dba Majabike, of China.",
+    "company_note": "CPSC manufacturer field",
+    "brands": [],
+    "product_names": [
+      "Majabike 7-in-1 Montessori Baby Teething Toy Sets, Model PX40"
+    ],
+    "products": [
+      {
+        "name": "Majabike 7-in-1 Montessori Baby Teething Toy Sets, Model PX40",
+        "description": null,
+        "model": null,
+        "type": "Baby",
+        "units": "About 9,992"
+      }
+    ],
+    "description": "This recall involves the Majabike 7-in-1 Montessori Baby Teething Toy Set. The set comes with a pull string teether toy, six soft blocks, six stacking cups, six stacking rings, six matching eggs, three suction spinners and a sensory exploration box with six blocks. The violative pull string teething toy has a yellow star-shaped disc with a yellow ball in the middle and six long, silicone pull strings of various colors running through the ball. “Model NO. PX40” is printed on the bottom of the product packaging.",
+    "hazards": [
+      "The recalled baby toy sets contain a pull string teething toy that violates the mandatory standard for toys because the silicone strings are narrower and longer than permitted. The silicone strings can reach the back of children’s throats and become lodged, posing a risk of respiratory distress and deadly choking hazard."
+    ],
+    "remedies": [
+      "Consumers should stop using the pull string teether toys immediately, take them away from children and contact Majabike for a full refund. Consumers will be asked to destroy the pull string teething toy by cutting all silicone strings and writing in permanent marker “RECALLED” on the main body of the toy and send a photo of the destroyed toy to sanxuanyuan123@163.com. Consumers should then dispose of the destroyed product."
+    ],
+    "injuries": [
+      "None reported"
+    ],
+    "consumer_contact": "Majabike email at sanxuanyuan123@163.com.",
+    "retailers": [
+      "Sold At:\nAmazon.com from November 2024 through November 2026 for about $30."
+    ],
+    "manufacturers": [
+      "Jieyang Sanxuanyuan Trading Co. Ltd. (Jieyangshisanxuanyuanshangmaoyouxiangongsi), dba Majabike, of China."
+    ],
+    "importers": [],
+    "distributors": [],
+    "manufacturer_countries": [
+      "China"
+    ],
+    "upcs": [],
+    "images": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledMajabike7_in_1MontessoriBabyTeethingToySetPullStringTeethingToyinmiddle.png?VersionId=DEXODIhNOsKH2n165sOXqnOuW7XT.opq&itok=rxYCWJge",
+        "caption": "Recalled Majabike 7-in-1 Montessori Baby Teething Toy Set (Pull String Teething Toy in middle)"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledMajabikePullStringTeethingToy.png?VersionId=1l8eNgkE5fKeluUSr_Rv4vHhxb59yU.d&itok=KXosPKg2",
+        "caption": "Recalled Majabike Pull String Teething Toy"
+      },
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledMajabike7_in_1MontessoriBabyTeethingToySetmodelnumberPX40.png?VersionId=peFw7Vmm6y8Y93EWkhrJEywy.5OjNoS0&itok=DC4wL88U",
+        "caption": "Recalled Majabike 7-in-1 Montessori Baby Teething Toy Set (Bottom of outer packaging with model number “PX40”)"
+      }
+    ],
+    "classification": null,
+    "status": null,
+    "reason": null,
+    "code_info": null,
+    "quantity": null,
+    "distribution": null,
+    "voluntary_mandated": null,
+    "firm_location": null,
+    "last_checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "first_seen_label": "Date RecallSourcebook first stored this entry"
+  }
+}

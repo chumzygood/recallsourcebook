@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-31T13:55:43+00:00",
-  "checked_date": "2026-12-31",
+  "fetched_at": "2027-01-01T14:02:21+00:00",
+  "checked_date": "2027-01-01",
   "window_start": "2026-09-24",
-  "window_end": "2026-12-31",
+  "window_end": "2027-01-01",
   "days": 90,
   "sources": [
     {
@@ -10,38 +10,40 @@
       "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=2026-09-24",
       "http_status": 200,
       "content_type": "application/json; charset=utf-8",
-      "bytes": 398953,
+      "bytes": 423069,
       "ok": true,
-      "records": 128
+      "records": 136
     },
     {
       "name": "CPSC recall RSS",
       "url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS",
       "http_status": 200,
       "content_type": "application/rss+xml; charset=utf-8",
-      "bytes": 47428,
+      "bytes": 47270,
       "ok": true,
       "records": 40
     },
     {
       "name": "openFDA food enforcement API",
-      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20261231]",
+      "url": "https://api.fda.gov/food/enforcement.json?search=report_date:[20260924+TO+20270101]",
       "http_status": 200,
       "ok": true,
       "records": 251,
       "reported_total": 251,
       "openfda_last_updated": "2026-12-16",
-      "openfda_disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service."
+      "openfda_disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+      "bytes": 276244
     },
     {
       "name": "openFDA drug enforcement API",
-      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20261231]",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=report_date:[20260924+TO+20270101]",
       "http_status": 200,
       "ok": true,
       "records": 248,
       "reported_total": 248,
       "openfda_last_updated": "2026-12-16",
-      "openfda_disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service."
+      "openfda_disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+      "bytes": 329038
     }
   ],
   "excluded_probes": [
@@ -97,5 +99,5 @@
   "retained_previous": [],
   "corrected_previous": [],
   "sources_fetched_successfully": true,
-  "site_last_checked": "2026-12-31"
+  "site_last_checked": "2027-01-01"
 }

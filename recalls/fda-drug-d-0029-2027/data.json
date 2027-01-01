@@ -6,7 +6,7 @@
   "source_dataset_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0029-2027%22&limit=1",
   "dataset_url": "https://chumzygood.github.io/recallsourcebook/data/recalls.json",
   "disclaimer": "Unofficial directory. Confirm every detail on the official agency notice. Recall facts on this site are copied from the cited public source.",
-  "directory_last_checked": "2026-12-31",
+  "directory_last_checked": "2027-01-01",
   "recall": {
     "id": "fda-drug-D-0029-2027",
     "slug": "fda-drug-d-0029-2027",
@@ -66,7 +66,7 @@
     "initial_firm_notification": "E-Mail",
     "firm_location": "95 Bees Creek Rd, N/A, Ridgeland, SC, 29936-7540, United States",
     "product_type": "Drugs",
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "first_seen": "2026-12-23",
     "first_seen_label": "Date RecallSourcebook first stored this entry"
   }

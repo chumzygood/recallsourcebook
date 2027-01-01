@@ -5,19 +5,19 @@
 RecallSourcebook is an unofficial directory. It is not a government website and it is not affiliated with CPSC or FDA. Confirm every detail on the official agency notice linked from each entry.
 
 [//]: # (rsb-dec30-noon:start)
-- CSV download: https://chumzygood.github.io/recallsourcebook/data/recalls.csv — one row per recall (627), with key fields, the official source URL, and the RecallSourcebook URL.
+- CSV download: https://chumzygood.github.io/recallsourcebook/data/recalls.csv — one row per recall (635), with key fields, the official source URL, and the RecallSourcebook URL.
 - Data update log: https://chumzygood.github.io/recallsourcebook/updates/
 - FDA recalls by recalling firm's state: https://chumzygood.github.io/recallsourcebook/states/
 - Hazard RSS feeds: https://chumzygood.github.io/recallsourcebook/feeds/hazard/listeria.xml, https://chumzygood.github.io/recallsourcebook/feeds/hazard/salmonella.xml, https://chumzygood.github.io/recallsourcebook/feeds/hazard/undeclared-allergens.xml
 [//]: # (rsb-dec30-noon:end)
 
 [//]: # (rsb-dec31-noon:start)
-- Per-recall JSON: https://chumzygood.github.io/recallsourcebook/recalls/<slug>/data.json — available for each of the 627 recalls. Use the slug from the recall page URL, which is lowercase. Example: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27154/data.json. Each recall page links to its JSON with rel="alternate" type="application/json". The recall object contains the stored fields from data/recalls.json except search_text; top-level fields identify the official notice and source dataset.
+- Per-recall JSON: https://chumzygood.github.io/recallsourcebook/recalls/<slug>/data.json — available for each of the 635 recalls. Use the slug from the recall page URL, which is lowercase. Example: https://chumzygood.github.io/recallsourcebook/recalls/cpsc-27167/data.json. Each recall page links to its JSON with rel="alternate" type="application/json". The recall object contains the stored fields from data/recalls.json except search_text; top-level fields identify the official notice and source dataset.
 - Additional hazard and recall-reason pages:
 - E. coli recalls: https://chumzygood.github.io/recallsourcebook/hazards/e-coli/ (21 recalls). The FDA recall reason or CPSC hazard text mentions E. coli, E coli, or Escherichia coli.
-- Lead recalls: https://chumzygood.github.io/recallsourcebook/hazards/lead/ (6 recalls). The FDA recall reason or CPSC hazard text contains the whole word "lead". Words such as "leading" are not included.
-- Choking hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/choking/ (13 recalls). The FDA recall reason or CPSC hazard text mentions choking, choke, chokes, or choked. Recalls that mention only small parts without choking are not included.
-- Fire and burn hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/fire-and-burn/ (53 recalls). The FDA recall reason or CPSC hazard text mentions fire, fires, burn, burns, burned, burning, or burnt. The product phrase "fat burner" is not treated as a burn hazard.
+- Lead recalls: https://chumzygood.github.io/recallsourcebook/hazards/lead/ (7 recalls). The FDA recall reason or CPSC hazard text contains the whole word "lead". Words such as "leading" are not included.
+- Choking hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/choking/ (16 recalls). The FDA recall reason or CPSC hazard text mentions choking, choke, chokes, or choked. Recalls that mention only small parts without choking are not included.
+- Fire and burn hazard recalls: https://chumzygood.github.io/recallsourcebook/hazards/fire-and-burn/ (54 recalls). The FDA recall reason or CPSC hazard text mentions fire, fires, burn, burns, burned, burning, or burnt. The product phrase "fat burner" is not treated as a burn hazard.
 - Drug CGMP and sterility recalls: https://chumzygood.github.io/recallsourcebook/hazards/drug-cgmp-sterility/ (127 recalls). The recall is an FDA drug recall, and its recall reason mentions CGMP, CGMPs, good manufacturing practice(s), sterile, sterility, or the source misspelling "steriliry".
 - Official source link check (2026-12-31): https://chumzygood.github.io/recallsourcebook/data/source-link-check.json
 [//]: # (rsb-dec31-noon:end)
@@ -31,13 +31,13 @@ RecallSourcebook is an unofficial directory. It is not a government website and 
 
 ## Coverage in this build
 
-- Window: 2026-09-24 to 2026-12-31
-- Last checked: 2026-12-31
-- Total recalls: 627
-- Consumer products (CPSC): 128
+- Window: 2026-09-24 to 2027-01-01
+- Last checked: 2027-01-01
+- Total recalls: 635
+- Consumer products (CPSC): 136
 - Food (FDA): 251
 - Drugs (FDA): 248
-- First added after 2026-12-30: 0
+- First added after 2026-12-31: 8
 - openFDA last updated: 2026-12-16
 
 ## Date rules
@@ -91,7 +91,7 @@ USDA FSIS, NHTSA, FDA device recalls, and the FDA recall RSS feed are not includ
 
 - All monthly archives: https://chumzygood.github.io/recallsourcebook/months/
 - CPSC recalls are grouped by CPSC recall date. FDA food and FDA drug recalls are grouped by FDA enforcement report date.
-- December 2026 product recalls (135 recalls: 39 CPSC, 61 FDA food, 35 FDA drug): https://chumzygood.github.io/recallsourcebook/months/2026-12/
+- December 2026 product recalls (143 recalls: 47 CPSC, 61 FDA food, 35 FDA drug): https://chumzygood.github.io/recallsourcebook/months/2026-12/
 - November 2026 product recalls (206 recalls: 35 CPSC, 60 FDA food, 111 FDA drug): https://chumzygood.github.io/recallsourcebook/months/2026-11/
 - October 2026 product recalls (250 recalls: 43 CPSC, 120 FDA food, 87 FDA drug): https://chumzygood.github.io/recallsourcebook/months/2026-10/
 - September 2026 product recalls (36 recalls: 11 CPSC, 10 FDA food, 15 FDA drug): https://chumzygood.github.io/recallsourcebook/months/2026-09/
